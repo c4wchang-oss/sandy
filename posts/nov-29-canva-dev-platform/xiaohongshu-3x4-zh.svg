@@ -1,0 +1,89 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0D0A03"/>
+
+  <!-- Accent bar -->
+  <rect x="60" y="70" width="5" height="70" fill="#F59E0B" rx="2"/>
+
+  <!-- Source label -->
+  <text x="80" y="93" font-size="11" fill="#F59E0B" font-weight="600" letter-spacing="1">CANVA DEVELOPER PLATFORM · 2026 年 11 月 24 日</text>
+
+  <!-- Stat headline -->
+  <text x="80" y="140" font-size="56" fill="#FDE68A" font-weight="700">72%</text>
+  <text x="80" y="175" font-size="22" fill="#FFFFFF" font-weight="700">的 Canva MCP 指令在 10 月</text>
+  <text x="80" y="200" font-size="22" fill="#D1FAE5" font-weight="700">是 agent 下的，不是人。</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="226" x2="840" y2="226" stroke="#1C1500" stroke-width="1.5"/>
+
+  <!-- Section 1: What just shipped -->
+  <text x="80" y="258" font-size="11" fill="#F59E0B" font-weight="700" letter-spacing="1">剛推出的功能（11 月 24 日）</text>
+
+  <rect x="80" y="270" width="760" height="68" rx="6" fill="#0A0800" stroke="#F59E0B" stroke-width="1"/>
+  <text x="104" y="295" font-size="14" fill="#FDE68A" font-weight="700">1. Service account</text>
+  <text x="104" y="315" font-size="13" fill="#9CA3AF">Backend 用 client credentials 呼叫 Canva，不需要用戶登入。</text>
+  <text x="104" y="332" font-size="12" fill="#4B5563">每團隊 1 個 · 僅限 Business/Teams/Nonprofit 方案</text>
+
+  <rect x="80" y="348" width="760" height="68" rx="6" fill="#0A0800" stroke="#F59E0B" stroke-width="1"/>
+  <text x="104" y="373" font-size="14" fill="#FDE68A" font-weight="700">2. REST API 計費</text>
+  <text x="104" y="393" font-size="13" fill="#9CA3AF">創意 API（圖片生成、去背、設計自動填充）支援 API credits 計費。</text>
+  <text x="104" y="410" font-size="12" fill="#4B5563">Backend 產品可以嵌入 Canva 功能，有可預測的成本。</text>
+
+  <rect x="80" y="426" width="760" height="68" rx="6" fill="#0A0800" stroke="#F59E0B" stroke-width="1"/>
+  <text x="104" y="451" font-size="14" fill="#FDE68A" font-weight="700">3. Craft 模型 via REST API + MCP</text>
+  <text x="104" y="471" font-size="13" fill="#9CA3AF">Canva 自家設計訓練模型現在作為第三方基礎設施開放。</text>
+  <text x="104" y="488" font-size="12" fill="#4B5563">不是照片模型——在設計模板上訓練，產出可編輯的輸出。</text>
+
+  <!-- Divider 2 -->
+  <line x1="60" y1="512" x2="840" y2="512" stroke="#1C1500" stroke-width="1"/>
+
+  <!-- Section 2: The governance split -->
+  <text x="80" y="540" font-size="11" fill="#F59E0B" font-weight="700" letter-spacing="1">重要的治理分拆</text>
+
+  <rect x="80" y="554" width="368" height="176" rx="6" fill="#0A0800" stroke="#78350F" stroke-width="1"/>
+  <text x="100" y="578" font-size="13" fill="#FDE68A" font-weight="700">MCP（沒有改變）</text>
+  <text x="100" y="600" font-size="12" fill="#9CA3AF">每用戶授權</text>
+  <text x="100" y="620" font-size="12" fill="#9CA3AF">個人治理</text>
+  <text x="100" y="640" font-size="12" fill="#9CA3AF">Claude/Cursor 工作流程在這裡</text>
+  <text x="100" y="660" font-size="12" fill="#9CA3AF">72% agent 指令</text>
+  <text x="100" y="694" font-size="11" fill="#4B5563">MCP 創意工作</text>
+  <text x="100" y="712" font-size="11" fill="#4B5563">沒有中央品牌控制</text>
+
+  <rect x="468" y="554" width="372" height="176" rx="6" fill="#0A0800" stroke="#78350F" stroke-width="1"/>
+  <text x="488" y="578" font-size="13" fill="#FDE68A" font-weight="700">REST API + Service account</text>
+  <text x="488" y="600" font-size="12" fill="#9CA3AF">平台層級授權</text>
+  <text x="488" y="620" font-size="12" fill="#9CA3AF">可以做中央治理</text>
+  <text x="488" y="640" font-size="12" fill="#9CA3AF">Backend 工作流程</text>
+  <text x="488" y="660" font-size="12" fill="#9CA3AF">Craft 模型作為依賴項</text>
+  <text x="488" y="694" font-size="11" fill="#6EE7B7">品牌治理現在是</text>
+  <text x="488" y="712" font-size="11" fill="#6EE7B7">架構性的，不是社會性的</text>
+
+  <!-- Divider 3 -->
+  <line x1="60" y1="750" x2="840" y2="750" stroke="#1C1500" stroke-width="1"/>
+
+  <!-- Section 3: Why 72% matters -->
+  <text x="80" y="778" font-size="11" fill="#F59E0B" font-weight="700" letter-spacing="1">為什麼那 72% 很重要</text>
+
+  <text x="80" y="806" font-size="14" fill="#D1FAE5">當 agent 是主要用戶，品牌治理</text>
+  <text x="80" y="826" font-size="14" fill="#D1FAE5">必須是結構性的（架構），</text>
+  <text x="80" y="846" font-size="14" fill="#D1FAE5">不是社會性的（好好請人遵守）。</text>
+
+  <text x="80" y="880" font-size="13" fill="#9CA3AF">平台反轉弧線：Adobe（9 月 26 日）→ Canva（11 月 24 日）</text>
+  <text x="80" y="900" font-size="13" fill="#9CA3AF">兩者現在主要都是基礎設施，不是工具。</text>
+
+  <!-- Divider 4 -->
+  <line x1="60" y1="930" x2="840" y2="930" stroke="#1C1500" stroke-width="1"/>
+
+  <!-- Caveats -->
+  <text x="80" y="958" font-size="11" fill="#F59E0B" font-weight="700" letter-spacing="1">誠實的前提</text>
+  <text x="80" y="984" font-size="13" fill="#9CA3AF">→  Service account 只適用 REST API，不是 MCP</text>
+  <text x="80" y="1004" font-size="13" fill="#9CA3AF">→  MCP 治理缺口對 Claude/Cursor 工作流程仍然存在</text>
+  <text x="80" y="1024" font-size="13" fill="#9CA3AF">→  品牌治理現在要涵蓋生成參數</text>
+  <text x="80" y="1044" font-size="13" fill="#9CA3AF">→  規模化 API 計費——上線前先算清楚</text>
+  <text x="80" y="1064" font-size="13" fill="#9CA3AF">→  URL 品牌套件讀的是已部署狀態，不是設計意圖</text>
+
+  <!-- Footer -->
+  <line x1="60" y1="1100" x2="840" y2="1100" stroke="#1C1500" stroke-width="1"/>
+  <text x="80" y="1126" font-size="12" fill="#374151">Canva Developer Platform · canva.com/newsroom · 2026 年 11 月 24 日</text>
+  <text x="80" y="1148" font-size="12" fill="#374151">From a Senior UX Designer's desk</text>
+</svg>

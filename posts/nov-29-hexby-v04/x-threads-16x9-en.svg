@@ -1,0 +1,73 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0F0D"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#0D9488" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#0D9488" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#0D9488" font-weight="600" letter-spacing="2">HEXBY V0.4 · NOV 27, 2026 · HEXBY.AI</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">Mobile enters the</text>
+  <text x="104" y="208" font-size="44" fill="#5EEAD4" font-weight="700" letter-spacing="-1">production-code canvas.</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#0D2420" stroke-width="1.5"/>
+
+  <!-- Left panel: Before -->
+  <rect x="80" y="254" width="484" height="264" rx="8" fill="#080F0D" stroke="#0D9488" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="104" y="285" font-size="11" fill="#6B7280" font-weight="700" letter-spacing="2">BEFORE — MOBILE UX FEEDBACK LOOP</text>
+  <text x="104" y="315" font-size="14" fill="#D1FAF5" font-weight="600">Figma frame</text>
+  <text x="104" y="337" font-size="13" fill="#6B7280">↓  dev implements on separate device</text>
+  <text x="104" y="357" font-size="13" fill="#6B7280">↓  test on simulator / physical device</text>
+  <text x="104" y="377" font-size="13" fill="#6B7280">↓  screenshot + comment in Figma or Jira</text>
+  <text x="104" y="397" font-size="13" fill="#6B7280">↓  dev reads ticket, context-switches, fixes</text>
+  <text x="104" y="417" font-size="13" fill="#6B7280">↓  repeat</text>
+  <rect x="104" y="434" width="434" height="28" rx="4" fill="#0D1F1D"/>
+  <text x="118" y="453" font-size="12" fill="#4B5563">3 context switches minimum per feedback round</text>
+
+  <!-- Arrow -->
+  <text x="582" y="393" font-size="28" fill="#0D9488" font-weight="300">→</text>
+
+  <!-- Right panel: After -->
+  <rect x="636" y="254" width="484" height="264" rx="8" fill="#080F0D" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="660" y="285" font-size="11" fill="#0D9488" font-weight="700" letter-spacing="2">HEXBY V0.4 — PRODUCTION CANVAS</text>
+  <text x="660" y="315" font-size="14" fill="#D1FAF5" font-weight="600">Running app on canvas</text>
+  <text x="660" y="337" font-size="13" fill="#5EEAD4">↓  pin comment on actual UI element</text>
+  <text x="660" y="357" font-size="13" fill="#5EEAD4">↓  fix in Design mode or AI chat (same surface)</text>
+  <text x="660" y="377" font-size="13" fill="#5EEAD4">↓  resolve pin · git diff</text>
+
+  <!-- Feature badges -->
+  <rect x="660" y="400" width="148" height="26" rx="4" fill="#0D2420"/>
+  <text x="672" y="418" font-size="11" fill="#5EEAD4" font-weight="600">React Native + Expo</text>
+
+  <rect x="818" y="400" width="148" height="26" rx="4" fill="#0D2420"/>
+  <text x="830" y="418" font-size="11" fill="#5EEAD4" font-weight="600">Feedback pins</text>
+
+  <rect x="660" y="434" width="148" height="26" rx="4" fill="#0D2420"/>
+  <text x="672" y="452" font-size="11" fill="#5EEAD4" font-weight="600">Design mode</text>
+
+  <rect x="818" y="434" width="148" height="26" rx="4" fill="#0D2420"/>
+  <text x="830" y="452" font-size="11" fill="#5EEAD4" font-weight="600">Start from scratch</text>
+
+  <rect x="660" y="468" width="434" height="22" rx="4" fill="#040A09"/>
+  <text x="674" y="484" font-size="11" fill="#6B7280">Mac only · BYOA (bring your own agent) · Team pricing</text>
+
+  <!-- Bottom caption -->
+  <text x="104" y="558" font-size="13" fill="#374151">The canvas is now mobile-native. Last major platform gap in the production-code canvas category closed.</text>
+  <text x="104" y="580" font-size="13" fill="#374151">Hexby v0.4 · hexby.ai/releases · Nov 27, 2026</text>
+  <text x="104" y="606" font-size="13" fill="#374151">From a Senior UX Designer's desk</text>
+  <line x1="104" y1="626" x2="300" y2="626" stroke="#0D2420" stroke-width="1"/>
+</svg>
