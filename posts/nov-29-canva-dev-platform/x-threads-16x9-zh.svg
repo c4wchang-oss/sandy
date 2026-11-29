@@ -1,0 +1,68 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0D0A03"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#F59E0B" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#F59E0B" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#F59E0B" font-weight="600" letter-spacing="1">CANVA DEVELOPER PLATFORM · 2026 年 11 月 24 日</text>
+
+  <!-- Main headline stat -->
+  <text x="104" y="150" font-size="52" fill="#FDE68A" font-weight="700" letter-spacing="-1">72%</text>
+  <text x="248" y="150" font-size="34" fill="#FFFFFF" font-weight="700">的 Canva MCP 指令在 10 月份</text>
+  <text x="104" y="200" font-size="34" fill="#D1FAE5" font-weight="700">是 agent 下的，不是人下的。</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="226" x2="1116" y2="226" stroke="#1C1500" stroke-width="1.5"/>
+
+  <!-- Left panel: MCP -->
+  <rect x="80" y="246" width="484" height="276" rx="8" fill="#0A0800" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="104" y="276" font-size="11" fill="#F59E0B" font-weight="700" letter-spacing="1">MCP — 每用戶創意工作流程</text>
+  <text x="104" y="306" font-size="16" fill="#FDE68A" font-weight="700">個人授權模式</text>
+  <text x="104" y="332" font-size="13" fill="#9CA3AF">每個人連接自己的帳號</text>
+  <text x="104" y="352" font-size="13" fill="#9CA3AF">Claude / Cursor / ChatGPT 代表那個人行動</text>
+  <text x="104" y="372" font-size="13" fill="#9CA3AF">在個人設計和素材上工作</text>
+  <text x="104" y="392" font-size="13" fill="#9CA3AF">組織層級沒有中央品牌治理</text>
+
+  <!-- Auth badge -->
+  <rect x="104" y="412" width="290" height="26" rx="4" fill="#1C1500"/>
+  <text x="116" y="430" font-size="12" fill="#F59E0B" font-weight="600">每用戶 OAuth · 沒有 service account 路徑</text>
+
+  <rect x="104" y="446" width="430" height="26" rx="4" fill="#0A0800" stroke="#2D1F00" stroke-width="1"/>
+  <text x="116" y="464" font-size="12" fill="#4B5563">72% agent 指令 = agent 是這裡的主要用戶</text>
+
+  <!-- Right panel: REST API -->
+  <rect x="636" y="246" width="484" height="276" rx="8" fill="#0A0800" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="660" y="276" font-size="11" fill="#F59E0B" font-weight="700" letter-spacing="1">REST API + SERVICE ACCOUNT — 新功能</text>
+  <text x="660" y="306" font-size="16" fill="#FDE68A" font-weight="700">平台授權模式</text>
+  <text x="660" y="332" font-size="13" fill="#9CA3AF">Backend 以 app 身份授權一次</text>
+  <text x="660" y="352" font-size="13" fill="#9CA3AF">不需要個人 Canva 登入</text>
+  <text x="660" y="372" font-size="13" fill="#9CA3AF">計費集中到團隊帳號</text>
+  <text x="660" y="392" font-size="13" fill="#9CA3AF">Craft 模型可作為依賴項呼叫</text>
+
+  <!-- Service account note -->
+  <rect x="660" y="412" width="310" height="26" rx="4" fill="#1C1500"/>
+  <text x="672" y="430" font-size="12" fill="#F59E0B" font-weight="600">每團隊 1 個 service account · Business+ 方案</text>
+
+  <!-- Craft badge -->
+  <rect x="660" y="446" width="430" height="26" rx="4" fill="#0A0800" stroke="#2D1F00" stroke-width="1"/>
+  <text x="672" y="464" font-size="12" fill="#4B5563">Craft：設計訓練模型（非照片）· 可編輯輸出</text>
+
+  <!-- Bottom caption -->
+  <text x="104" y="558" font-size="13" fill="#374151">平台反轉完成：Canva 現在是 agent 在 backend 呼叫的基礎設施。</text>
+  <text x="104" y="578" font-size="13" fill="#374151">Canva Developer Platform · canva.com/newsroom · 2026 年 11 月 24 日</text>
+  <text x="104" y="606" font-size="13" fill="#374151">From a Senior UX Designer's desk</text>
+  <line x1="104" y1="626" x2="300" y2="626" stroke="#1C1500" stroke-width="1"/>
+</svg>
