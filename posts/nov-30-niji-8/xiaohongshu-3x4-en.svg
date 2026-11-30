@@ -1,0 +1,81 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent bar -->
+  <rect x="60" y="70" width="5" height="70" fill="#8B5CF6" rx="2"/>
+
+  <!-- Source label -->
+  <text x="80" y="93" font-size="11" fill="#8B5CF6" font-weight="600" letter-spacing="2">NIJI 8 · NOV 24, 2026 · MIDJOURNEY</text>
+
+  <!-- Main headline -->
+  <text x="80" y="133" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">Character consistency:</text>
+  <text x="80" y="175" font-size="38" fill="#A78BFA" font-weight="700" letter-spacing="-0.5">image, not text.</text>
+  <text x="80" y="217" font-size="22" fill="#6B7280" font-weight="400">Your character bible is now a file, not a paragraph.</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="244" x2="840" y2="244" stroke="#1A0D3A" stroke-width="1.5"/>
+
+  <!-- The Architecture Shift -->
+  <text x="80" y="278" font-size="11" fill="#8B5CF6" font-weight="700" letter-spacing="2">THE ARCHITECTURAL SHIFT</text>
+
+  <rect x="80" y="294" width="760" height="68" rx="6" fill="#080808" stroke="#374151" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="104" y="318" font-size="12" fill="#6B7280" font-weight="700">Niji 7 (early 2026)</text>
+  <text x="104" y="338" font-size="13" fill="#9CA3AF">Prompt-locked consistency: same words = same character</text>
+  <text x="104" y="356" font-size="12" fill="#4B5563">Relied on literal text interpretation · broke when you varied wording</text>
+
+  <rect x="80" y="370" width="760" height="68" rx="6" fill="#080808" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="104" y="394" font-size="12" fill="#8B5CF6" font-weight="700">Niji 8 (Nov 24, 2026)</text>
+  <text x="104" y="414" font-size="13" fill="#DDD6FE">Same words = variety (by design). Reference image = character.</text>
+  <text x="104" y="432" font-size="12" fill="#A78BFA">Edit feature: attach character sheet → pose into any background</text>
+
+  <!-- Divider 2 -->
+  <line x1="60" y1="456" x2="840" y2="456" stroke="#1A0D3A" stroke-width="1"/>
+
+  <!-- How edit feature works -->
+  <text x="80" y="484" font-size="11" fill="#8B5CF6" font-weight="700" letter-spacing="2">HOW THE EDIT FEATURE WORKS</text>
+
+  <rect x="80" y="500" width="760" height="52" rx="5" fill="#0D0A1A" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="104" y="520" font-size="13" fill="#A78BFA" font-weight="700">Step 1: Generate your character</text>
+  <text x="104" y="540" font-size="12" fill="#9CA3AF">Describe and generate until you find the right look. Save that image.</text>
+
+  <rect x="80" y="560" width="760" height="52" rx="5" fill="#0D0A1A" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="104" y="580" font-size="13" fill="#A78BFA" font-weight="700">Step 2: That image is now your character sheet</text>
+  <text x="104" y="600" font-size="12" fill="#9CA3AF">The visual is the source of truth. Not the text description.</text>
+
+  <rect x="80" y="620" width="760" height="52" rx="5" fill="#0D0A1A" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="104" y="640" font-size="13" fill="#A78BFA" font-weight="700">Step 3: Quick Edit on new scene</text>
+  <text x="104" y="660" font-size="12" fill="#9CA3AF">Attach character sheet + target background → "take character from img 1 into img 2"</text>
+
+  <rect x="80" y="680" width="760" height="40" rx="5" fill="#100C1E" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="104" y="705" font-size="12" fill="#DDD6FE" font-weight="600">Best: 2 images (sheet + scene) · 1 image also works, less control</text>
+
+  <!-- Divider 3 -->
+  <line x1="60" y1="738" x2="840" y2="738" stroke="#1A0D3A" stroke-width="1"/>
+
+  <!-- Convergence -->
+  <text x="80" y="766" font-size="11" fill="#8B5CF6" font-weight="700" letter-spacing="2">CONVERGING WITH LUMA — SAME WEEK</text>
+  <rect x="80" y="782" width="760" height="68" rx="6" fill="#080808" stroke="#6D28D9" stroke-width="1"/>
+  <text x="104" y="806" font-size="12" fill="#A78BFA" font-weight="700">Luma Character Library (Nov 25)</text>
+  <text x="104" y="826" font-size="13" fill="#DDD6FE">@character = face as named brand asset · same level as a wordmark</text>
+  <text x="104" y="844" font-size="12" fill="#6B7280">For video consistency · character face = visual asset, not text</text>
+
+  <text x="80" y="874" font-size="13" fill="#9CA3AF">Niji 8 (illustration) + Luma (video) = same conclusion, one week, independently.</text>
+  <text x="80" y="896" font-size="13" fill="#9CA3AF">A character's face is a visual asset you manage, not a prompt you repeat.</text>
+
+  <!-- Divider 4 -->
+  <line x1="60" y1="922" x2="840" y2="922" stroke="#1A0D3A" stroke-width="1"/>
+
+  <!-- Caveats -->
+  <text x="80" y="950" font-size="11" fill="#8B5CF6" font-weight="700" letter-spacing="2">HONEST CAVEATS</text>
+  <text x="80" y="974" font-size="13" fill="#6B7280">· Consistency claim: Midjourney's own launch video only. Not verified at scale.</text>
+  <text x="80" y="996" font-size="13" fill="#6B7280">· Hair bun drifts between shots in the launch video itself.</text>
+  <text x="80" y="1018" font-size="13" fill="#6B7280">· Edit limits + GPU cost: entirely undocumented. Watch plan usage.</text>
+  <text x="80" y="1040" font-size="13" fill="#6B7280">· Character sheet quality = output quality ceiling. Blurry input = worse output.</text>
+  <text x="80" y="1062" font-size="13" fill="#6B7280">· Niji 7 users: prompt-locked workflow breaks by design. Migration required.</text>
+  <text x="80" y="1084" font-size="13" fill="#6B7280">· Niji 8 is paid only. No free tier.</text>
+
+  <!-- Footer -->
+  <line x1="60" y1="1148" x2="840" y2="1148" stroke="#1A0D3A" stroke-width="1"/>
+  <text x="80" y="1172" font-size="12" fill="#374151">Niji 8 · nijijourney.com · Nov 24, 2026 · From a Senior UX Designer's desk</text>
+</svg>

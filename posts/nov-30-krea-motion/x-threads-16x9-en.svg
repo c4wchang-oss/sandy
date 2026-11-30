@@ -1,0 +1,72 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#F97316" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#F97316" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#F97316" font-weight="600" letter-spacing="2">KREA MOTION · NOV 26, 2026 · KREA.AI/MOTION</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">Code-driven motion graphics.</text>
+  <text x="104" y="208" font-size="44" fill="#FB923C" font-weight="700" letter-spacing="-1">Not diffusion.</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#1C1008" stroke-width="1.5"/>
+
+  <!-- Left panel: Diffusion video -->
+  <rect x="80" y="254" width="484" height="264" rx="8" fill="#0A0805" stroke="#374151" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="104" y="285" font-size="11" fill="#6B7280" font-weight="700" letter-spacing="2">DIFFUSION VIDEO MODELS</text>
+  <text x="104" y="315" font-size="14" fill="#D1D5DB" font-weight="600">Kling · Seedance · Veo 3</text>
+  <text x="104" y="339" font-size="13" fill="#6B7280">Good for: footage, B-roll, storytelling</text>
+  <text x="104" y="361" font-size="13" fill="#EF4444">Bad for: animated titles, UI demos, charts</text>
+  <text x="104" y="383" font-size="13" fill="#EF4444">Why: temporal drift + geometric warping</text>
+  <text x="104" y="405" font-size="13" fill="#EF4444">Text rendered inconsistently frame to frame</text>
+  <rect x="104" y="426" width="434" height="28" rx="4" fill="#1A0A08"/>
+  <text x="118" y="445" font-size="12" fill="#6B7280">Approximation is the architecture — wrong for precision work</text>
+
+  <!-- Arrow -->
+  <text x="583" y="393" font-size="28" fill="#F97316" font-weight="300">vs</text>
+
+  <!-- Right panel: Code-driven -->
+  <rect x="636" y="254" width="484" height="264" rx="8" fill="#080808" stroke="#F97316" stroke-width="1.5"/>
+  <text x="660" y="285" font-size="11" fill="#F97316" font-weight="700" letter-spacing="2">KREA MOTION — CODE-DRIVEN (FABLE 5.2)</text>
+  <text x="660" y="315" font-size="14" fill="#FED7AA" font-weight="600">Animated titles · UI animations · Charts</text>
+  <text x="660" y="339" font-size="13" fill="#FB923C">No temporal drift (computed, not approximated)</text>
+  <text x="660" y="361" font-size="13" fill="#FB923C">No geometric warping (shapes stay shapes)</text>
+  <text x="660" y="383" font-size="13" fill="#FB923C">Text renders correctly (literal, not synthesized)</text>
+
+  <!-- Feature badges -->
+  <rect x="660" y="406" width="148" height="26" rx="4" fill="#1C0E04"/>
+  <text x="672" y="424" font-size="11" fill="#FB923C" font-weight="600">Title presets</text>
+
+  <rect x="818" y="406" width="148" height="26" rx="4" fill="#1C0E04"/>
+  <text x="830" y="424" font-size="11" fill="#FB923C" font-weight="600">UI animation presets</text>
+
+  <rect x="660" y="440" width="148" height="26" rx="4" fill="#1C0E04"/>
+  <text x="672" y="458" font-size="11" fill="#FB923C" font-weight="600">Chart presets</text>
+
+  <rect x="818" y="440" width="148" height="26" rx="4" fill="#1C0E04"/>
+  <text x="830" y="458" font-size="11" fill="#FB923C" font-weight="600">MCP-scriptable (5 at once)</text>
+
+  <rect x="660" y="474" width="434" height="22" rx="4" fill="#100804"/>
+  <text x="674" y="490" font-size="11" fill="#6B7280">Free to try · commercial license on paid plans · cost per gen unstated</text>
+
+  <!-- Bottom caption -->
+  <text x="104" y="558" font-size="13" fill="#374151">The question isn't "can it make videos?" It's: which layers need creative generation, and which need geometric precision?</text>
+  <text x="104" y="580" font-size="13" fill="#374151">Krea Motion · krea.ai/motion · Nov 26, 2026</text>
+  <text x="104" y="606" font-size="13" fill="#374151">From a Senior UX Designer's desk</text>
+  <line x1="104" y1="626" x2="300" y2="626" stroke="#1C1008" stroke-width="1"/>
+</svg>

@@ -1,0 +1,92 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent bar -->
+  <rect x="60" y="70" width="5" height="70" fill="#F97316" rx="2"/>
+
+  <!-- Source label -->
+  <text x="80" y="93" font-size="11" fill="#F97316" font-weight="600" letter-spacing="2">KREA MOTION · NOV 26, 2026</text>
+
+  <!-- Main headline -->
+  <text x="80" y="133" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">Code-driven motion</text>
+  <text x="80" y="175" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">graphics.</text>
+  <text x="80" y="217" font-size="38" fill="#FB923C" font-weight="700" letter-spacing="-0.5">Not diffusion.</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="244" x2="840" y2="244" stroke="#1C1008" stroke-width="1.5"/>
+
+  <!-- The Core Distinction -->
+  <text x="80" y="278" font-size="11" fill="#F97316" font-weight="700" letter-spacing="2">THE CORE DISTINCTION</text>
+
+  <rect x="80" y="294" width="760" height="88" rx="6" fill="#080808" stroke="#374151" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="104" y="319" font-size="13" fill="#9CA3AF" font-weight="700">Diffusion models (Kling, Seedance, Veo 3)</text>
+  <text x="104" y="339" font-size="12" fill="#6B7280">Good at: footage, B-roll, storytelling</text>
+  <text x="104" y="357" font-size="12" fill="#EF4444">Bad at: titles, UI demos, charts — temporal drift + warping</text>
+  <text x="104" y="375" font-size="12" fill="#4B5563">Approximation architecture = wrong for precision layers</text>
+
+  <rect x="80" y="390" width="760" height="88" rx="6" fill="#080808" stroke="#F97316" stroke-width="1"/>
+  <text x="104" y="415" font-size="13" fill="#FB923C" font-weight="700">Krea Motion — Fable 5.2 (code reasoning model)</text>
+  <text x="104" y="435" font-size="12" fill="#FED7AA">No temporal drift · no warping · correct text rendering</text>
+  <text x="104" y="453" font-size="12" fill="#FED7AA">Geometric precision — animation written as code</text>
+  <text x="104" y="471" font-size="12" fill="#4B5563">Right architecture for titles, UI mockups, data charts</text>
+
+  <!-- Divider 2 -->
+  <line x1="60" y1="496" x2="840" y2="496" stroke="#1C1008" stroke-width="1"/>
+
+  <!-- What ships -->
+  <text x="80" y="524" font-size="11" fill="#F97316" font-weight="700" letter-spacing="2">WHAT IT SHIPS WITH</text>
+
+  <rect x="80" y="540" width="760" height="52" rx="5" fill="#0D0906" stroke="#F97316" stroke-width="1"/>
+  <text x="104" y="560" font-size="13" fill="#FB923C" font-weight="700">Animated title presets</text>
+  <text x="104" y="580" font-size="12" fill="#9CA3AF">Kinetic typography for social, launch, announcements</text>
+
+  <rect x="80" y="600" width="760" height="52" rx="5" fill="#0D0906" stroke="#F97316" stroke-width="1"/>
+  <text x="104" y="620" font-size="13" fill="#FB923C" font-weight="700">UI-style animation presets</text>
+  <text x="104" y="640" font-size="12" fill="#9CA3AF">Interface mockup animations, demo flow walkthroughs</text>
+
+  <rect x="80" y="660" width="760" height="52" rx="5" fill="#0D0906" stroke="#F97316" stroke-width="1"/>
+  <text x="104" y="680" font-size="13" fill="#FB923C" font-weight="700">Animated chart presets</text>
+  <text x="104" y="700" font-size="12" fill="#9CA3AF">Data visualization in motion — chart builds, metric reveals</text>
+
+  <rect x="80" y="720" width="760" height="52" rx="5" fill="#0D0906" stroke="#F97316" stroke-width="1"/>
+  <text x="104" y="740" font-size="13" fill="#FB923C" font-weight="700">MCP-scriptable (Krea MCP)</text>
+  <text x="104" y="760" font-size="12" fill="#9CA3AF">Up to 5 Motion exports at once from Claude Code or Cursor</text>
+
+  <!-- Divider 3 -->
+  <line x1="60" y1="790" x2="840" y2="790" stroke="#1C1008" stroke-width="1"/>
+
+  <!-- When to use -->
+  <text x="80" y="818" font-size="11" fill="#F97316" font-weight="700" letter-spacing="2">DIFFUSION VS CODE — WHICH LAYER</text>
+
+  <rect x="80" y="834" width="366" height="130" rx="6" fill="#080808" stroke="#374151" stroke-width="1"/>
+  <text x="100" y="858" font-size="12" fill="#9CA3AF" font-weight="700">Use diffusion video</text>
+  <text x="100" y="878" font-size="12" fill="#6B7280">Product footage</text>
+  <text x="100" y="898" font-size="12" fill="#6B7280">B-roll and storytelling</text>
+  <text x="100" y="918" font-size="12" fill="#6B7280">Realistic scene generation</text>
+  <text x="100" y="938" font-size="12" fill="#6B7280">Creative, generative output</text>
+  <text x="100" y="958" font-size="12" fill="#4B5563">Kling, Seedance, Veo 3</text>
+
+  <rect x="454" y="834" width="366" height="130" rx="6" fill="#080808" stroke="#F97316" stroke-width="1"/>
+  <text x="474" y="858" font-size="12" fill="#FB923C" font-weight="700">Use Krea Motion</text>
+  <text x="474" y="878" font-size="12" fill="#FED7AA">Animated titles + kinetic text</text>
+  <text x="474" y="898" font-size="12" fill="#FED7AA">UI demo animations</text>
+  <text x="474" y="918" font-size="12" fill="#FED7AA">Data charts in motion</text>
+  <text x="474" y="938" font-size="12" fill="#FED7AA">Lower thirds, social graphics</text>
+  <text x="474" y="958" font-size="12" fill="#4B5563">Precision, structured output</text>
+
+  <!-- Divider 4 -->
+  <line x1="60" y1="982" x2="840" y2="982" stroke="#1C1008" stroke-width="1"/>
+
+  <!-- Caveats -->
+  <text x="80" y="1010" font-size="11" fill="#F97316" font-weight="700" letter-spacing="2">HONEST CAVEATS</text>
+  <text x="80" y="1034" font-size="13" fill="#6B7280">· Free to try, but commercial license on paid plans (Basic $9/mo)</text>
+  <text x="80" y="1056" font-size="13" fill="#6B7280">· Cost per generation: unstated — can't evaluate real workflow cost yet</text>
+  <text x="80" y="1078" font-size="13" fill="#6B7280">· Export specs (resolution, duration, aspect ratio): not published at launch</text>
+  <text x="80" y="1100" font-size="13" fill="#6B7280">· Not a full motion design tool — complex animation still After Effects</text>
+  <text x="80" y="1122" font-size="13" fill="#6B7280">· MCP: 5 concurrent exports. Useful, not unlimited.</text>
+
+  <!-- Footer -->
+  <line x1="60" y1="1148" x2="840" y2="1148" stroke="#1C1008" stroke-width="1"/>
+  <text x="80" y="1172" font-size="12" fill="#374151">Krea Motion · krea.ai/motion · Nov 26, 2026 · From a Senior UX Designer's desk</text>
+</svg>
