@@ -1,0 +1,92 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent bar -->
+  <rect x="60" y="70" width="5" height="70" fill="#F97316" rx="2"/>
+
+  <!-- Source label -->
+  <text x="80" y="93" font-size="11" fill="#F97316" font-weight="600" letter-spacing="2">KREA MOTION · 2026年11月26日</text>
+
+  <!-- Main headline -->
+  <text x="80" y="133" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">程式碼驅動的</text>
+  <text x="80" y="175" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">動態圖形。</text>
+  <text x="80" y="217" font-size="38" fill="#FB923C" font-weight="700" letter-spacing="-0.5">不是 Diffusion。</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="244" x2="840" y2="244" stroke="#1C1008" stroke-width="1.5"/>
+
+  <!-- The Core Distinction -->
+  <text x="80" y="278" font-size="11" fill="#F97316" font-weight="700" letter-spacing="2">核心差異</text>
+
+  <rect x="80" y="294" width="760" height="88" rx="6" fill="#080808" stroke="#374151" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="104" y="319" font-size="13" fill="#9CA3AF" font-weight="700">Diffusion 模型（Kling、Seedance、Veo 3）</text>
+  <text x="104" y="339" font-size="12" fill="#6B7280">擅長：素材、B-roll、敘事影片</text>
+  <text x="104" y="357" font-size="12" fill="#EF4444">不擅長：標題、UI demo、圖表——時間漂移 + 幾何扭曲</text>
+  <text x="104" y="375" font-size="12" fill="#4B5563">近似值架構 = 對精確圖層來說是錯的</text>
+
+  <rect x="80" y="390" width="760" height="88" rx="6" fill="#080808" stroke="#F97316" stroke-width="1"/>
+  <text x="104" y="415" font-size="13" fill="#FB923C" font-weight="700">Krea Motion — Fable 5.2（程式碼推理模型）</text>
+  <text x="104" y="435" font-size="12" fill="#FED7AA">無時間漂移 · 無幾何扭曲 · 文字正確渲染</text>
+  <text x="104" y="453" font-size="12" fill="#FED7AA">幾何精確——動畫用程式碼寫成</text>
+  <text x="104" y="471" font-size="12" fill="#4B5563">標題、UI mockup、數據圖表的正確架構</text>
+
+  <!-- Divider 2 -->
+  <line x1="60" y1="496" x2="840" y2="496" stroke="#1C1008" stroke-width="1"/>
+
+  <!-- What ships -->
+  <text x="80" y="524" font-size="11" fill="#F97316" font-weight="700" letter-spacing="2">推出了什麼</text>
+
+  <rect x="80" y="540" width="760" height="52" rx="5" fill="#0D0906" stroke="#F97316" stroke-width="1"/>
+  <text x="104" y="560" font-size="13" fill="#FB923C" font-weight="700">動畫標題 preset</text>
+  <text x="104" y="580" font-size="12" fill="#9CA3AF">社群貼文、發表、公告用 kinetic typography</text>
+
+  <rect x="80" y="600" width="760" height="52" rx="5" fill="#0D0906" stroke="#F97316" stroke-width="1"/>
+  <text x="104" y="620" font-size="13" fill="#FB923C" font-weight="700">UI 風格動畫 preset</text>
+  <text x="104" y="640" font-size="12" fill="#9CA3AF">介面 mockup 動畫、demo flow 演示</text>
+
+  <rect x="80" y="660" width="760" height="52" rx="5" fill="#0D0906" stroke="#F97316" stroke-width="1"/>
+  <text x="104" y="680" font-size="13" fill="#FB923C" font-weight="700">動畫圖表 preset</text>
+  <text x="104" y="700" font-size="12" fill="#9CA3AF">動態數據視覺化——圖表建立、指標顯示</text>
+
+  <rect x="80" y="720" width="760" height="52" rx="5" fill="#0D0906" stroke="#F97316" stroke-width="1"/>
+  <text x="104" y="740" font-size="13" fill="#FB923C" font-weight="700">MCP 腳本化（Krea MCP）</text>
+  <text x="104" y="760" font-size="12" fill="#9CA3AF">從 Claude Code 或 Cursor 一次最多 5 個 Motion 匯出</text>
+
+  <!-- Divider 3 -->
+  <line x1="60" y1="790" x2="840" y2="790" stroke="#1C1008" stroke-width="1"/>
+
+  <!-- When to use -->
+  <text x="80" y="818" font-size="11" fill="#F97316" font-weight="700" letter-spacing="2">DIFFUSION 還是程式碼——看是哪一層</text>
+
+  <rect x="80" y="834" width="366" height="130" rx="6" fill="#080808" stroke="#374151" stroke-width="1"/>
+  <text x="100" y="858" font-size="12" fill="#9CA3AF" font-weight="700">用 diffusion 影片</text>
+  <text x="100" y="878" font-size="12" fill="#6B7280">產品素材</text>
+  <text x="100" y="898" font-size="12" fill="#6B7280">B-roll 和敘事影片</text>
+  <text x="100" y="918" font-size="12" fill="#6B7280">逼真場景生成</text>
+  <text x="100" y="938" font-size="12" fill="#6B7280">創意、生成式輸出</text>
+  <text x="100" y="958" font-size="12" fill="#4B5563">Kling, Seedance, Veo 3</text>
+
+  <rect x="454" y="834" width="366" height="130" rx="6" fill="#080808" stroke="#F97316" stroke-width="1"/>
+  <text x="474" y="858" font-size="12" fill="#FB923C" font-weight="700">用 Krea Motion</text>
+  <text x="474" y="878" font-size="12" fill="#FED7AA">動畫標題 + kinetic text</text>
+  <text x="474" y="898" font-size="12" fill="#FED7AA">UI demo 動畫</text>
+  <text x="474" y="918" font-size="12" fill="#FED7AA">動態數據圖表</text>
+  <text x="474" y="938" font-size="12" fill="#FED7AA">Lower thirds、社群圖形</text>
+  <text x="474" y="958" font-size="12" fill="#4B5563">精確、結構化輸出</text>
+
+  <!-- Divider 4 -->
+  <line x1="60" y1="982" x2="840" y2="982" stroke="#1C1008" stroke-width="1"/>
+
+  <!-- Caveats -->
+  <text x="80" y="1010" font-size="11" fill="#F97316" font-weight="700" letter-spacing="2">誠實的說明</text>
+  <text x="80" y="1034" font-size="13" fill="#6B7280">· 可免費試用，但商業授權需付費方案（Basic $9/月）</text>
+  <text x="80" y="1056" font-size="13" fill="#6B7280">· 每次生成費用未公布——目前無法評估實際工作流程成本</text>
+  <text x="80" y="1078" font-size="13" fill="#6B7280">· 匯出規格（解析度、時長、長寬比）：推出時未公布</text>
+  <text x="80" y="1100" font-size="13" fill="#6B7280">· 不是完整的動態設計工具——複雜動畫仍需 After Effects</text>
+  <text x="80" y="1122" font-size="13" fill="#6B7280">· MCP：5 個並行匯出。有用，不是無限。</text>
+
+  <!-- Footer -->
+  <line x1="60" y1="1148" x2="840" y2="1148" stroke="#1C1008" stroke-width="1"/>
+  <text x="80" y="1172" font-size="12" fill="#374151">Krea Motion · krea.ai/motion · 2026年11月26日 · 資深 UX 設計師的觀點</text>
+</svg>
