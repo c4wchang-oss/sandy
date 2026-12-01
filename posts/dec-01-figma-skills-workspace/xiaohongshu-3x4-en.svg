@@ -1,0 +1,83 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent bar -->
+  <rect x="60" y="70" width="5" height="70" fill="#8B5CF6" rx="2"/>
+
+  <!-- Source label -->
+  <text x="80" y="93" font-size="11" fill="#8B5CF6" font-weight="600" letter-spacing="2">FIGMA · NOV 30, 2026 · ENTERPRISE</text>
+
+  <!-- Main headline -->
+  <text x="80" y="133" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">Figma Skills:</text>
+  <text x="80" y="175" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">The governance tier</text>
+  <text x="80" y="217" font-size="38" fill="#A78BFA" font-weight="700" letter-spacing="-0.5">you didn't know was missing.</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="244" x2="840" y2="244" stroke="#120E1E" stroke-width="1.5"/>
+
+  <!-- What are skills -->
+  <text x="80" y="278" font-size="11" fill="#8B5CF6" font-weight="700" letter-spacing="2">WHAT FIGMA SKILLS ARE</text>
+
+  <rect x="80" y="294" width="760" height="68" rx="6" fill="#080810" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="104" y="319" font-size="13" fill="#A78BFA" font-weight="700">Instructions the agent reads before working in your file</text>
+  <text x="104" y="339" font-size="12" fill="#6B7280">Defines: which components to use, what to avoid, naming rules, a11y standards</text>
+  <text x="104" y="357" font-size="12" fill="#4B5563">Good skills → system-matched output. Weak/no skills → generic output.</text>
+
+  <!-- Divider 2 -->
+  <line x1="60" y1="380" x2="840" y2="380" stroke="#120E1E" stroke-width="1"/>
+
+  <!-- Governance tiers section -->
+  <text x="80" y="408" font-size="11" fill="#8B5CF6" font-weight="700" letter-spacing="2">THE 4-TIER GOVERNANCE STACK</text>
+
+  <rect x="80" y="424" width="760" height="52" rx="5" fill="#060810" stroke="#374151" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="104" y="444" font-size="12" fill="#6B7280" font-weight="700">① Personal</text>
+  <text x="104" y="462" font-size="11" fill="#4B5563">Only you. No sharing benefit. No scale.</text>
+
+  <rect x="80" y="484" width="760" height="52" rx="5" fill="#060810" stroke="#374151" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="104" y="504" font-size="12" fill="#6B7280" font-weight="700">② Team</text>
+  <text x="104" y="522" font-size="11" fill="#4B5563">Your team only. Too narrow for platform design team investment.</text>
+
+  <rect x="80" y="544" width="760" height="68" rx="5" fill="#120E1E" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="104" y="566" font-size="13" fill="#A78BFA" font-weight="700">③ Workspace ← NEW (Nov 30, Enterprise)</text>
+  <text x="104" y="586" font-size="12" fill="#A78BFA">Dept / business unit layer. Platform team → workspace.</text>
+  <text x="104" y="604" font-size="11" fill="#8B5CF6">Product teams supplement at team level. Neither overwrites.</text>
+
+  <rect x="80" y="620" width="760" height="52" rx="5" fill="#060810" stroke="#374151" stroke-width="1"/>
+  <text x="104" y="640" font-size="12" fill="#6B7280" font-weight="700">④ Organization</text>
+  <text x="104" y="658" font-size="11" fill="#4B5563">Entire org. Admin-managed. Universal standards only.</text>
+
+  <!-- Divider 3 -->
+  <line x1="60" y1="690" x2="840" y2="690" stroke="#120E1E" stroke-width="1"/>
+
+  <!-- Who cares -->
+  <text x="80" y="718" font-size="11" fill="#8B5CF6" font-weight="700" letter-spacing="2">WHO THIS MATTERS TO</text>
+
+  <rect x="80" y="734" width="760" height="52" rx="5" fill="#0A0810" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="104" y="754" font-size="12" fill="#A78BFA" font-weight="700">Design Systems Lead / DesignOps @ Enterprise</text>
+  <text x="104" y="772" font-size="11" fill="#6B7280">"Who owns the AI skill generating our components?" — now has infrastructure</text>
+
+  <rect x="80" y="794" width="760" height="52" rx="5" fill="#060810" stroke="#374151" stroke-width="1"/>
+  <text x="104" y="814" font-size="12" fill="#6B7280" font-weight="700">Team designers</text>
+  <text x="104" y="832" font-size="11" fill="#4B5563">Invisible to daily work. Someone above you manages this.</text>
+
+  <!-- Divider 4 -->
+  <line x1="60" y1="862" x2="840" y2="862" stroke="#120E1E" stroke-width="1"/>
+
+  <!-- Caveats -->
+  <text x="80" y="890" font-size="11" fill="#8B5CF6" font-weight="700" letter-spacing="2">HONEST CAVEATS</text>
+  <text x="80" y="914" font-size="13" fill="#6B7280">· Enterprise only — Professional/Starter still can't do this</text>
+  <text x="80" y="936" font-size="13" fill="#6B7280">· Cross-tool skills governance still unsolved (Figma vs Claude vs Cursor)</text>
+  <text x="80" y="958" font-size="13" fill="#6B7280">· Workspace vs team skill precedence: Figma needs to publish rules</text>
+  <text x="80" y="980" font-size="13" fill="#6B7280">· Quality ceiling still applies: workspace distributes what you authored</text>
+
+  <!-- Signal box -->
+  <rect x="80" y="1008" width="760" height="68" rx="6" fill="#0A0810" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="104" y="1032" font-size="13" fill="#A78BFA" font-weight="700">The signal: Skills are now governed artifacts in Figma</text>
+  <text x="104" y="1052" font-size="12" fill="#6B7280">Same governance primitives as files + components: ownership, publishing scope,</text>
+  <text x="104" y="1070" font-size="12" fill="#6B7280">distribution access. Category change from helper doc to org infrastructure.</text>
+
+  <!-- Footer -->
+  <line x1="60" y1="1148" x2="840" y2="1148" stroke="#120E1E" stroke-width="1"/>
+  <text x="80" y="1172" font-size="12" fill="#374151">Figma Skills Workspace · figma.com/release-notes · Nov 30, 2026 · From a Senior UX Designer's desk</text>
+</svg>

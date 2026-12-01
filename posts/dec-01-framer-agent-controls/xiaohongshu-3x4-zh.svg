@@ -1,0 +1,92 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent bar -->
+  <rect x="60" y="70" width="5" height="70" fill="#3B82F6" rx="2"/>
+
+  <!-- Source label -->
+  <text x="80" y="93" font-size="11" fill="#3B82F6" font-weight="600" letter-spacing="2">FRAMER AGENT · 2026年11月30日</text>
+
+  <!-- Main headline -->
+  <text x="80" y="133" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">Properties Panel</text>
+  <text x="80" y="175" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">搬進</text>
+  <text x="80" y="217" font-size="38" fill="#60A5FA" font-weight="700" letter-spacing="-0.5">Chat 裡了。</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="244" x2="840" y2="244" stroke="#0D1A2E" stroke-width="1.5"/>
+
+  <!-- The Core Interaction Change -->
+  <text x="80" y="278" font-size="11" fill="#3B82F6" font-weight="700" letter-spacing="2">互動模式的改變</text>
+
+  <rect x="80" y="294" width="760" height="88" rx="6" fill="#080810" stroke="#374151" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="104" y="319" font-size="13" fill="#9CA3AF" font-weight="700">以前：切換 Tab</text>
+  <text x="104" y="339" font-size="12" fill="#6B7280">請 Agent → 喜歡80% → 離開 chat → Style tab</text>
+  <text x="104" y="357" font-size="12" fill="#EF4444">→ 手動調整 → 回到 chat。每次工作×30次。</text>
+  <text x="104" y="375" font-size="12" fill="#4B5563">隱形摩擦，持續累積的 context-switching 成本</text>
+
+  <rect x="80" y="390" width="760" height="88" rx="6" fill="#080810" stroke="#3B82F6" stroke-width="1"/>
+  <text x="104" y="415" font-size="13" fill="#60A5FA" font-weight="700">現在：控件在 Chat 裡</text>
+  <text x="104" y="435" font-size="12" fill="#93C5FD">請 Agent → 結果生成 → 控件出現在聊天框裡</text>
+  <text x="104" y="453" font-size="12" fill="#93C5FD">在對話裡微調 spacing、顏色、字型、陰影、動態</text>
+  <text x="104" y="471" font-size="12" fill="#4B5563">同一個對話。不需要切換 tab。</text>
+
+  <!-- Divider 2 -->
+  <line x1="60" y1="496" x2="840" y2="496" stroke="#0D1A2E" stroke-width="1"/>
+
+  <!-- The Convergence Pattern -->
+  <text x="80" y="524" font-size="11" fill="#3B82F6" font-weight="700" letter-spacing="2">三個月內的收斂 — 三個工具，同一個答案</text>
+
+  <rect x="80" y="540" width="760" height="52" rx="5" fill="#060E1A" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="104" y="560" font-size="12" fill="#9CA3AF" font-weight="700">① Adobe Claude plugin — 9月26日</text>
+  <text x="104" y="578" font-size="11" fill="#6B7280">用 chat 描述 → 直接在原地手動編輯，不切換模式</text>
+
+  <rect x="80" y="600" width="760" height="52" rx="5" fill="#060E1A" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="104" y="620" font-size="12" fill="#9CA3AF" font-weight="700">② Hexby — 11月29日</text>
+  <text x="104" y="638" font-size="11" fill="#6B7280">Design mode + AI Agent 在同一個 canvas 並存</text>
+
+  <rect x="80" y="660" width="760" height="52" rx="5" fill="#0A1628" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="104" y="680" font-size="12" fill="#60A5FA" font-weight="700">③ Framer Agent — 11月30日 ← 新</text>
+  <text x="104" y="698" font-size="11" fill="#93C5FD">Properties Panel 控件出現在 chat 本身裡</text>
+
+  <!-- Divider 3 -->
+  <line x1="60" y1="730" x2="840" y2="730" stroke="#0D1A2E" stroke-width="1"/>
+
+  <!-- Why they converged -->
+  <text x="80" y="758" font-size="11" fill="#3B82F6" font-weight="700" letter-spacing="2">為什麼都收斂到這裡</text>
+
+  <rect x="80" y="774" width="366" height="130" rx="6" fill="#080810" stroke="#374151" stroke-width="1"/>
+  <text x="100" y="798" font-size="12" fill="#9CA3AF" font-weight="700">自然語言擅長的：</text>
+  <text x="100" y="818" font-size="12" fill="#6B7280">「讓它更有空間感」</text>
+  <text x="100" y="838" font-size="12" fill="#6B7280">「card 太重了」</text>
+  <text x="100" y="858" font-size="12" fill="#6B7280">「這裡需要更多呼吸空間」</text>
+  <text x="100" y="878" font-size="12" fill="#4B5563">→ 意圖和方向</text>
+  <text x="100" y="898" font-size="12" fill="#4B5563">→ AI 很擅長理解</text>
+
+  <rect x="454" y="774" width="366" height="130" rx="6" fill="#080810" stroke="#3B82F6" stroke-width="1"/>
+  <text x="474" y="798" font-size="12" fill="#60A5FA" font-weight="700">自然語言不擅長的：</text>
+  <text x="474" y="818" font-size="12" fill="#93C5FD">「14px，不是16px，14px」</text>
+  <text x="474" y="838" font-size="12" fill="#93C5FD">「精確的 1.5px border」</text>
+  <text x="474" y="858" font-size="12" fill="#93C5FD">「精確旋轉2度」</text>
+  <text x="474" y="878" font-size="12" fill="#4B5563">→ 精確數值</text>
+  <text x="474" y="898" font-size="12" fill="#4B5563">→ 需要 slider，不是文字</text>
+
+  <!-- Divider 4 -->
+  <line x1="60" y1="922" x2="840" y2="922" stroke="#0D1A2E" stroke-width="1"/>
+
+  <!-- Caveats -->
+  <text x="80" y="950" font-size="11" fill="#3B82F6" font-weight="700" letter-spacing="2">說實話</text>
+  <text x="80" y="974" font-size="13" fill="#6B7280">· 不是完整的 Properties Panel，控件面是有限的</text>
+  <text x="80" y="996" font-size="13" fill="#6B7280">· Custom controls 需要你知道怎麼描述才會出現</text>
+  <text x="80" y="1018" font-size="13" fill="#6B7280">· 複雜的多屬性編輯還是需要切換到 Style mode</text>
+  <text x="80" y="1040" font-size="13" fill="#6B7280">· Chat 裡微調 ≠ 直接操作，還是有一層轉譯</text>
+
+  <!-- Pattern name -->
+  <rect x="80" y="1068" width="760" height="52" rx="6" fill="#0A1628" stroke="#3B82F6" stroke-width="1"/>
+  <text x="104" y="1090" font-size="13" fill="#60A5FA" font-weight="700">Pattern：Progressive disclosure 在 interaction layer</text>
+  <text x="104" y="1110" font-size="12" fill="#374151">不是在切換模式。是在需要的時候讓正確模式出現。</text>
+
+  <!-- Footer -->
+  <line x1="60" y1="1148" x2="840" y2="1148" stroke="#0D1A2E" stroke-width="1"/>
+  <text x="80" y="1172" font-size="12" fill="#374151">Framer Agent · framer.com · Nov 30, 2026 · 資深 UX 設計師的觀察</text>
+</svg>
