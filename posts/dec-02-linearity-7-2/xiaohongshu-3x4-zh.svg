@@ -1,0 +1,89 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent bar -->
+  <rect x="60" y="70" width="5" height="70" fill="#10B981" rx="2"/>
+
+  <!-- Source label -->
+  <text x="80" y="93" font-size="11" fill="#10B981" font-weight="600" letter-spacing="2">LINEARITY CURVE 7.2 · DEC 1, 2026</text>
+
+  <!-- Main headline -->
+  <text x="80" y="133" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">AI 讀取你的圖片。</text>
+  <text x="80" y="175" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">不再需要你</text>
+  <text x="80" y="217" font-size="38" fill="#6EE7B7" font-weight="700" letter-spacing="-0.5">分類圖片類型。</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="244" x2="840" y2="244" stroke="#061A0F" stroke-width="1.5"/>
+
+  <!-- The two key features -->
+  <text x="80" y="278" font-size="11" fill="#10B981" font-weight="700" letter-spacing="2">7.2 更新了什麼</text>
+
+  <rect x="80" y="294" width="760" height="88" rx="6" fill="#080810" stroke="#374151" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="104" y="319" font-size="13" fill="#9CA3AF" font-weight="700">之前：4 步驟手動分類</text>
+  <text x="104" y="339" font-size="12" fill="#6B7280">選類型 → 調複雜度 → 調對比 → 描繪</text>
+  <text x="104" y="357" font-size="12" fill="#EF4444">你自己判斷，不是工具判斷</text>
+  <text x="104" y="375" font-size="12" fill="#4B5563">模糊或難分類的來源容易出問題</text>
+
+  <rect x="80" y="390" width="760" height="88" rx="6" fill="#080810" stroke="#10B981" stroke-width="1"/>
+  <text x="104" y="415" font-size="13" fill="#6EE7B7" font-weight="700">之後：Automatic 模式</text>
+  <text x="104" y="435" font-size="12" fill="#6EE7B7">放入圖片 → Automatic → AI 分類 → 乾淨向量</text>
+  <text x="104" y="453" font-size="12" fill="#6EE7B7">0 個滑桿。0 個類型選擇。模糊來源也能用。</text>
+  <text x="104" y="471" font-size="12" fill="#4B5563">需要自己控制時，手動模式仍然可用</text>
+
+  <!-- Divider 2 -->
+  <line x1="60" y1="496" x2="840" y2="496" stroke="#061A0F" stroke-width="1"/>
+
+  <!-- In-place editing -->
+  <text x="80" y="524" font-size="11" fill="#10B981" font-weight="700" letter-spacing="2">另外：原位圖片編輯</text>
+
+  <rect x="80" y="540" width="760" height="52" rx="5" fill="#040E07" stroke="#047857" stroke-width="1"/>
+  <text x="104" y="560" font-size="12" fill="#6EE7B7" font-weight="700">選取 canvas 上的圖片 →「Edit with AI」→ 描述要改什麼</text>
+  <text x="104" y="578" font-size="11" fill="#6B7280">換背景、改顏色、移除物件——全部不離開 Curve</text>
+
+  <rect x="80" y="600" width="760" height="52" rx="5" fill="#040E07" stroke="#047857" stroke-width="1"/>
+  <text x="104" y="620" font-size="12" fill="#6EE7B7" font-weight="700">不需要匯出 → 編輯 → 重新匯入的循環</text>
+  <text x="104" y="638" font-size="11" fill="#6B7280">檔案留在你的設計工作流。編輯在 Curve 內部發生。</text>
+
+  <!-- Divider 3 -->
+  <line x1="60" y1="668" x2="840" y2="668" stroke="#061A0F" stroke-width="1"/>
+
+  <!-- The pattern -->
+  <text x="80" y="696" font-size="11" fill="#10B981" font-weight="700" letter-spacing="2">值得注意的模式</text>
+
+  <rect x="80" y="712" width="366" height="130" rx="6" fill="#080810" stroke="#374151" stroke-width="1"/>
+  <text x="100" y="736" font-size="12" fill="#9CA3AF" font-weight="700">10/17 — 輸出方向</text>
+  <text x="100" y="756" font-size="12" fill="#6B7280">Linearity Vector 1.0</text>
+  <text x="100" y="776" font-size="12" fill="#6B7280">Prompt → 可編輯設計結構</text>
+  <text x="100" y="796" font-size="12" fill="#6B7280">（live text、品牌顏色、</text>
+  <text x="100" y="816" font-size="12" fill="#6B7280">向量路徑）</text>
+  <text x="100" y="836" font-size="11" fill="#374151">AI 從頭生成</text>
+
+  <rect x="454" y="712" width="366" height="130" rx="6" fill="#080810" stroke="#10B981" stroke-width="1"/>
+  <text x="474" y="736" font-size="12" fill="#6EE7B7" font-weight="700">12/1 — 輸入方向 ← 全新</text>
+  <text x="474" y="756" font-size="12" fill="#6EE7B7">Linearity 7.2</text>
+  <text x="474" y="776" font-size="12" fill="#6EE7B7">現有圖片 → AI 讀取</text>
+  <text x="474" y="796" font-size="12" fill="#6EE7B7">並處理 → 仍可編輯</text>
+  <text x="474" y="816" font-size="12" fill="#6EE7B7">的輸出</text>
+  <text x="474" y="836" font-size="11" fill="#374151">AI 理解你帶來的東西</text>
+
+  <!-- Divider 4 -->
+  <line x1="60" y1="860" x2="840" y2="860" stroke="#061A0F" stroke-width="1"/>
+
+  <!-- Reference beats description -->
+  <text x="80" y="888" font-size="11" fill="#10B981" font-weight="700" letter-spacing="2">模式：REFERENCE BEATS DESCRIPTION</text>
+  <text x="80" y="912" font-size="13" fill="#D1D5DB">應用於工具「輸入」，不只是輸出。</text>
+  <text x="80" y="934" font-size="13" fill="#6B7280">AI 讀取圖片裡真實有什麼 → 比你標記圖片類型</text>
+  <text x="80" y="956" font-size="13" fill="#6B7280">更準確的分類結果。Brief 就是圖片本身。</text>
+
+  <!-- Honest caveats -->
+  <rect x="80" y="978" width="760" height="68" rx="6" fill="#040E07" stroke="#047857" stroke-width="1"/>
+  <text x="104" y="1000" font-size="12" fill="#047857" font-weight="700">誠實的注意事項</text>
+  <text x="104" y="1018" font-size="11" fill="#6B7280">· AI Automatic 需要網路——雲端依賴</text>
+  <text x="104" y="1036" font-size="11" fill="#6B7280">· 原位編輯 = 像素編輯，不是向量。需要乾淨路徑時再描繪。</text>
+
+  <!-- Footer -->
+  <line x1="60" y1="1074" x2="840" y2="1074" stroke="#061A0F" stroke-width="1"/>
+  <text x="80" y="1098" font-size="12" fill="#374151">Linearity Curve/Move 7.2 · linearity.io · Dec 1, 2026 · Senior UX Designer 的觀點</text>
+  <text x="80" y="1122" font-size="11" fill="#374151">Design model arc · Reference beats description · Mobile-native AI design</text>
+</svg>

@@ -1,0 +1,89 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent bar -->
+  <rect x="60" y="70" width="5" height="70" fill="#10B981" rx="2"/>
+
+  <!-- Source label -->
+  <text x="80" y="93" font-size="11" fill="#10B981" font-weight="600" letter-spacing="2">LINEARITY CURVE 7.2 · DEC 1, 2026</text>
+
+  <!-- Main headline -->
+  <text x="80" y="133" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">AI reads your image.</text>
+  <text x="80" y="175" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">No classification</text>
+  <text x="80" y="217" font-size="38" fill="#6EE7B7" font-weight="700" letter-spacing="-0.5">needed.</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="244" x2="840" y2="244" stroke="#061A0F" stroke-width="1.5"/>
+
+  <!-- The two key features -->
+  <text x="80" y="278" font-size="11" fill="#10B981" font-weight="700" letter-spacing="2">WHAT'S NEW IN 7.2</text>
+
+  <rect x="80" y="294" width="760" height="88" rx="6" fill="#080810" stroke="#374151" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="104" y="319" font-size="13" fill="#9CA3AF" font-weight="700">Before: 4-step manual classification</text>
+  <text x="104" y="339" font-size="12" fill="#6B7280">Pick type → adjust complexity → adjust contrast → trace</text>
+  <text x="104" y="357" font-size="12" fill="#EF4444">Your judgment call, not the tool's</text>
+  <text x="104" y="375" font-size="12" fill="#4B5563">Breaks down on ambiguous / archival sources</text>
+
+  <rect x="80" y="390" width="760" height="88" rx="6" fill="#080810" stroke="#10B981" stroke-width="1"/>
+  <text x="104" y="415" font-size="13" fill="#6EE7B7" font-weight="700">After: Automatic mode</text>
+  <text x="104" y="435" font-size="12" fill="#6EE7B7">Drop image → Automatic → AI classifies → clean vectors</text>
+  <text x="104" y="453" font-size="12" fill="#6EE7B7">0 sliders. 0 type selections. Even blurry sources work.</text>
+  <text x="104" y="471" font-size="12" fill="#4B5563">Manual modes still available when you want control</text>
+
+  <!-- Divider 2 -->
+  <line x1="60" y1="496" x2="840" y2="496" stroke="#061A0F" stroke-width="1"/>
+
+  <!-- In-place editing -->
+  <text x="80" y="524" font-size="11" fill="#10B981" font-weight="700" letter-spacing="2">ALSO: IN-PLACE IMAGE EDITING</text>
+
+  <rect x="80" y="540" width="760" height="52" rx="5" fill="#040E07" stroke="#047857" stroke-width="1"/>
+  <text x="104" y="560" font-size="12" fill="#6EE7B7" font-weight="700">Select image on canvas → "Edit with AI" → describe change</text>
+  <text x="104" y="578" font-size="11" fill="#6B7280">New background, color change, object removed — without leaving Curve</text>
+
+  <rect x="80" y="600" width="760" height="52" rx="5" fill="#040E07" stroke="#047857" stroke-width="1"/>
+  <text x="104" y="620" font-size="12" fill="#6EE7B7" font-weight="700">No export → edit → reimport loop</text>
+  <text x="104" y="638" font-size="11" fill="#6B7280">File stays in your design workflow. Edit happens inside Curve.</text>
+
+  <!-- Divider 3 -->
+  <line x1="60" y1="668" x2="840" y2="668" stroke="#061A0F" stroke-width="1"/>
+
+  <!-- The pattern -->
+  <text x="80" y="696" font-size="11" fill="#10B981" font-weight="700" letter-spacing="2">THE PATTERN WORTH NOTING</text>
+
+  <rect x="80" y="712" width="366" height="130" rx="6" fill="#080810" stroke="#374151" stroke-width="1"/>
+  <text x="100" y="736" font-size="12" fill="#9CA3AF" font-weight="700">Oct 17 — Output direction</text>
+  <text x="100" y="756" font-size="12" fill="#6B7280">Linearity Vector 1.0</text>
+  <text x="100" y="776" font-size="12" fill="#6B7280">Prompt → editable design</text>
+  <text x="100" y="796" font-size="12" fill="#6B7280">structure (live text, brand</text>
+  <text x="100" y="816" font-size="12" fill="#6B7280">colors, vector paths)</text>
+  <text x="100" y="836" font-size="11" fill="#374151">AI generates from scratch</text>
+
+  <rect x="454" y="712" width="366" height="130" rx="6" fill="#080810" stroke="#10B981" stroke-width="1"/>
+  <text x="474" y="736" font-size="12" fill="#6EE7B7" font-weight="700">Dec 1 — Input direction ← New</text>
+  <text x="474" y="756" font-size="12" fill="#6EE7B7">Linearity 7.2</text>
+  <text x="474" y="776" font-size="12" fill="#6EE7B7">Existing image → AI reads</text>
+  <text x="474" y="796" font-size="12" fill="#6EE7B7">and processes → still</text>
+  <text x="474" y="816" font-size="12" fill="#6EE7B7">editable output</text>
+  <text x="474" y="836" font-size="11" fill="#374151">AI understands what you bring</text>
+
+  <!-- Divider 4 -->
+  <line x1="60" y1="860" x2="840" y2="860" stroke="#061A0F" stroke-width="1"/>
+
+  <!-- Reference beats description -->
+  <text x="80" y="888" font-size="11" fill="#10B981" font-weight="700" letter-spacing="2">PATTERN: REFERENCE BEATS DESCRIPTION</text>
+  <text x="80" y="912" font-size="13" fill="#D1D5DB">Applied to tool INPUT, not just output.</text>
+  <text x="80" y="934" font-size="13" fill="#6B7280">AI reading what's actually in the image → better classification</text>
+  <text x="80" y="956" font-size="13" fill="#6B7280">than you labeling the image type. Brief IS the image.</text>
+
+  <!-- Honest caveats -->
+  <rect x="80" y="978" width="760" height="68" rx="6" fill="#040E07" stroke="#047857" stroke-width="1"/>
+  <text x="104" y="1000" font-size="12" fill="#047857" font-weight="700">Honest caveats</text>
+  <text x="104" y="1018" font-size="11" fill="#6B7280">· AI Automatic needs internet — cloud-dependent</text>
+  <text x="104" y="1036" font-size="11" fill="#6B7280">· In-place editing = pixel editing, not vector. Trace afterward for clean paths.</text>
+
+  <!-- Footer -->
+  <line x1="60" y1="1074" x2="840" y2="1074" stroke="#061A0F" stroke-width="1"/>
+  <text x="80" y="1098" font-size="12" fill="#374151">Linearity Curve/Move 7.2 · linearity.io · Dec 1, 2026 · From a Senior UX Designer's desk</text>
+  <text x="80" y="1122" font-size="11" fill="#374151">Design model arc · Reference beats description · Mobile-native AI design</text>
+</svg>
