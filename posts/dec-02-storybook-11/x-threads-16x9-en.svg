@@ -1,0 +1,69 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#F59E0B" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#F59E0B" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#F59E0B" font-weight="600" letter-spacing="2">STORYBOOK 11 · DEC 1, 2026 · STORYBOOK.JS.ORG</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">Your component docs are now</text>
+  <text x="104" y="208" font-size="44" fill="#FCD34D" font-weight="700" letter-spacing="-1">your agent's quality ceiling.</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#1A150A" stroke-width="1.5"/>
+
+  <!-- Left panel: Without skills -->
+  <rect x="80" y="254" width="484" height="274" rx="8" fill="#080810" stroke="#374151" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="104" y="285" font-size="11" fill="#6B7280" font-weight="700" letter-spacing="2">WITHOUT STORYBOOK SKILLS</text>
+  <text x="104" y="315" font-size="14" fill="#D1D5DB" font-weight="600">Agent builds without DS context</text>
+  <text x="104" y="339" font-size="13" fill="#6B7280">Invents look-alike components</text>
+  <text x="104" y="361" font-size="13" fill="#EF4444">Wrong disabled state</text>
+  <text x="104" y="383" font-size="13" fill="#EF4444">Missing edge case handling</text>
+  <text x="104" y="405" font-size="13" fill="#EF4444">Generic button ≠ your button</text>
+  <text x="104" y="427" font-size="13" fill="#EF4444">Zombie UI: functional but soulless</text>
+  <rect x="104" y="446" width="434" height="28" rx="4" fill="#150808"/>
+  <text x="118" y="465" font-size="12" fill="#6B7280">"Looks like" your design system ≠ "is" your design system</text>
+
+  <!-- vs label -->
+  <text x="583" y="398" font-size="28" fill="#F59E0B" font-weight="300">vs</text>
+
+  <!-- Right panel: With skills -->
+  <rect x="636" y="254" width="484" height="274" rx="8" fill="#080810" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="660" y="285" font-size="11" fill="#F59E0B" font-weight="700" letter-spacing="2">WITH STORYBOOK 11 SKILLS</text>
+  <text x="660" y="315" font-size="14" fill="#FCD34D" font-weight="600">Agent reads YOUR library first</text>
+  <text x="660" y="339" font-size="13" fill="#FCD34D">/component-docs → props, usage, stories</text>
+  <text x="660" y="361" font-size="13" fill="#FCD34D">/write-stories → all states + interactions</text>
+  <text x="660" y="383" font-size="13" fill="#FCD34D">/test-stories → real browser + a11y checks</text>
+  <text x="660" y="405" font-size="13" fill="#FCD34D">/ui-review → human reviews what changed</text>
+
+  <!-- Stat badges -->
+  <rect x="660" y="428" width="148" height="28" rx="4" fill="#1A1000"/>
+  <text x="672" y="447" font-size="12" fill="#FCD34D" font-weight="700">+4% per prompt</text>
+
+  <rect x="818" y="428" width="148" height="28" rx="4" fill="#1A1000"/>
+  <text x="830" y="447" font-size="12" fill="#FCD34D" font-weight="700">1.5× over session</text>
+
+  <rect x="660" y="464" width="434" height="22" rx="4" fill="#100C00"/>
+  <text x="674" y="480" font-size="11" fill="#6B7280">Actual DS components, not approximations. Accuracy compounds.</text>
+
+  <!-- Bottom caption row -->
+  <text x="104" y="560" font-size="13" fill="#374151">Brief quality = quality ceiling. Now landed at the component workshop layer.</text>
+  <text x="104" y="582" font-size="13" fill="#374151">Constraint doc stack complete: AGENTS.md → CLAUDE.md → design.md → Library guidelines → Storybook AGENTS.md</text>
+  <text x="104" y="606" font-size="13" fill="#374151">The floor of your AI output = the weakest link in that stack.</text>
+  <text x="104" y="630" font-size="12" fill="#374151">From a Senior UX Designer's desk</text>
+  <line x1="104" y1="648" x2="300" y2="648" stroke="#1A150A" stroke-width="1"/>
+</svg>

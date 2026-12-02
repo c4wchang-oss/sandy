@@ -1,0 +1,83 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent bar -->
+  <rect x="60" y="70" width="5" height="70" fill="#F59E0B" rx="2"/>
+
+  <!-- Source label -->
+  <text x="80" y="93" font-size="11" fill="#F59E0B" font-weight="600" letter-spacing="2">STORYBOOK 11 · DEC 1, 2026</text>
+
+  <!-- Main headline -->
+  <text x="80" y="133" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">Your component docs</text>
+  <text x="80" y="175" font-size="38" fill="#FFFFFF" font-weight="700" letter-spacing="-0.5">are your agent's</text>
+  <text x="80" y="217" font-size="38" fill="#FCD34D" font-weight="700" letter-spacing="-0.5">quality ceiling.</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="244" x2="840" y2="244" stroke="#1A150A" stroke-width="1.5"/>
+
+  <!-- The Core Problem -->
+  <text x="80" y="278" font-size="11" fill="#F59E0B" font-weight="700" letter-spacing="2">THE CORE PROBLEM</text>
+
+  <rect x="80" y="294" width="760" height="88" rx="6" fill="#080810" stroke="#374151" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="104" y="319" font-size="13" fill="#9CA3AF" font-weight="700">Without skills: agent invents its own</text>
+  <text x="104" y="339" font-size="12" fill="#6B7280">Wrong disabled state. Generic button.</text>
+  <text x="104" y="357" font-size="12" fill="#EF4444">Looks like your DS. Is not your DS.</text>
+  <text x="104" y="375" font-size="12" fill="#4B5563">Zombie UI: functional, soulless, not yours</text>
+
+  <rect x="80" y="390" width="760" height="88" rx="6" fill="#080810" stroke="#F59E0B" stroke-width="1"/>
+  <text x="104" y="415" font-size="13" fill="#FCD34D" font-weight="700">With skills: agent reads YOUR library first</text>
+  <text x="104" y="435" font-size="12" fill="#FCD34D">+4% component reuse per prompt</text>
+  <text x="104" y="453" font-size="12" fill="#FCD34D">Compounds to 1.5× better over a full session</text>
+  <text x="104" y="471" font-size="12" fill="#4B5563">Actual DS components, not approximations</text>
+
+  <!-- Divider 2 -->
+  <line x1="60" y1="496" x2="840" y2="496" stroke="#1A150A" stroke-width="1"/>
+
+  <!-- The 4-Step Loop -->
+  <text x="80" y="524" font-size="11" fill="#F59E0B" font-weight="700" letter-spacing="2">THE 4-STEP AGENT LOOP</text>
+
+  <rect x="80" y="540" width="760" height="52" rx="5" fill="#060E00" stroke="#78350F" stroke-width="1"/>
+  <text x="104" y="560" font-size="12" fill="#FCD34D" font-weight="700">① /component-docs</text>
+  <text x="104" y="578" font-size="11" fill="#6B7280">Props, usage examples, stories — read before any file is touched</text>
+
+  <rect x="80" y="600" width="760" height="52" rx="5" fill="#060E00" stroke="#78350F" stroke-width="1"/>
+  <text x="104" y="620" font-size="12" fill="#FCD34D" font-weight="700">② /write-stories</text>
+  <text x="104" y="638" font-size="11" fill="#6B7280">Every state and interaction captured, including edge cases</text>
+
+  <rect x="80" y="660" width="760" height="52" rx="5" fill="#060E00" stroke="#78350F" stroke-width="1"/>
+  <text x="104" y="680" font-size="12" fill="#FCD34D" font-weight="700">③ /test-stories</text>
+  <text x="104" y="698" font-size="11" fill="#6B7280">Runs in real browser with accessibility checks — agent self-verifies</text>
+
+  <rect x="80" y="720" width="760" height="52" rx="5" fill="#0A1600" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="104" y="740" font-size="12" fill="#FCD34D" font-weight="700">④ /ui-review ← Human judgment here</text>
+  <text x="104" y="758" font-size="11" fill="#FCD34D">YOU review visual impact. Not AI reviewing — you reviewing AI.</text>
+
+  <!-- Divider 3 -->
+  <line x1="60" y1="790" x2="840" y2="790" stroke="#1A150A" stroke-width="1"/>
+
+  <!-- The brief quality insight -->
+  <text x="80" y="818" font-size="11" fill="#F59E0B" font-weight="700" letter-spacing="2">THE BRIEF QUALITY INSIGHT</text>
+  <text x="80" y="844" font-size="14" fill="#D1D5DB">Storybook skills are only as good as your stories are.</text>
+  <text x="80" y="868" font-size="13" fill="#6B7280">Stories missing edge cases → agent output missing edge cases</text>
+  <text x="80" y="892" font-size="13" fill="#6B7280">That "clean up stories when there's time" work?</text>
+  <text x="80" y="916" font-size="13" fill="#FCD34D">That's now your AI's primary quality input.</text>
+
+  <!-- Divider 4 -->
+  <line x1="60" y1="940" x2="840" y2="940" stroke="#1A150A" stroke-width="1"/>
+
+  <!-- Stack complete -->
+  <text x="80" y="968" font-size="11" fill="#F59E0B" font-weight="700" letter-spacing="2">CONSTRAINT DOC STACK — NOW COMPLETE</text>
+  <text x="80" y="992" font-size="12" fill="#6B7280">AGENTS.md → CLAUDE.md → design.md → Library guidelines.md → Storybook AGENTS.md</text>
+  <text x="80" y="1016" font-size="13" fill="#9CA3AF">The floor of your AI output = the weakest link in that stack.</text>
+
+  <!-- Honest caveat -->
+  <rect x="80" y="1038" width="760" height="52" rx="6" fill="#100C00" stroke="#78350F" stroke-width="1"/>
+  <text x="104" y="1060" font-size="12" fill="#D97706" font-weight="700">Honest caveat</text>
+  <text x="104" y="1078" font-size="11" fill="#6B7280">19× faster context delivery = good docs cost less compute. Bad docs still cost tokens.</text>
+
+  <!-- Footer -->
+  <line x1="60" y1="1114" x2="840" y2="1114" stroke="#1A150A" stroke-width="1"/>
+  <text x="80" y="1138" font-size="12" fill="#374151">Storybook 11 · storybook.js.org · Dec 1, 2026 · From a Senior UX Designer's desk</text>
+  <text x="80" y="1162" font-size="11" fill="#374151">Constraint architecture &amp; design system quality</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#10B981" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#10B981" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#10B981" font-weight="600" letter-spacing="2">LINEARITY CURVE 7.2 · DEC 1, 2026 · LINEARITY.IO</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">AI 讀取你的圖片。</text>
+  <text x="104" y="208" font-size="44" fill="#6EE7B7" font-weight="700" letter-spacing="-1">不再需要你分類圖片類型。</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#061A0F" stroke-width="1.5"/>
+
+  <!-- Left panel: Old flow -->
+  <rect x="80" y="254" width="484" height="274" rx="8" fill="#080810" stroke="#374151" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="104" y="285" font-size="11" fill="#6B7280" font-weight="700" letter-spacing="2">舊的 AUTO TRACE 流程</text>
+  <text x="104" y="315" font-size="14" fill="#D1D5DB" font-weight="600">放入圖片</text>
+  <text x="104" y="339" font-size="13" fill="#EF4444">↳ 選擇類型：草圖 / 照片 / 插圖 / 基本形狀</text>
+  <text x="104" y="361" font-size="13" fill="#EF4444">↳ 調整複雜度滑桿</text>
+  <text x="104" y="383" font-size="13" fill="#EF4444">↳ 調整對比滑桿</text>
+  <text x="104" y="405" font-size="13" fill="#EF4444">↳ 描繪</text>
+  <rect x="104" y="430" width="434" height="44" rx="4" fill="#150808"/>
+  <text x="118" y="450" font-size="12" fill="#6B7280">模糊的老 logo？混合照片+插圖？難分類的素材？</text>
+  <text x="118" y="468" font-size="12" fill="#6B7280">你自己判斷。工具不知道。</text>
+
+  <!-- vs label -->
+  <text x="583" y="398" font-size="28" fill="#10B981" font-weight="300">vs</text>
+
+  <!-- Right panel: New flow -->
+  <rect x="636" y="254" width="484" height="274" rx="8" fill="#080810" stroke="#10B981" stroke-width="1.5"/>
+  <text x="660" y="285" font-size="11" fill="#10B981" font-weight="700" letter-spacing="2">AI AUTOMATIC 模式——全新</text>
+  <text x="660" y="315" font-size="14" fill="#6EE7B7" font-weight="600">放入圖片</text>
+  <text x="660" y="339" font-size="13" fill="#6EE7B7">↳ 模式設為 Automatic</text>
+  <text x="660" y="361" font-size="13" fill="#6EE7B7">↳ 點 Auto Trace</text>
+  <text x="660" y="383" font-size="13" fill="#6EE7B7">↳ AI 讀取、分類、重繪成乾淨向量</text>
+
+  <!-- Badges row -->
+  <rect x="660" y="416" width="168" height="28" rx="4" fill="#061A0F"/>
+  <text x="672" y="435" font-size="12" fill="#6EE7B7" font-weight="700">不需要調整滑桿</text>
+
+  <rect x="838" y="416" width="168" height="28" rx="4" fill="#061A0F"/>
+  <text x="850" y="435" font-size="12" fill="#6EE7B7" font-weight="700">不需要選圖片類型</text>
+
+  <rect x="660" y="452" width="434" height="44" rx="4" fill="#040E07"/>
+  <text x="674" y="472" font-size="12" fill="#6B7280">小尺寸或模糊來源 → 平滑曲線、銳利的角</text>
+  <text x="674" y="490" font-size="12" fill="#6B7280">+原位圖片編輯：選取 → 描述 → AI 在 canvas 內部編輯</text>
+
+  <!-- Bottom caption row -->
+  <text x="104" y="560" font-size="13" fill="#374151">「Reference beats description」——現在應用於工具「輸入」，不只是輸出。</text>
+  <text x="104" y="582" font-size="13" fill="#374151">輸出方向（10 月）：prompt → 可編輯設計結構。輸入方向（12 月）：現有圖片 → AI 讀取 → 仍可編輯。</text>
+  <text x="104" y="606" font-size="13" fill="#374151">兩個方向現在都涵蓋了。Linearity AI 雙向運作。</text>
+  <text x="104" y="630" font-size="12" fill="#374151">Senior UX Designer 的觀點</text>
+  <line x1="104" y1="648" x2="300" y2="648" stroke="#061A0F" stroke-width="1"/>
+</svg>
