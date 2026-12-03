@@ -1,0 +1,73 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#06B6D4" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#06B6D4" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#06B6D4" font-weight="600" letter-spacing="2">騰訊設計妙境 · 2026年12月3日 · 全量上線</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">Agent-native 創意工作室</text>
+  <text x="104" y="208" font-size="44" fill="#22D3EE" font-weight="700" letter-spacing="-1">現在是一個類別了。</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#061A1E" stroke-width="1.5"/>
+
+  <!-- Three tool comparison cards -->
+  <!-- Card 1: Lovart -->
+  <rect x="80" y="254" width="306" height="204" rx="8" fill="#080812" stroke="#374151" stroke-width="1.5"/>
+  <text x="104" y="284" font-size="10" fill="#6B7280" font-weight="700" letter-spacing="2">LOVART 2.0 · 10月20日</text>
+  <text x="104" y="310" font-size="13" fill="#D1D5DB" font-weight="600">記憶</text>
+  <text x="104" y="328" font-size="12" fill="#6B7280">4種類型的美學記憶</text>
+  <text x="104" y="352" font-size="13" fill="#D1D5DB" font-weight="600">Skills</text>
+  <text x="104" y="370" font-size="12" fill="#6B7280">從工作流自動提取</text>
+  <text x="104" y="394" font-size="13" fill="#D1D5DB" font-weight="600">Canvas</text>
+  <text x="104" y="412" font-size="12" fill="#6B7280">設計 + 委派模式</text>
+  <rect x="104" y="430" width="258" height="20" rx="3" fill="#0D1114"/>
+  <text x="116" y="444" font-size="10" fill="#374151">個人設計師 agent</text>
+
+  <!-- Card 2: MagicOS -->
+  <rect x="397" y="254" width="306" height="204" rx="8" fill="#080812" stroke="#374151" stroke-width="1.5"/>
+  <text x="421" y="284" font-size="10" fill="#6B7280" font-weight="700" letter-spacing="2">MAGICOS · 10月13日</text>
+  <text x="421" y="310" font-size="13" fill="#D1D5DB" font-weight="600">Canvas</text>
+  <text x="421" y="328" font-size="12" fill="#6B7280">PRD + DS + 靈感並存</text>
+  <text x="421" y="352" font-size="13" fill="#D1D5DB" font-weight="600">架構</text>
+  <text x="421" y="370" font-size="12" fill="#6B7280">Coordinator + threads multi-agent</text>
+  <text x="421" y="394" font-size="13" fill="#D1D5DB" font-weight="600">Sessions</text>
+  <text x="421" y="412" font-size="12" fill="#6B7280">過程在 sessions 之間持久</text>
+  <rect x="421" y="430" width="258" height="20" rx="3" fill="#0D1114"/>
+  <text x="433" y="444" font-size="10" fill="#374151">Web 設計 OS</text>
+
+  <!-- Card 3: Miora -->
+  <rect x="714" y="254" width="406" height="204" rx="8" fill="#020F12" stroke="#06B6D4" stroke-width="1.5"/>
+  <text x="738" y="284" font-size="10" fill="#06B6D4" font-weight="700" letter-spacing="2">騰訊設計妙境 · 12月3日 · 全量上線</text>
+  <text x="738" y="310" font-size="13" fill="#67E8F9" font-weight="600">多模態</text>
+  <text x="738" y="328" font-size="12" fill="#22D3EE">圖片 + 視頻 + 3D + UI 在一個 canvas</text>
+  <text x="738" y="352" font-size="13" fill="#67E8F9" font-weight="600">編輯</text>
+  <text x="738" y="370" font-size="12" fill="#22D3EE">框選不滿意的 → 用自然語言描述改動</text>
+  <text x="738" y="394" font-size="13" fill="#67E8F9" font-weight="600">Skills</text>
+  <text x="738" y="412" font-size="12" fill="#22D3EE">預置 floor + 自建 ceiling</text>
+  <rect x="738" y="430" width="358" height="20" rx="3" fill="#031820"/>
+  <text x="750" y="444" font-size="10" fill="#06B6D4">騰訊規模，中文市場部署</text>
+
+  <!-- Bottom convergence label -->
+  <text x="104" y="508" font-size="13" fill="#374151">同樣的架構假設，3個獨立團隊：</text>
+  <text x="104" y="528" font-size="13" fill="#06B6D4">multi-agent · 持久記憶 · Skills 作為 constraint 基礎設施 · 完整創意弧的單一 canvas</text>
+  <text x="104" y="558" font-size="13" fill="#374151">視覺指向編輯模式第5次確認：框選不滿意的 → 自然語言改動</text>
+  <text x="104" y="580" font-size="13" fill="#374151">同樣原則：MagicPath（10月1日）· Skisso（10月19日）· Ilse（10月30日）· Hexby（11月29日）</text>
+  <text x="104" y="606" font-size="13" fill="#374151">Senior UX Designer 的觀察</text>
+  <line x1="104" y1="626" x2="300" y2="626" stroke="#061A1E" stroke-width="1"/>
+</svg>
