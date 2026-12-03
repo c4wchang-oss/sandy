@@ -1,0 +1,73 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#06B6D4" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#06B6D4" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#06B6D4" font-weight="600" letter-spacing="2">TENCENT MIORA · DEC 3, 2026 · FULL PUBLIC LAUNCH</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">The agent-native creative</text>
+  <text x="104" y="208" font-size="44" fill="#22D3EE" font-weight="700" letter-spacing="-1">studio is a category now.</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#061A1E" stroke-width="1.5"/>
+
+  <!-- Three tool comparison cards -->
+  <!-- Card 1: Lovart -->
+  <rect x="80" y="254" width="306" height="204" rx="8" fill="#080812" stroke="#374151" stroke-width="1.5"/>
+  <text x="104" y="284" font-size="10" fill="#6B7280" font-weight="700" letter-spacing="2">LOVART 2.0 · OCT 20</text>
+  <text x="104" y="310" font-size="13" fill="#D1D5DB" font-weight="600">Memory</text>
+  <text x="104" y="328" font-size="12" fill="#6B7280">4-type aesthetic memory</text>
+  <text x="104" y="352" font-size="13" fill="#D1D5DB" font-weight="600">Skills</text>
+  <text x="104" y="370" font-size="12" fill="#6B7280">Self-evolving from workflows</text>
+  <text x="104" y="394" font-size="13" fill="#D1D5DB" font-weight="600">Canvas</text>
+  <text x="104" y="412" font-size="12" fill="#6B7280">Design + delegation model</text>
+  <rect x="104" y="430" width="258" height="20" rx="3" fill="#0D1114"/>
+  <text x="116" y="444" font-size="10" fill="#374151">Personal designer agent</text>
+
+  <!-- Card 2: MagicOS -->
+  <rect x="397" y="254" width="306" height="204" rx="8" fill="#080812" stroke="#374151" stroke-width="1.5"/>
+  <text x="421" y="284" font-size="10" fill="#6B7280" font-weight="700" letter-spacing="2">MAGICOS · OCT 13</text>
+  <text x="421" y="310" font-size="13" fill="#D1D5DB" font-weight="600">Canvas</text>
+  <text x="421" y="328" font-size="12" fill="#6B7280">PRD + DS + inspiration coexist</text>
+  <text x="421" y="352" font-size="13" fill="#D1D5DB" font-weight="600">Architecture</text>
+  <text x="421" y="370" font-size="12" fill="#6B7280">Coordinator + threads multi-agent</text>
+  <text x="421" y="394" font-size="13" fill="#D1D5DB" font-weight="600">Sessions</text>
+  <text x="421" y="412" font-size="12" fill="#6B7280">Process persists between sessions</text>
+  <rect x="421" y="430" width="258" height="20" rx="3" fill="#0D1114"/>
+  <text x="433" y="444" font-size="10" fill="#374151">Web-first design OS</text>
+
+  <!-- Card 3: Miora -->
+  <rect x="714" y="254" width="406" height="204" rx="8" fill="#020F12" stroke="#06B6D4" stroke-width="1.5"/>
+  <text x="738" y="284" font-size="10" fill="#06B6D4" font-weight="700" letter-spacing="2">TENCENT MIORA · DEC 3 · NEW</text>
+  <text x="738" y="310" font-size="13" fill="#67E8F9" font-weight="600">Multi-modal</text>
+  <text x="738" y="328" font-size="12" fill="#22D3EE">Image + video + 3D + UI on one canvas</text>
+  <text x="738" y="352" font-size="13" fill="#67E8F9" font-weight="600">Editing</text>
+  <text x="738" y="370" font-size="12" fill="#22D3EE">Circle what you don't like → describe change</text>
+  <text x="738" y="394" font-size="13" fill="#67E8F9" font-weight="600">Skills</text>
+  <text x="738" y="412" font-size="12" fill="#22D3EE">Pre-built floor + self-authored ceiling</text>
+  <rect x="738" y="430" width="358" height="20" rx="3" fill="#031820"/>
+  <text x="750" y="444" font-size="10" fill="#06B6D4">Tencent-scale CN market deployment</text>
+
+  <!-- Bottom convergence label -->
+  <text x="104" y="508" font-size="13" fill="#374151">Same architecture hypothesis, 3 independent teams:</text>
+  <text x="104" y="528" font-size="13" fill="#06B6D4">multi-agent · persistent memory · Skills as constraint infra · single canvas for full creative arc</text>
+  <text x="104" y="558" font-size="13" fill="#374151">5th instance of visual-pointing edit model: circle what you don't like → natural language change</text>
+  <text x="104" y="580" font-size="13" fill="#374151">Same as MagicPath (Oct 1) · Skisso (Oct 19) · Ilse (Oct 30) · Hexby (Nov 29)</text>
+  <text x="104" y="606" font-size="13" fill="#374151">From a Senior UX Designer's desk</text>
+  <line x1="104" y1="626" x2="300" y2="626" stroke="#061A1E" stroke-width="1"/>
+</svg>

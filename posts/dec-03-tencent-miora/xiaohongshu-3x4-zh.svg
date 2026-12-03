@@ -1,0 +1,89 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent strip top -->
+  <rect width="900" height="6" fill="#06B6D4"/>
+
+  <!-- Subtle vertical lines -->
+  <g opacity="0.04" stroke="#06B6D4" stroke-width="1" fill="none">
+    <line x1="225" y1="0" x2="225" y2="1200"/>
+    <line x1="450" y1="0" x2="450" y2="1200"/>
+    <line x1="675" y1="0" x2="675" y2="1200"/>
+    <line x1="0" y1="300" x2="900" y2="300"/>
+    <line x1="0" y1="600" x2="900" y2="600"/>
+    <line x1="0" y1="900" x2="900" y2="900"/>
+  </g>
+
+  <!-- Source label -->
+  <text x="60" y="62" font-size="12" fill="#06B6D4" font-weight="600" letter-spacing="2">騰訊設計妙境 · 2026年12月3日 · 全量上線</text>
+
+  <!-- Left accent bar + headline -->
+  <rect x="60" y="84" width="5" height="110" fill="#06B6D4" rx="2"/>
+
+  <text x="82" y="120" font-size="36" fill="#FFFFFF" font-weight="700">Agent-native</text>
+  <text x="82" y="166" font-size="36" fill="#22D3EE" font-weight="700">創意工作室是個類別了</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="210" x2="840" y2="210" stroke="#061A1E" stroke-width="1.5"/>
+
+  <!-- What it is -->
+  <text x="60" y="248" font-size="13" fill="#06B6D4" font-weight="700" letter-spacing="2">它是什麼</text>
+  <rect x="60" y="264" width="780" height="80" rx="6" fill="#020F12" stroke="#06B6D4" stroke-width="1"/>
+  <text x="84" y="292" font-size="14" fill="#67E8F9">在同一個 canvas 上的多模態創意工作室。</text>
+  <text x="84" y="314" font-size="13" fill="#22D3EE">圖片 + 視頻 + 3D + UI，風格統一的輸出。</text>
+  <text x="84" y="336" font-size="12" fill="#6B7280">多個專業 agent 協作。不需要切換工具。</text>
+
+  <!-- 4 things it gets right -->
+  <text x="60" y="378" font-size="13" fill="#06B6D4" font-weight="700" letter-spacing="2">它做對了的4件事</text>
+
+  <rect x="60" y="394" width="780" height="34" rx="4" fill="#020F12"/>
+  <text x="80" y="416" font-size="13" fill="#22D3EE">① 每種媒體類型有專業 agent</text>
+
+  <rect x="60" y="436" width="780" height="34" rx="4" fill="#020F12"/>
+  <text x="80" y="458" font-size="13" fill="#22D3EE">② 學習你創作風格的持久記憶</text>
+
+  <rect x="60" y="478" width="780" height="34" rx="4" fill="#020F12"/>
+  <text x="80" y="500" font-size="13" fill="#22D3EE">③ 預置 Skills（floor）+ 自建 Skills（ceiling）</text>
+
+  <rect x="60" y="520" width="780" height="34" rx="4" fill="#020F12" stroke="#06B6D4" stroke-width="1"/>
+  <text x="80" y="542" font-size="13" fill="#67E8F9">④ 框選 + 描述編輯——選出，描述，只有那個更新</text>
+
+  <!-- Point 4 annotation -->
+  <rect x="60" y="562" width="780" height="30" rx="3" fill="#020F12"/>
+  <text x="80" y="582" font-size="12" fill="#374151">視覺指向編輯第5次確認（MagicPath · Skisso · Ilse · Hexby · 設計妙境）</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="614" x2="840" y2="614" stroke="#061A1E" stroke-width="1.5"/>
+
+  <!-- Honest caveats -->
+  <text x="60" y="644" font-size="13" fill="#EF4444" font-weight="700" letter-spacing="1">說實話：</text>
+
+  <g fill="#6B7280" font-size="13">
+    <text x="80" y="668">→  沒有與單一模型工具相比的公開品質基準</text>
+    <text x="80" y="692">→  記憶也會學錯誤偏好——一致、無聲、按規模的品質下降</text>
+    <text x="80" y="716">→  預置 Skills = 通用 floor。品牌 ceiling 需要自建。</text>
+    <text x="80" y="740">→  複雜多模態邊緣情況下的 agent 協調：未知</text>
+  </g>
+
+  <!-- Category confirmation -->
+  <line x1="60" y1="772" x2="840" y2="772" stroke="#061A1E" stroke-width="1.5"/>
+  <text x="60" y="802" font-size="13" fill="#06B6D4" font-weight="700" letter-spacing="1">類別確認——3個工具，同樣架構：</text>
+
+  <g font-size="12" fill="#374151">
+    <text x="80" y="826">Lovart（10月20日）· MagicOS（10月13日）· 設計妙境（12月3日）</text>
+    <text x="80" y="848">multi-agent · 記憶 · Skills 基礎設施 · 完整創意弧的單一 canvas</text>
+  </g>
+
+  <!-- Bottom reframe -->
+  <rect x="60" y="880" width="780" height="80" rx="8" fill="#020F12" stroke="#06B6D4" stroke-width="1.5"/>
+  <text x="84" y="914" font-size="15" fill="#67E8F9" font-weight="600">實際問題：</text>
+  <text x="84" y="938" font-size="14" fill="#6B7280">你能用 Skill 告訴它什麼是好的嗎？</text>
+  <text x="84" y="956" font-size="12" fill="#374151">如果你不能寫 constraint，agent 就無法達到你的 ceiling。</text>
+
+  <!-- Footer -->
+  <line x1="60" y1="1070" x2="840" y2="1070" stroke="#061A1E" stroke-width="1"/>
+  <text x="60" y="1096" font-size="12" fill="#374151">Senior UX Designer 的觀察 · 2026年12月3日</text>
+  <text x="60" y="1116" font-size="11" fill="#374151">#AI設計 #騰訊設計妙境 #AI設計工具 #Multi-Agent</text>
+  <text x="60" y="1136" font-size="11" fill="#374151">#設計師日記 #科技設計 #創意AI</text>
+</svg>

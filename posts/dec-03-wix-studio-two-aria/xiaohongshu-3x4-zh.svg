@@ -1,0 +1,88 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent strip top -->
+  <rect width="900" height="6" fill="#6366F1"/>
+
+  <!-- Subtle vertical lines -->
+  <g opacity="0.04" stroke="#6366F1" stroke-width="1" fill="none">
+    <line x1="225" y1="0" x2="225" y2="1200"/>
+    <line x1="450" y1="0" x2="450" y2="1200"/>
+    <line x1="675" y1="0" x2="675" y2="1200"/>
+    <line x1="0" y1="300" x2="900" y2="300"/>
+    <line x1="0" y1="600" x2="900" y2="600"/>
+    <line x1="0" y1="900" x2="900" y2="900"/>
+  </g>
+
+  <!-- Source label -->
+  <text x="60" y="62" font-size="12" fill="#6366F1" font-weight="600" letter-spacing="2">WIX STUDIO TWO · 2026年12月1日</text>
+
+  <!-- Left accent bar + headline -->
+  <rect x="60" y="84" width="5" height="110" fill="#6366F1" rx="2"/>
+
+  <text x="82" y="120" font-size="38" fill="#FFFFFF" font-weight="700">Brief 品質</text>
+  <text x="82" y="166" font-size="38" fill="#818CF8" font-weight="700">是基礎設施。</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="208" x2="840" y2="208" stroke="#1A1A2E" stroke-width="1.5"/>
+
+  <!-- Aria Skills explained -->
+  <text x="60" y="248" font-size="13" fill="#6366F1" font-weight="700" letter-spacing="2">ARIA SKILLS 是什麼？</text>
+
+  <rect x="60" y="264" width="780" height="90" rx="6" fill="#0D0D1A" stroke="#6366F1" stroke-width="1"/>
+  <text x="84" y="292" font-size="14" fill="#A5B4FC">你的 agency 寫一次的儲存指令檔案。</text>
+  <text x="84" y="314" font-size="13" fill="#818CF8">顏色、字型、版面規則、品牌標準</text>
+  <text x="84" y="336" font-size="13" fill="#6B7280">Aria 在每個專案都讀取。跟 AGENTS.md 一樣的原理。</text>
+
+  <!-- Plan Mode block -->
+  <text x="60" y="386" font-size="13" fill="#6366F1" font-weight="700" letter-spacing="2">PLAN MODE — BRIEF 品質關卡</text>
+
+  <!-- Step flow -->
+  <rect x="60" y="400" width="780" height="34" rx="4" fill="#0D0D1A"/>
+  <text x="80" y="422" font-size="13" fill="#818CF8">① Aria 問問題，填補 brief 的缺口</text>
+
+  <rect x="60" y="442" width="780" height="34" rx="4" fill="#0D0D1A"/>
+  <text x="80" y="464" font-size="13" fill="#818CF8">② 生成 3 個共用同樣視覺語言的方向</text>
+
+  <rect x="60" y="484" width="780" height="34" rx="4" fill="#0D0D1A"/>
+  <text x="80" y="506" font-size="13" fill="#818CF8">③ 客戶選擇方向</text>
+
+  <rect x="60" y="526" width="780" height="34" rx="4" fill="#0D0D1A"/>
+  <text x="80" y="548" font-size="13" fill="#818CF8">④ 從那裡開始建</text>
+
+  <rect x="60" y="568" width="780" height="34" rx="4" fill="#08061A" stroke="#6366F1" stroke-width="1"/>
+  <text x="80" y="590" font-size="13" fill="#6366F1" font-weight="600">生成 → 迭代 → 修正  ×  |  Brief → 選擇 → 生成  ✓</text>
+
+  <!-- The one constraint section -->
+  <line x1="60" y1="626" x2="840" y2="626" stroke="#1A1A2E" stroke-width="1.5"/>
+  <text x="60" y="658" font-size="13" fill="#EF4444" font-weight="700" letter-spacing="1">WIX 烤進架構的一個限制：</text>
+
+  <rect x="60" y="672" width="780" height="72" rx="6" fill="#150808" stroke="#EF4444" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="84" y="698" font-size="14" fill="#FECACA" font-weight="600">每次請求只能用一個 Skill。</text>
+  <text x="84" y="722" font-size="13" fill="#9CA3AF">不能在一個 prompt 堆疊多個 Skills。</text>
+  <text x="84" y="738" font-size="12" fill="#6B7280">Skills 寫得懶 → 輸出平庸，沒有錯誤訊息。</text>
+
+  <!-- Open architecture section -->
+  <line x1="60" y1="772" x2="840" y2="772" stroke="#1A1A2E" stroke-width="1.5"/>
+  <text x="60" y="802" font-size="13" fill="#6366F1" font-weight="700" letter-spacing="1">開放架構：</text>
+
+  <g fill="#6B7280" font-size="13">
+    <text x="84" y="826">→  輸出標準 React 程式碼</text>
+    <text x="84" y="850">→  Deploy 在 Wix 或任何地方</text>
+    <text x="84" y="874">→  連接你已在用的任何 AI 工具</text>
+    <text x="84" y="898">→  Canvas ≠ agent。Aria 是可替換的。</text>
+  </g>
+
+  <!-- Bottom reframe -->
+  <rect x="60" y="932" width="780" height="80" rx="8" fill="#08061A" stroke="#6366F1" stroke-width="1.5"/>
+  <text x="84" y="966" font-size="15" fill="#A5B4FC" font-weight="600">你的 Aria 輸出品質</text>
+  <text x="84" y="990" font-size="15" fill="#6B7280">= 你的 Skills 品質</text>
+  <text x="84" y="1010" font-size="12" fill="#6B7280">= 你把 agency 設計標準記錄得有多好</text>
+
+  <!-- Footer -->
+  <line x1="60" y1="1070" x2="840" y2="1070" stroke="#1A1A2E" stroke-width="1"/>
+  <text x="60" y="1096" font-size="12" fill="#374151">Senior UX Designer 的觀察 · 2026年12月3日</text>
+  <text x="60" y="1116" font-size="11" fill="#374151">#UX設計 #AI設計工具 #Wix #設計師日記</text>
+  <text x="60" y="1136" font-size="11" fill="#374151">#Agency設計 #設計工具 #科技設計</text>
+</svg>
