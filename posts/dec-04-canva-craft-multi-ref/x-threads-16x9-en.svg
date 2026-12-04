@@ -1,0 +1,59 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#EC4899" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#EC4899" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#EC4899" font-weight="600" letter-spacing="2">CANVA CRAFT · DEC 2026 · MULTI-REFERENCE IMAGE GENERATION</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">The reference isn't a hint.</text>
+  <text x="104" y="208" font-size="44" fill="#F9A8D4" font-weight="700" letter-spacing="-1">It's the specification.</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#1A0A10" stroke-width="1.5"/>
+
+  <!-- Flow diagram: before / now -->
+  <!-- Before box -->
+  <rect x="80" y="254" width="470" height="204" rx="8" fill="#0D0A0D" stroke="#2D1522" stroke-width="1.5"/>
+  <text x="104" y="284" font-size="10" fill="#6B7280" font-weight="700" letter-spacing="2">BEFORE</text>
+  <text x="104" y="316" font-size="15" fill="#D1D5DB" font-weight="600">1 reference image</text>
+  <text x="104" y="344" font-size="13" fill="#6B7280">Model reads aesthetic → approximates style</text>
+  <text x="104" y="368" font-size="13" fill="#6B7280">Output = one rendered variation</text>
+  <text x="104" y="398" font-size="13" fill="#4B5563">Change anything → regenerate everything</text>
+  <text x="104" y="422" font-size="13" fill="#4B5563">Flat JPEG output</text>
+  <rect x="104" y="434" width="422" height="16" rx="3" fill="#0A0A0F"/>
+  <text x="116" y="446" font-size="10" fill="#374151">Reference = style hint</text>
+
+  <!-- Now box (highlighted) -->
+  <rect x="570" y="254" width="550" height="204" rx="8" fill="#120A0D" stroke="#EC4899" stroke-width="1.5"/>
+  <text x="594" y="284" font-size="10" fill="#EC4899" font-weight="700" letter-spacing="2">NOW · CANVA CRAFT</text>
+  <text x="594" y="316" font-size="15" fill="#F9A8D4" font-weight="600">Up to 12 reference images</text>
+  <text x="594" y="344" font-size="13" fill="#F472B6">Model reads roles → names and positions each part</text>
+  <text x="594" y="368" font-size="13" fill="#F472B6">Keep / edit / remove per element → plan → render</text>
+  <text x="594" y="398" font-size="13" fill="#BE185D">Ask for new background → only background redraws</text>
+  <text x="594" y="422" font-size="13" fill="#BE185D">Magic Layers = editable output in Canva</text>
+  <rect x="594" y="434" width="502" height="16" rx="3" fill="#120A0D"/>
+  <text x="606" y="446" font-size="10" fill="#EC4899">Reference = typed composition specification</text>
+
+  <!-- Bottom context -->
+  <text x="104" y="508" font-size="13" fill="#374151">Craft plans before it creates: each reference image is broken into parts, named, positioned, then tracked</text>
+  <text x="104" y="528" font-size="13" fill="#374151">12 refs = bottle from img 1, glass from img 2, pattern from img 3 → one composed scene where each belongs</text>
+  <text x="104" y="558" font-size="13" fill="#EC4899">Honest caveat: brief quality = curation quality — 12 inconsistent refs = 12 noisy inputs</text>
+  <text x="104" y="580" font-size="13" fill="#374151">Also: 2K pixel output — not editable design structure (use Linearity Vector 1.0 for that layer)</text>
+  <text x="104" y="606" font-size="13" fill="#374151">From a Senior UX Designer's desk</text>
+  <line x1="104" y1="626" x2="300" y2="626" stroke="#1A0A10" stroke-width="1"/>
+</svg>

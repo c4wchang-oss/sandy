@@ -1,0 +1,59 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#EC4899" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#EC4899" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#EC4899" font-weight="600" letter-spacing="2">CANVA CRAFT · 2026/12 · 多 REFERENCE 圖像生成</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">Reference 不是提示。</text>
+  <text x="104" y="208" font-size="44" fill="#F9A8D4" font-weight="700" letter-spacing="-1">它是規格。</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#1A0A10" stroke-width="1.5"/>
+
+  <!-- Before / Now -->
+  <!-- Before box -->
+  <rect x="80" y="254" width="470" height="204" rx="8" fill="#0D0A0D" stroke="#2D1522" stroke-width="1.5"/>
+  <text x="104" y="284" font-size="10" fill="#6B7280" font-weight="700" letter-spacing="2">以前</text>
+  <text x="104" y="316" font-size="15" fill="#D1D5DB" font-weight="600">1 張 reference 圖</text>
+  <text x="104" y="344" font-size="13" fill="#6B7280">模型讀取美感 → 近似風格</text>
+  <text x="104" y="368" font-size="13" fill="#6B7280">輸出 = 一個渲染變體</text>
+  <text x="104" y="398" font-size="13" fill="#4B5563">改任何東西 → 全部重新生成</text>
+  <text x="104" y="422" font-size="13" fill="#4B5563">Flat JPEG 輸出</text>
+  <rect x="104" y="434" width="422" height="16" rx="3" fill="#0A0A0F"/>
+  <text x="116" y="446" font-size="10" fill="#374151">Reference = 風格提示</text>
+
+  <!-- Now box (highlighted) -->
+  <rect x="570" y="254" width="550" height="204" rx="8" fill="#120A0D" stroke="#EC4899" stroke-width="1.5"/>
+  <text x="594" y="284" font-size="10" fill="#EC4899" font-weight="700" letter-spacing="2">現在 · CANVA CRAFT</text>
+  <text x="594" y="316" font-size="15" fill="#F9A8D4" font-weight="600">最多 12 張 reference 圖</text>
+  <text x="594" y="344" font-size="13" fill="#F472B6">模型讀取角色 → 命名和定位每個元素</text>
+  <text x="594" y="368" font-size="13" fill="#F472B6">保留 / 修改 / 移除各元素 → 規劃版面 → 渲染</text>
+  <text x="594" y="398" font-size="13" fill="#BE185D">換背景 → 只有背景重繪，其他保持不變</text>
+  <text x="594" y="422" font-size="13" fill="#BE185D">Magic Layers = 在 Canva 裡可編輯的輸出</text>
+  <rect x="594" y="434" width="502" height="16" rx="3" fill="#120A0D"/>
+  <text x="606" y="446" font-size="10" fill="#EC4899">Reference = 有類型標記的版面構成規格</text>
+
+  <!-- Bottom context -->
+  <text x="104" y="508" font-size="13" fill="#374151">Craft 先規劃再生成：每張 reference 被拆解成元素、命名、定位，然後追蹤</text>
+  <text x="104" y="528" font-size="13" fill="#374151">12 張 ref = 瓶子從圖 1、杯子從圖 2、圖案從圖 3 → 合成場景，每個元素在它應該在的地方</text>
+  <text x="104" y="558" font-size="13" fill="#EC4899">誠實 caveat：Brief 品質 = 素材整理品質——12 張不一致的 ref = 12 個雜訊輸入</text>
+  <text x="104" y="580" font-size="13" fill="#374151">另外：2K 像素輸出——不是可編輯的設計結構（那個層次用 Linearity Vector 1.0）</text>
+  <text x="104" y="606" font-size="13" fill="#374151">From a Senior UX Designer's desk</text>
+  <line x1="104" y1="626" x2="300" y2="626" stroke="#1A0A10" stroke-width="1"/>
+</svg>

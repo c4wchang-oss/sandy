@@ -1,0 +1,87 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent strip top -->
+  <rect width="900" height="6" fill="#8B5CF6"/>
+
+  <!-- Subtle vertical lines -->
+  <g opacity="0.04" stroke="#8B5CF6" stroke-width="1" fill="none">
+    <line x1="225" y1="0" x2="225" y2="1200"/>
+    <line x1="450" y1="0" x2="450" y2="1200"/>
+    <line x1="675" y1="0" x2="675" y2="1200"/>
+    <line x1="0" y1="300" x2="900" y2="300"/>
+    <line x1="0" y1="600" x2="900" y2="600"/>
+    <line x1="0" y1="900" x2="900" y2="900"/>
+  </g>
+
+  <!-- Source label -->
+  <text x="60" y="62" font-size="12" fill="#8B5CF6" font-weight="600" letter-spacing="2">FIGMA · DEC 3, 2026 · PLATFORM INVERSION</text>
+
+  <!-- Left accent bar + headline -->
+  <rect x="60" y="84" width="5" height="110" fill="#8B5CF6" rx="2"/>
+  <text x="82" y="120" font-size="36" fill="#FFFFFF" font-weight="700">Figma is now</text>
+  <text x="82" y="166" font-size="36" fill="#A78BFA" font-weight="700">ChatGPT's panel.</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="210" x2="840" y2="210" stroke="#1A1025" stroke-width="1.5"/>
+
+  <!-- The shift explained -->
+  <text x="60" y="248" font-size="13" fill="#8B5CF6" font-weight="700" letter-spacing="2">THE SHIFT</text>
+  <rect x="60" y="264" width="780" height="90" rx="6" fill="#0D0A1A" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="84" y="294" font-size="14" fill="#C4B5FD">AI conversation = context assembly host</text>
+  <text x="84" y="316" font-size="13" fill="#A78BFA">Figma = execution surface you reach into</text>
+  <text x="84" y="338" font-size="12" fill="#6B7280">Work in ChatGPT. Figma canvas is already there.</text>
+
+  <!-- What it enables - 4 items -->
+  <text x="60" y="390" font-size="13" fill="#8B5CF6" font-weight="700" letter-spacing="2">WHAT IT ENABLES</text>
+
+  <!-- Item 1 -->
+  <rect x="60" y="406" width="780" height="58" rx="5" fill="#0D0D14" stroke="#2D2040" stroke-width="1"/>
+  <text x="80" y="430" font-size="22" fill="#8B5CF6" font-weight="700">①</text>
+  <text x="116" y="430" font-size="13" fill="#D1D5DB" font-weight="600">Context assembly from AI conversation</text>
+  <text x="116" y="452" font-size="12" fill="#6B7280">Brief + intent + design context in the same thread</text>
+
+  <!-- Item 2 -->
+  <rect x="60" y="472" width="780" height="58" rx="5" fill="#0D0D14" stroke="#2D2040" stroke-width="1"/>
+  <text x="80" y="496" font-size="22" fill="#8B5CF6" font-weight="700">②</text>
+  <text x="116" y="496" font-size="13" fill="#D1D5DB" font-weight="600">Teammates join from same AI conversation</text>
+  <text x="116" y="518" font-size="12" fill="#6B7280">No "open Figma, share link, explain context separately"</text>
+
+  <!-- Item 3 -->
+  <rect x="60" y="538" width="780" height="58" rx="5" fill="#0D0D14" stroke="#2D2040" stroke-width="1"/>
+  <text x="80" y="562" font-size="22" fill="#8B5CF6" font-weight="700">③</text>
+  <text x="116" y="562" font-size="13" fill="#D1D5DB" font-weight="600">Figma agent runs in full conversation context</text>
+  <text x="116" y="584" font-size="12" fill="#6B7280">Prompt it with everything in the AI thread</text>
+
+  <!-- Item 4 -->
+  <rect x="60" y="604" width="780" height="58" rx="5" fill="#0D0D14" stroke="#2D2040" stroke-width="1"/>
+  <text x="80" y="628" font-size="22" fill="#8B5CF6" font-weight="700">④</text>
+  <text x="116" y="628" font-size="13" fill="#D1D5DB" font-weight="600">Select element → AI gets exact context</text>
+  <text x="116" y="650" font-size="12" fill="#6B7280">Not a text description — visual pointing to actual element</text>
+
+  <!-- Same arc: Adobe -->
+  <text x="60" y="700" font-size="13" fill="#8B5CF6" font-weight="700" letter-spacing="2">SAME ARC</text>
+  <rect x="60" y="716" width="780" height="58" rx="5" fill="#0D0A1A" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="84" y="740" font-size="13" fill="#A78BFA" font-weight="600">Adobe ran this first (Sep 26):</text>
+  <text x="84" y="762" font-size="12" fill="#6B7280">CC → plugin for ChatGPT, Claude, Slack, Copilot, Gemini</text>
+
+  <!-- Honest caveats -->
+  <text x="60" y="816" font-size="13" fill="#8B5CF6" font-weight="700" letter-spacing="2">HONEST CAVEATS</text>
+  <rect x="60" y="832" width="780" height="130" rx="6" fill="#0D0D14" stroke="#2D2040" stroke-width="1"/>
+  <text x="80" y="858" font-size="12" fill="#6B7280">→ Code layers still need native Figma</text>
+  <text x="80" y="880" font-size="12" fill="#6B7280">→ File access settings stay in Figma</text>
+  <text x="80" y="902" font-size="12" fill="#6B7280">→ Figma AI credits apply even inside ChatGPT</text>
+  <text x="80" y="924" font-size="12" fill="#6B7280">→ Collaboration + prompting layer moved; not full parity</text>
+  <text x="80" y="946" font-size="12" fill="#6B7280">→ Read Figma security blog (Dec 2) before enterprise rollout</text>
+
+  <!-- Reframe -->
+  <rect x="60" y="992" width="780" height="92" rx="6" fill="#0D0A1A" stroke="#8B5CF6" stroke-width="1.5"/>
+  <text x="84" y="1022" font-size="14" fill="#C4B5FD" font-weight="600">Figma used to be where design happens.</text>
+  <text x="84" y="1048" font-size="14" fill="#A78BFA">Now it's embedded inside the AI tool.</text>
+  <text x="84" y="1072" font-size="13" fill="#8B5CF6">The design tool is no longer the host.</text>
+
+  <!-- Footer -->
+  <text x="60" y="1140" font-size="12" fill="#374151">From a Senior UX Designer's desk · Dec 4, 2026</text>
+  <line x1="60" y1="1158" x2="250" y2="1158" stroke="#1A1025" stroke-width="1"/>
+</svg>

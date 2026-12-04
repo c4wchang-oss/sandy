@@ -1,0 +1,87 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent strip top -->
+  <rect width="900" height="6" fill="#8B5CF6"/>
+
+  <!-- Subtle vertical lines -->
+  <g opacity="0.04" stroke="#8B5CF6" stroke-width="1" fill="none">
+    <line x1="225" y1="0" x2="225" y2="1200"/>
+    <line x1="450" y1="0" x2="450" y2="1200"/>
+    <line x1="675" y1="0" x2="675" y2="1200"/>
+    <line x1="0" y1="300" x2="900" y2="300"/>
+    <line x1="0" y1="600" x2="900" y2="600"/>
+    <line x1="0" y1="900" x2="900" y2="900"/>
+  </g>
+
+  <!-- Source label -->
+  <text x="60" y="62" font-size="12" fill="#8B5CF6" font-weight="600" letter-spacing="2">FIGMA · 2026/12/3 · 平台反轉</text>
+
+  <!-- Left accent bar + headline -->
+  <rect x="60" y="84" width="5" height="110" fill="#8B5CF6" rx="2"/>
+  <text x="82" y="120" font-size="36" fill="#FFFFFF" font-weight="700">Figma 現在是</text>
+  <text x="82" y="166" font-size="36" fill="#A78BFA" font-weight="700">ChatGPT 的 panel。</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="210" x2="840" y2="210" stroke="#1A1025" stroke-width="1.5"/>
+
+  <!-- The shift -->
+  <text x="60" y="248" font-size="13" fill="#8B5CF6" font-weight="700" letter-spacing="2">這個轉變</text>
+  <rect x="60" y="264" width="780" height="90" rx="6" fill="#0D0A1A" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="84" y="294" font-size="14" fill="#C4B5FD">AI 對話 = context assembly 的 host</text>
+  <text x="84" y="316" font-size="13" fill="#A78BFA">Figma = 你從同一視窗伸手進去的 execution surface</text>
+  <text x="84" y="338" font-size="12" fill="#6B7280">在 ChatGPT 工作。Figma canvas 就已經在那裡。</text>
+
+  <!-- What it enables - 4 items -->
+  <text x="60" y="390" font-size="13" fill="#8B5CF6" font-weight="700" letter-spacing="2">它讓什麼成為可能</text>
+
+  <!-- Item 1 -->
+  <rect x="60" y="406" width="780" height="58" rx="5" fill="#0D0D14" stroke="#2D2040" stroke-width="1"/>
+  <text x="80" y="430" font-size="22" fill="#8B5CF6" font-weight="700">①</text>
+  <text x="116" y="430" font-size="13" fill="#D1D5DB" font-weight="600">Context assembly 從 AI 對話開始</text>
+  <text x="116" y="452" font-size="12" fill="#6B7280">Brief + 設計意圖 + 上下文全部在同一個 thread</text>
+
+  <!-- Item 2 -->
+  <rect x="60" y="472" width="780" height="58" rx="5" fill="#0D0D14" stroke="#2D2040" stroke-width="1"/>
+  <text x="80" y="496" font-size="22" fill="#8B5CF6" font-weight="700">②</text>
+  <text x="116" y="496" font-size="13" fill="#D1D5DB" font-weight="600">隊友從同一個 AI 對話加入</text>
+  <text x="116" y="518" font-size="12" fill="#6B7280">不用「開 Figma、分享連結、另外解釋上下文」</text>
+
+  <!-- Item 3 -->
+  <rect x="60" y="538" width="780" height="58" rx="5" fill="#0D0D14" stroke="#2D2040" stroke-width="1"/>
+  <text x="80" y="562" font-size="22" fill="#8B5CF6" font-weight="700">③</text>
+  <text x="116" y="562" font-size="13" fill="#D1D5DB" font-weight="600">Figma agent 在完整對話上下文裡跑</text>
+  <text x="116" y="584" font-size="12" fill="#6B7280">可以用整個 AI thread 的所有東西來 prompt 它</text>
+
+  <!-- Item 4 -->
+  <rect x="60" y="604" width="780" height="58" rx="5" fill="#0D0D14" stroke="#2D2040" stroke-width="1"/>
+  <text x="80" y="628" font-size="22" fill="#8B5CF6" font-weight="700">④</text>
+  <text x="116" y="628" font-size="13" fill="#D1D5DB" font-weight="600">Select 元素 → AI 得到確切上下文</text>
+  <text x="116" y="650" font-size="12" fill="#6B7280">不是文字描述——視覺指向實際元素</text>
+
+  <!-- Same arc -->
+  <text x="60" y="700" font-size="13" fill="#8B5CF6" font-weight="700" letter-spacing="2">同樣的 ARC</text>
+  <rect x="60" y="716" width="780" height="58" rx="5" fill="#0D0A1A" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="84" y="740" font-size="13" fill="#A78BFA" font-weight="600">Adobe 9 月 26 日先走過這條路：</text>
+  <text x="84" y="762" font-size="12" fill="#6B7280">CC → plugin for ChatGPT, Claude, Slack, Copilot, Gemini</text>
+
+  <!-- Honest caveats -->
+  <text x="60" y="816" font-size="13" fill="#8B5CF6" font-weight="700" letter-spacing="2">誠實的 CAVEATS</text>
+  <rect x="60" y="832" width="780" height="130" rx="6" fill="#0D0D14" stroke="#2D2040" stroke-width="1"/>
+  <text x="80" y="858" font-size="12" fill="#6B7280">→ Code layers 還是需要 native Figma</text>
+  <text x="80" y="880" font-size="12" fill="#6B7280">→ File access settings 在 Figma 裡</text>
+  <text x="80" y="902" font-size="12" fill="#6B7280">→ Figma AI credits 在 ChatGPT 裡一樣消耗</text>
+  <text x="80" y="924" font-size="12" fill="#6B7280">→ Collaboration + prompting layer 移動了；不是全功能對等</text>
+  <text x="80" y="946" font-size="12" fill="#6B7280">→ 企業推廣前讀 Figma 安全性 blog（12/2）</text>
+
+  <!-- Reframe -->
+  <rect x="60" y="992" width="780" height="92" rx="6" fill="#0D0A1A" stroke="#8B5CF6" stroke-width="1.5"/>
+  <text x="84" y="1022" font-size="14" fill="#C4B5FD" font-weight="600">Figma 曾經是設計發生的地方。</text>
+  <text x="84" y="1048" font-size="14" fill="#A78BFA">現在它嵌進 AI 工具裡了。</text>
+  <text x="84" y="1072" font-size="13" fill="#8B5CF6">設計工具不再是 host 了。</text>
+
+  <!-- Footer -->
+  <text x="60" y="1140" font-size="12" fill="#374151">From a Senior UX Designer's desk · Dec 4, 2026</text>
+  <line x1="60" y1="1158" x2="250" y2="1158" stroke="#1A1025" stroke-width="1"/>
+</svg>

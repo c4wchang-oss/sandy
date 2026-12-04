@@ -1,0 +1,59 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#8B5CF6" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#8B5CF6" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#8B5CF6" font-weight="600" letter-spacing="2">FIGMA RELEASE NOTES · 2026/12/3 · 平台反轉</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">設計工具現在是</text>
+  <text x="104" y="208" font-size="44" fill="#A78BFA" font-weight="700" letter-spacing="-1">AI 的 panel 了。</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#1A1025" stroke-width="1.5"/>
+
+  <!-- Before / After comparison cards -->
+  <!-- Before card -->
+  <rect x="80" y="254" width="480" height="204" rx="8" fill="#0D0D14" stroke="#2D2040" stroke-width="1.5"/>
+  <text x="104" y="284" font-size="10" fill="#6B7280" font-weight="700" letter-spacing="2">以前</text>
+  <text x="104" y="316" font-size="16" fill="#D1D5DB" font-weight="600">AI 在 Figma 裡面</text>
+  <text x="104" y="344" font-size="13" fill="#6B7280">Figma agent · Make · MCP · Specs</text>
+  <text x="104" y="368" font-size="13" fill="#6B7280">設計工具是 host。</text>
+  <text x="104" y="392" font-size="13" fill="#6B7280">AI 從裡面協助。</text>
+  <text x="104" y="420" font-size="13" fill="#4B5563">開 Figma → 再開另一個分頁開 Claude</text>
+  <rect x="104" y="434" width="432" height="16" rx="3" fill="#0A0A0F"/>
+  <text x="116" y="446" font-size="10" fill="#374151">設計工具 = 目的地</text>
+
+  <!-- After card (highlighted) -->
+  <rect x="580" y="254" width="540" height="204" rx="8" fill="#0D0A1A" stroke="#8B5CF6" stroke-width="1.5"/>
+  <text x="604" y="284" font-size="10" fill="#8B5CF6" font-weight="700" letter-spacing="2">現在 · 2026/12/3</text>
+  <text x="604" y="316" font-size="16" fill="#C4B5FD" font-weight="600">Figma 在 ChatGPT 裡面</text>
+  <text x="604" y="344" font-size="13" fill="#A78BFA">即時 canvas · 多人協作 · Figma agent 在上下文裡</text>
+  <text x="604" y="368" font-size="13" fill="#A78BFA">AI 對話是 host。</text>
+  <text x="604" y="392" font-size="13" fill="#A78BFA">Figma 是 panel。</text>
+  <text x="604" y="420" font-size="13" fill="#7C3AED">開 ChatGPT → Figma canvas 就已經在那裡</text>
+  <rect x="604" y="434" width="492" height="16" rx="3" fill="#0D0A1A"/>
+  <text x="616" y="446" font-size="10" fill="#8B5CF6">設計工具 = 服務，不是目的地</text>
+
+  <!-- Bottom context -->
+  <text x="104" y="508" font-size="13" fill="#374151">Adobe 9 月 26 日先走過同樣的 arc：CC 變成 ChatGPT、Claude、Slack、Copilot、Gemini 的 plugin</text>
+  <text x="104" y="528" font-size="13" fill="#374151">同時在 Codex 裡上線 · Figma AI credits 在 ChatGPT 裡一樣消耗</text>
+  <text x="104" y="558" font-size="13" fill="#8B5CF6">誠實 caveat：code layers + file access settings 還是需要 native Figma</text>
+  <text x="104" y="580" font-size="13" fill="#374151">Context assembly 是真正的瓶頸（DevDay 2026 9/30）→ 現在有了 AI 優先的答案</text>
+  <text x="104" y="606" font-size="13" fill="#374151">From a Senior UX Designer's desk</text>
+  <line x1="104" y1="626" x2="300" y2="626" stroke="#1A1025" stroke-width="1"/>
+</svg>

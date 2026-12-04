@@ -1,0 +1,91 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent strip top -->
+  <rect width="900" height="6" fill="#EC4899"/>
+
+  <!-- Subtle vertical lines -->
+  <g opacity="0.04" stroke="#EC4899" stroke-width="1" fill="none">
+    <line x1="225" y1="0" x2="225" y2="1200"/>
+    <line x1="450" y1="0" x2="450" y2="1200"/>
+    <line x1="675" y1="0" x2="675" y2="1200"/>
+    <line x1="0" y1="300" x2="900" y2="300"/>
+    <line x1="0" y1="600" x2="900" y2="600"/>
+    <line x1="0" y1="900" x2="900" y2="900"/>
+  </g>
+
+  <!-- Source label -->
+  <text x="60" y="62" font-size="12" fill="#EC4899" font-weight="600" letter-spacing="2">CANVA CRAFT · DEC 2026 · IMAGE REFERENCING</text>
+
+  <!-- Left accent bar + headline -->
+  <rect x="60" y="84" width="5" height="110" fill="#EC4899" rx="2"/>
+  <text x="82" y="120" font-size="34" fill="#FFFFFF" font-weight="700">12 references =</text>
+  <text x="82" y="166" font-size="34" fill="#F9A8D4" font-weight="700">your composition brief.</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="210" x2="840" y2="210" stroke="#1A0A10" stroke-width="1.5"/>
+
+  <!-- How it works -->
+  <text x="60" y="248" font-size="13" fill="#EC4899" font-weight="700" letter-spacing="2">HOW IT WORKS</text>
+  <rect x="60" y="264" width="780" height="90" rx="6" fill="#120A0D" stroke="#EC4899" stroke-width="1"/>
+  <text x="84" y="292" font-size="14" fill="#F9A8D4">Craft plans BEFORE it creates.</text>
+  <text x="84" y="314" font-size="13" fill="#F472B6">Each image → parts named + positioned → keep/edit/remove</text>
+  <text x="84" y="336" font-size="12" fill="#6B7280">New elements planned into same layout → then render</text>
+
+  <!-- What you can do - 5 items -->
+  <text x="60" y="390" font-size="13" fill="#EC4899" font-weight="700" letter-spacing="2">WHAT YOU CAN DO</text>
+
+  <!-- Item 1 -->
+  <rect x="60" y="406" width="780" height="58" rx="5" fill="#0D0A0D" stroke="#2D1522" stroke-width="1"/>
+  <text x="80" y="430" font-size="22" fill="#EC4899" font-weight="700">①</text>
+  <text x="116" y="430" font-size="13" fill="#D1D5DB" font-weight="600">Compose from multiple sources</text>
+  <text x="116" y="452" font-size="12" fill="#6B7280">Bottle from img 1 + glass from img 2 + pattern from img 3</text>
+
+  <!-- Item 2 -->
+  <rect x="60" y="472" width="780" height="58" rx="5" fill="#0D0A0D" stroke="#2D1522" stroke-width="1"/>
+  <text x="80" y="496" font-size="22" fill="#EC4899" font-weight="700">②</text>
+  <text x="116" y="496" font-size="13" fill="#D1D5DB" font-weight="600">Change one element, keep the rest exactly</text>
+  <text x="116" y="518" font-size="12" fill="#6B7280">New background → only background redraws</text>
+
+  <!-- Item 3 -->
+  <rect x="60" y="538" width="780" height="58" rx="5" fill="#0D0A0D" stroke="#2D1522" stroke-width="1"/>
+  <text x="80" y="562" font-size="22" fill="#EC4899" font-weight="700">③</text>
+  <text x="116" y="562" font-size="13" fill="#D1D5DB" font-weight="600">Layout sketch + visual photo simultaneously</text>
+  <text x="116" y="584" font-size="12" fill="#6B7280">Different references play different roles in the same prompt</text>
+
+  <!-- Item 4 -->
+  <rect x="60" y="604" width="780" height="58" rx="5" fill="#0D0A0D" stroke="#2D1522" stroke-width="1"/>
+  <text x="80" y="628" font-size="22" fill="#EC4899" font-weight="700">④</text>
+  <text x="116" y="628" font-size="13" fill="#D1D5DB" font-weight="600">Brand kit as reference set</text>
+  <text x="116" y="650" font-size="12" fill="#6B7280">Logo + product shots + palette + inspiration in one prompt</text>
+
+  <!-- Item 5 -->
+  <rect x="60" y="670" width="780" height="58" rx="5" fill="#0D0A0D" stroke="#2D1522" stroke-width="1"/>
+  <text x="80" y="694" font-size="22" fill="#EC4899" font-weight="700">⑤</text>
+  <text x="116" y="694" font-size="13" fill="#D1D5DB" font-weight="600">Editable output via Magic Layers</text>
+  <text x="116" y="716" font-size="12" fill="#6B7280">Move, change text, adjust layers — not a flat JPEG</text>
+
+  <!-- Also changed: API -->
+  <text x="60" y="768" font-size="13" fill="#EC4899" font-weight="700" letter-spacing="2">ALSO CHANGED</text>
+  <rect x="60" y="784" width="780" height="48" rx="5" fill="#120A0D" stroke="#EC4899" stroke-width="1"/>
+  <text x="84" y="808" font-size="13" fill="#F9A8D4" font-weight="600">Public API now open</text>
+  <text x="84" y="826" font-size="12" fill="#6B7280">Brand teams can build automated campaign production pipelines</text>
+
+  <!-- Honest caveats -->
+  <text x="60" y="874" font-size="13" fill="#EC4899" font-weight="700" letter-spacing="2">HONEST CAVEATS</text>
+  <rect x="60" y="890" width="780" height="110" rx="6" fill="#0D0A0D" stroke="#2D1522" stroke-width="1"/>
+  <text x="80" y="916" font-size="12" fill="#6B7280">→ Brief quality = curation quality: inconsistent refs = noisy inputs</text>
+  <text x="80" y="938" font-size="12" fill="#6B7280">→ 2K pixel output — not editable design structure</text>
+  <text x="80" y="960" font-size="12" fill="#6B7280">→ Magic Layers = editable in Canva, no Figma token binding</text>
+  <text x="80" y="982" font-size="12" fill="#6B7280">→ For design structure layer: use Linearity Vector 1.0</text>
+
+  <!-- Reframe -->
+  <rect x="60" y="1016" width="780" height="80" rx="6" fill="#120A0D" stroke="#EC4899" stroke-width="1.5"/>
+  <text x="84" y="1046" font-size="14" fill="#F9A8D4" font-weight="600">The brief isn't what you type.</text>
+  <text x="84" y="1072" font-size="14" fill="#EC4899">It's what you curate and upload.</text>
+
+  <!-- Footer -->
+  <text x="60" y="1140" font-size="12" fill="#374151">From a Senior UX Designer's desk · Dec 4, 2026</text>
+  <line x1="60" y1="1158" x2="250" y2="1158" stroke="#1A0A10" stroke-width="1"/>
+</svg>
