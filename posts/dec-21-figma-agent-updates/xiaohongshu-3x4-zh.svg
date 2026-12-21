@@ -1,0 +1,71 @@
+<svg width="1080" height="1440" viewBox="0 0 1080 1440" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif">
+  <!-- Background -->
+  <rect width="1080" height="1440" fill="#070710"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1080" height="6" fill="#7C3AED"/>
+
+  <!-- Source label -->
+  <text x="80" y="80" font-size="12" fill="#7C3AED" font-weight="600" letter-spacing="2">FIGMA 更新 · 2026 年 12 月 15–16 日</text>
+
+  <!-- Main headline block -->
+  <text x="80" y="150" font-size="52" fill="#FFFFFF" font-weight="700" letter-spacing="-1.5">Figma</text>
+  <text x="80" y="214" font-size="52" fill="#FFFFFF" font-weight="700" letter-spacing="-1.5">12 月 9 個</text>
+  <text x="80" y="278" font-size="52" fill="#A78BFA" font-weight="700" letter-spacing="-1.5">agent 更新。</text>
+  <text x="80" y="342" font-size="30" fill="#D1D5DB" font-weight="400">Brief 現在在</text>
+  <text x="80" y="380" font-size="30" fill="#D1D5DB" font-weight="400">feedback 存在的任何地方。</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="416" x2="1000" y2="416" stroke="#18102A" stroke-width="2"/>
+
+  <!-- Feature 1 -->
+  <rect x="80" y="440" width="8" height="80" fill="#7C3AED" rx="4"/>
+  <text x="112" y="472" font-size="14" fill="#7C3AED" font-weight="700" letter-spacing="1">@FIGMA IN COMMENTS</text>
+  <text x="112" y="498" font-size="18" fill="#E5E7EB">在 comment thread tag 它 → agent 讀討論</text>
+  <text x="112" y="522" font-size="18" fill="#E5E7EB">→ 做修改 → 把連結貼回來</text>
+
+  <!-- Feature 2 -->
+  <rect x="80" y="558" width="8" height="80" fill="#7C3AED" rx="4"/>
+  <text x="112" y="590" font-size="14" fill="#7C3AED" font-weight="700" letter-spacing="1">FIGMA AGENT 進 SLACK</text>
+  <text x="112" y="616" font-size="18" fill="#E5E7EB">在頻道 @Figma → 把 feedback apply 到</text>
+  <text x="112" y="640" font-size="18" fill="#E5E7EB">linked design file。12 月 16 日上線。</text>
+
+  <!-- Feature 3 -->
+  <rect x="80" y="676" width="8" height="80" fill="#6D28D9" rx="4"/>
+  <text x="112" y="708" font-size="14" fill="#A78BFA" font-weight="700" letter-spacing="1">MEMORY（FILE-SCOPED）</text>
+  <text x="112" y="734" font-size="18" fill="#E5E7EB">偏好跨 session 保留在同一個 file 裡。</text>
+  <text x="112" y="758" font-size="18" fill="#E5E7EB">不用再每次重複自己。</text>
+
+  <!-- Feature 4 -->
+  <rect x="80" y="794" width="8" height="80" fill="#6D28D9" rx="4"/>
+  <text x="112" y="826" font-size="14" fill="#A78BFA" font-weight="700" letter-spacing="1">MODEL PICKER + EFFORT CONTROLS</text>
+  <text x="112" y="852" font-size="18" fill="#E5E7EB">批量操作用快的 model，DS compliance check</text>
+  <text x="112" y="876" font-size="18" fill="#E5E7EB">用高能力。這是 DesignOps 的決策。</text>
+
+  <!-- Feature 5 -->
+  <rect x="80" y="912" width="8" height="80" fill="#5B21B6" rx="4"/>
+  <text x="112" y="944" font-size="14" fill="#C4B5FD" font-weight="700" letter-spacing="1">影片 CONTEXT</text>
+  <text x="112" y="970" font-size="18" fill="#E5E7EB">Attach 影片 → agent 解析 frame + audio</text>
+  <text x="112" y="994" font-size="18" fill="#E5E7EB">→ 在 Figma Motion 重建動畫。Show 不 describe。</text>
+
+  <!-- Feature 6 -->
+  <rect x="80" y="1030" width="8" height="80" fill="#5B21B6" rx="4"/>
+  <text x="112" y="1062" font-size="14" fill="#C4B5FD" font-weight="700" letter-spacing="1">PROMPT QUEUE</text>
+  <text x="112" y="1088" font-size="18" fill="#E5E7EB">Agent 工作時 queue 多個 prompts。設定</text>
+  <text x="112" y="1112" font-size="18" fill="#E5E7EB">方向，去做別的事，回來看進度。</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="1148" x2="1000" y2="1148" stroke="#18102A" stroke-width="2"/>
+
+  <!-- Honest caveats block -->
+  <text x="80" y="1186" font-size="14" fill="#7C3AED" font-weight="700" letter-spacing="1">誠實提醒</text>
+  <text x="80" y="1216" font-size="16" fill="#6B7280">· Memory 是 file-scoped，不是跨 file</text>
+  <text x="80" y="1240" font-size="16" fill="#6B7280">· @Figma in comments + model picker 在逐步推出中</text>
+  <text x="80" y="1264" font-size="16" fill="#6B7280">· Figma in Slack：沒有 connectors / custom skills</text>
+  <text x="80" y="1288" font-size="16" fill="#6B7280">· Prompt queue 是序列執行，不是 parallel</text>
+  <text x="80" y="1312" font-size="16" fill="#4B5563">· Figma AI 全面離開 beta — Make 對所有方案開放</text>
+
+  <!-- Bottom tag line -->
+  <rect x="80" y="1368" width="920" height="44" rx="6" fill="#0D0A1A" stroke="#2D1F50" stroke-width="1.5"/>
+  <text x="540" y="1396" font-size="14" fill="#A78BFA" text-anchor="middle" font-weight="600">Senior UX · AI 設計工作流 · 2026 年 12 月 21 日 · @sandy.ux</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg width="1080" height="1440" viewBox="0 0 1080 1440" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="1080" height="1440" fill="#070F0A"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1080" height="6" fill="#10B981"/>
+
+  <!-- Source label -->
+  <text x="80" y="80" font-size="12" fill="#10B981" font-weight="600" letter-spacing="2">ELYX 1.0 · DEC 17, 2026 · SKETCH CO-FOUNDERS</text>
+
+  <!-- Main headline block -->
+  <text x="80" y="150" font-size="52" fill="#FFFFFF" font-weight="700" letter-spacing="-1.5">Elyx 1.0</text>
+  <text x="80" y="214" font-size="52" fill="#FFFFFF" font-weight="700" letter-spacing="-1.5">is out.</text>
+  <text x="80" y="278" font-size="52" fill="#6EE7B7" font-weight="700" letter-spacing="-1.5">Design in the repo.</text>
+  <text x="80" y="342" font-size="30" fill="#D1FAE5" font-weight="400">Not a cloud document.</text>
+  <text x="80" y="380" font-size="30" fill="#D1FAE5" font-weight="400">A versioned text file.</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="416" x2="1000" y2="416" stroke="#0A1F12" stroke-width="2"/>
+
+  <!-- Point 1: The file format -->
+  <rect x="80" y="440" width="8" height="80" fill="#10B981" rx="4"/>
+  <text x="112" y="472" font-size="14" fill="#10B981" font-weight="700" letter-spacing="1">THE .ELYX FORMAT</text>
+  <text x="112" y="498" font-size="18" fill="#E5E7EB">Plain text · Git-diffable · Lives next to</text>
+  <text x="112" y="522" font-size="18" fill="#E5E7EB">source code in the same repo</text>
+
+  <!-- Point 2: Free CLI -->
+  <rect x="80" y="558" width="8" height="80" fill="#10B981" rx="4"/>
+  <text x="112" y="590" font-size="14" fill="#10B981" font-weight="700" letter-spacing="1">FREE CLI — ANY AGENT</text>
+  <text x="112" y="616" font-size="18" fill="#E5E7EB">Claude Code, Codex — read/write .elyx</text>
+  <text x="112" y="640" font-size="18" fill="#E5E7EB">directly. No MCP. No rate limits.</text>
+
+  <!-- Point 3: Jets -->
+  <rect x="80" y="676" width="8" height="80" fill="#059669" rx="4"/>
+  <text x="112" y="708" font-size="14" fill="#6EE7B7" font-weight="700" letter-spacing="1">JETS (PRO) = MULTI-AGENT</text>
+  <text x="112" y="734" font-size="18" fill="#E5E7EB">Multiple agents work simultaneously on the</text>
+  <text x="112" y="758" font-size="18" fill="#E5E7EB">same canvas. Sub-jets for delegation.</text>
+
+  <!-- Point 4: The argument -->
+  <rect x="80" y="794" width="8" height="80" fill="#059669" rx="4"/>
+  <text x="112" y="826" font-size="14" fill="#6EE7B7" font-weight="700" letter-spacing="1">THE STRUCTURAL ARGUMENT</text>
+  <text x="112" y="852" font-size="18" fill="#E5E7EB">Every MCP bridge = workaround for wrong</text>
+  <text x="112" y="876" font-size="18" fill="#E5E7EB">medium. Put design in the file system.</text>
+
+  <!-- Point 5: Who it's for -->
+  <rect x="80" y="912" width="8" height="80" fill="#047857" rx="4"/>
+  <text x="112" y="944" font-size="14" fill="#A7F3D0" font-weight="700" letter-spacing="1">WHO IT'S FOR NOW</text>
+  <text x="112" y="970" font-size="18" fill="#E5E7EB">Designers working alongside code. Teams</text>
+  <text x="112" y="994" font-size="18" fill="#E5E7EB">frustrated with MCP rate limits.</text>
+
+  <!-- Point 6: Technical context -->
+  <rect x="80" y="1030" width="8" height="80" fill="#047857" rx="4"/>
+  <text x="112" y="1062" font-size="14" fill="#A7F3D0" font-weight="700" letter-spacing="1">IMPORT REACT COMPONENTS</text>
+  <text x="112" y="1088" font-size="18" fill="#E5E7EB">Import real React components into canvas.</text>
+  <text x="112" y="1112" font-size="18" fill="#E5E7EB">Design and code anchored to same truth.</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="1148" x2="1000" y2="1148" stroke="#0A1F12" stroke-width="2"/>
+
+  <!-- Honest caveats block -->
+  <text x="80" y="1186" font-size="14" fill="#10B981" font-weight="700" letter-spacing="1">HONEST CAVEATS</text>
+  <text x="80" y="1216" font-size="16" fill="#6B7280">· macOS: Apple Silicon + macOS Tahoe 26 required</text>
+  <text x="80" y="1240" font-size="16" fill="#6B7280">· Real-time collaboration: on roadmap, not live</text>
+  <text x="80" y="1264" font-size="16" fill="#6B7280">· Scheduling (overnight jets): on roadmap, not live</text>
+  <text x="80" y="1288" font-size="16" fill="#6B7280">· Free = single agent at a time; jets = Pro</text>
+  <text x="80" y="1312" font-size="16" fill="#4B5563">· Design ecosystem still Figma-shaped — paradigm bet</text>
+
+  <!-- Bottom tag line -->
+  <rect x="80" y="1368" width="920" height="44" rx="6" fill="#0A1510" stroke="#1A3A26" stroke-width="1.5"/>
+  <text x="540" y="1396" font-size="14" fill="#6EE7B7" text-anchor="middle" font-weight="600">Senior UX · AI Design Infrastructure · Dec 21, 2026 · @sandy.ux</text>
+</svg>

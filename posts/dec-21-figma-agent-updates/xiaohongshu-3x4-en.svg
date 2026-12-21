@@ -1,0 +1,71 @@
+<svg width="1080" height="1440" viewBox="0 0 1080 1440" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="1080" height="1440" fill="#070710"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1080" height="6" fill="#7C3AED"/>
+
+  <!-- Source label -->
+  <text x="80" y="80" font-size="12" fill="#7C3AED" font-weight="600" letter-spacing="2">FIGMA RELEASE NOTES · DEC 15–16, 2026</text>
+
+  <!-- Main headline block -->
+  <text x="80" y="150" font-size="52" fill="#FFFFFF" font-weight="700" letter-spacing="-1.5">Figma's</text>
+  <text x="80" y="214" font-size="52" fill="#FFFFFF" font-weight="700" letter-spacing="-1.5">9 December</text>
+  <text x="80" y="278" font-size="52" fill="#A78BFA" font-weight="700" letter-spacing="-1.5">updates.</text>
+  <text x="80" y="342" font-size="30" fill="#D1D5DB" font-weight="400">The brief is now wherever</text>
+  <text x="80" y="380" font-size="30" fill="#D1D5DB" font-weight="400">the feedback lives.</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="416" x2="1000" y2="416" stroke="#18102A" stroke-width="2"/>
+
+  <!-- Feature 1 -->
+  <rect x="80" y="440" width="8" height="80" fill="#7C3AED" rx="4"/>
+  <text x="112" y="472" font-size="14" fill="#7C3AED" font-weight="700" letter-spacing="1">@FIGMA IN COMMENTS</text>
+  <text x="112" y="498" font-size="18" fill="#E5E7EB">Tag it in a comment thread → agent reads</text>
+  <text x="112" y="522" font-size="18" fill="#E5E7EB">the discussion → makes the edit → posts link</text>
+
+  <!-- Feature 2 -->
+  <rect x="80" y="558" width="8" height="80" fill="#7C3AED" rx="4"/>
+  <text x="112" y="590" font-size="14" fill="#7C3AED" font-weight="700" letter-spacing="1">FIGMA AGENT IN SLACK</text>
+  <text x="112" y="616" font-size="18" fill="#E5E7EB">@Figma in any channel → applies team</text>
+  <text x="112" y="640" font-size="18" fill="#E5E7EB">feedback to linked design file. Dec 16.</text>
+
+  <!-- Feature 3 -->
+  <rect x="80" y="676" width="8" height="80" fill="#6D28D9" rx="4"/>
+  <text x="112" y="708" font-size="14" fill="#A78BFA" font-weight="700" letter-spacing="1">MEMORY (FILE-SCOPED)</text>
+  <text x="112" y="734" font-size="18" fill="#E5E7EB">Preferences persist across sessions in the</text>
+  <text x="112" y="758" font-size="18" fill="#E5E7EB">same file. No more repeating yourself.</text>
+
+  <!-- Feature 4 -->
+  <rect x="80" y="794" width="8" height="80" fill="#6D28D9" rx="4"/>
+  <text x="112" y="826" font-size="14" fill="#A78BFA" font-weight="700" letter-spacing="1">MODEL PICKER + EFFORT</text>
+  <text x="112" y="852" font-size="18" fill="#E5E7EB">Fast+low effort for bulk ops. High capability</text>
+  <text x="112" y="876" font-size="18" fill="#E5E7EB">for DS compliance. This is a DesignOps call.</text>
+
+  <!-- Feature 5 -->
+  <rect x="80" y="912" width="8" height="80" fill="#5B21B6" rx="4"/>
+  <text x="112" y="944" font-size="14" fill="#C4B5FD" font-weight="700" letter-spacing="1">VIDEO CONTEXT</text>
+  <text x="112" y="970" font-size="18" fill="#E5E7EB">Attach video → agent parses frames + audio</text>
+  <text x="112" y="994" font-size="18" fill="#E5E7EB">→ recreates animation in Figma Motion.</text>
+
+  <!-- Feature 6 -->
+  <rect x="80" y="1030" width="8" height="80" fill="#5B21B6" rx="4"/>
+  <text x="112" y="1062" font-size="14" fill="#C4B5FD" font-weight="700" letter-spacing="1">PROMPT QUEUE</text>
+  <text x="112" y="1088" font-size="18" fill="#E5E7EB">Queue prompts while agent works. Set</text>
+  <text x="112" y="1112" font-size="18" fill="#E5E7EB">direction, go work elsewhere, come back.</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="1148" x2="1000" y2="1148" stroke="#18102A" stroke-width="2"/>
+
+  <!-- Honest caveats block -->
+  <text x="80" y="1186" font-size="14" fill="#7C3AED" font-weight="700" letter-spacing="1">HONEST CAVEATS</text>
+  <text x="80" y="1216" font-size="16" fill="#6B7280">· Memory is file-scoped, not cross-file</text>
+  <text x="80" y="1240" font-size="16" fill="#6B7280">· @Figma in comments + model picker: gradual rollout</text>
+  <text x="80" y="1264" font-size="16" fill="#6B7280">· Figma in Slack: no connectors / custom skills</text>
+  <text x="80" y="1288" font-size="16" fill="#6B7280">· Prompt queue is sequential, not parallel</text>
+  <text x="80" y="1312" font-size="16" fill="#4B5563">· All Figma AI out of beta — Make open to everyone</text>
+
+  <!-- Bottom tag line -->
+  <rect x="80" y="1368" width="920" height="44" rx="6" fill="#0D0A1A" stroke="#2D1F50" stroke-width="1.5"/>
+  <text x="540" y="1396" font-size="14" fill="#A78BFA" text-anchor="middle" font-weight="600">Senior UX · AI Design Workflow · Dec 21, 2026 · @sandy.ux</text>
+</svg>
