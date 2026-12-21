@@ -1,0 +1,71 @@
+<svg width="1080" height="1440" viewBox="0 0 1080 1440" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif">
+  <!-- Background -->
+  <rect width="1080" height="1440" fill="#070F0A"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1080" height="6" fill="#10B981"/>
+
+  <!-- Source label -->
+  <text x="80" y="80" font-size="12" fill="#10B981" font-weight="600" letter-spacing="2">ELYX 1.0 · 2026 年 12 月 17 日 · SKETCH 共同創辦人</text>
+
+  <!-- Main headline block -->
+  <text x="80" y="150" font-size="52" fill="#FFFFFF" font-weight="700" letter-spacing="-1.5">Elyx 1.0</text>
+  <text x="80" y="214" font-size="52" fill="#FFFFFF" font-weight="700" letter-spacing="-1.5">正式版上線。</text>
+  <text x="80" y="278" font-size="52" fill="#6EE7B7" font-weight="700" letter-spacing="-1.5">設計住進 repo。</text>
+  <text x="80" y="342" font-size="30" fill="#D1FAE5" font-weight="400">不是 cloud document。</text>
+  <text x="80" y="380" font-size="30" fill="#D1FAE5" font-weight="400">是個有版本控制的文字檔案。</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="416" x2="1000" y2="416" stroke="#0A1F12" stroke-width="2"/>
+
+  <!-- Point 1 -->
+  <rect x="80" y="440" width="8" height="80" fill="#10B981" rx="4"/>
+  <text x="112" y="472" font-size="14" fill="#10B981" font-weight="700" letter-spacing="1">.ELYX 格式</text>
+  <text x="112" y="498" font-size="18" fill="#E5E7EB">純文字 · 可在 Git 裡 diff · 住在</text>
+  <text x="112" y="522" font-size="18" fill="#E5E7EB">source code 旁邊，同一個 repo</text>
+
+  <!-- Point 2 -->
+  <rect x="80" y="558" width="8" height="80" fill="#10B981" rx="4"/>
+  <text x="112" y="590" font-size="14" fill="#10B981" font-weight="700" letter-spacing="1">免費 CLI — 任何 AGENT</text>
+  <text x="112" y="616" font-size="18" fill="#E5E7EB">Claude Code、Codex 直接讀寫 .elyx。</text>
+  <text x="112" y="640" font-size="18" fill="#E5E7EB">沒有 MCP。沒有速率限制。</text>
+
+  <!-- Point 3 -->
+  <rect x="80" y="676" width="8" height="80" fill="#059669" rx="4"/>
+  <text x="112" y="708" font-size="14" fill="#6EE7B7" font-weight="700" letter-spacing="1">JETS（PRO）= 多 AGENT</text>
+  <text x="112" y="734" font-size="18" fill="#E5E7EB">多個 agent 同時在同一個 canvas 上工作。</text>
+  <text x="112" y="758" font-size="18" fill="#E5E7EB">Sub-jets 負責委派。</text>
+
+  <!-- Point 4 -->
+  <rect x="80" y="794" width="8" height="80" fill="#059669" rx="4"/>
+  <text x="112" y="826" font-size="14" fill="#6EE7B7" font-weight="700" letter-spacing="1">這個結構性論點</text>
+  <text x="112" y="852" font-size="18" fill="#E5E7EB">每一個 MCP bridge = 針對錯誤媒介的</text>
+  <text x="112" y="876" font-size="18" fill="#E5E7EB">workaround。設計放進檔案系統。</text>
+
+  <!-- Point 5 -->
+  <rect x="80" y="912" width="8" height="80" fill="#047857" rx="4"/>
+  <text x="112" y="944" font-size="14" fill="#A7F3D0" font-weight="700" letter-spacing="1">現在適合誰</text>
+  <text x="112" y="970" font-size="18" fill="#E5E7EB">每天和程式碼一起工作的設計師。</text>
+  <text x="112" y="994" font-size="18" fill="#E5E7EB">對 MCP 速率限制感到沮喪的團隊。</text>
+
+  <!-- Point 6 -->
+  <rect x="80" y="1030" width="8" height="80" fill="#047857" rx="4"/>
+  <text x="112" y="1062" font-size="14" fill="#A7F3D0" font-weight="700" letter-spacing="1">匯入 REACT COMPONENTS</text>
+  <text x="112" y="1088" font-size="18" fill="#E5E7EB">把真正的 React components 匯入 canvas。</text>
+  <text x="112" y="1112" font-size="18" fill="#E5E7EB">設計和程式碼錨定在同一個事實上。</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="1148" x2="1000" y2="1148" stroke="#0A1F12" stroke-width="2"/>
+
+  <!-- Honest caveats block -->
+  <text x="80" y="1186" font-size="14" fill="#10B981" font-weight="700" letter-spacing="1">誠實提醒</text>
+  <text x="80" y="1216" font-size="16" fill="#6B7280">· macOS：需要 Apple Silicon + macOS Tahoe 26</text>
+  <text x="80" y="1240" font-size="16" fill="#6B7280">· 即時協作：路線圖上，還沒上線</text>
+  <text x="80" y="1264" font-size="16" fill="#6B7280">· 排程（夜間跑 jets）：路線圖上，還沒上線</text>
+  <text x="80" y="1288" font-size="16" fill="#6B7280">· 免費版 = 一次一個 agent；jets 需要 Pro</text>
+  <text x="80" y="1312" font-size="16" fill="#4B5563">· 設計生態系統還是 Figma 形狀的——典範轉移賭注</text>
+
+  <!-- Bottom tag line -->
+  <rect x="80" y="1368" width="920" height="44" rx="6" fill="#0A1510" stroke="#1A3A26" stroke-width="1.5"/>
+  <text x="540" y="1396" font-size="14" fill="#6EE7B7" text-anchor="middle" font-weight="600">Senior UX · AI 設計基礎設施 · 2026 年 12 月 21 日 · @sandy.ux</text>
+</svg>

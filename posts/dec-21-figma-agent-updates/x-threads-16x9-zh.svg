@@ -1,0 +1,79 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#070710"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#7C3AED" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#7C3AED" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="11" fill="#7C3AED" font-weight="600" letter-spacing="2">FIGMA 更新 · 2026 年 12 月 15–16 日 · 預設異步工作流</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="43" fill="#FFFFFF" font-weight="700" letter-spacing="-1">Comment thread</text>
+  <text x="104" y="208" font-size="43" fill="#A78BFA" font-weight="700" letter-spacing="-1">現在就是 brief。</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#18102A" stroke-width="1.5"/>
+
+  <!-- 4 feature cards -->
+  <!-- Card 1 -->
+  <rect x="80" y="254" width="240" height="184" rx="8" fill="#0D0A1A" stroke="#2D1F50" stroke-width="1.5"/>
+  <text x="104" y="284" font-size="10" fill="#7C3AED" font-weight="700" letter-spacing="2">@FIGMA IN COMMENTS</text>
+  <text x="104" y="310" font-size="13" fill="#E5E7EB">在 thread 裡 tag 它</text>
+  <text x="104" y="330" font-size="13" fill="#E5E7EB">→ agent 讀完整討論</text>
+  <text x="104" y="350" font-size="13" fill="#E5E7EB">→ 做修改</text>
+  <text x="104" y="370" font-size="13" fill="#E5E7EB">→ 貼連結回來</text>
+  <text x="104" y="398" font-size="11" fill="#6B7280">comment thread = brief</text>
+  <text x="104" y="414" font-size="11" fill="#6B7280">不需要新的 panel</text>
+
+  <!-- Card 2 -->
+  <rect x="340" y="254" width="240" height="184" rx="8" fill="#0D0A1A" stroke="#2D1F50" stroke-width="1.5"/>
+  <text x="364" y="284" font-size="10" fill="#7C3AED" font-weight="700" letter-spacing="2">FIGMA IN SLACK</text>
+  <text x="364" y="310" font-size="13" fill="#E5E7EB">@Figma in 任何頻道</text>
+  <text x="364" y="330" font-size="13" fill="#E5E7EB">→ 把 feedback apply</text>
+  <text x="364" y="350" font-size="13" fill="#E5E7EB">到 design file</text>
+  <text x="364" y="398" font-size="11" fill="#6B7280">brief 在你的團隊</text>
+  <text x="364" y="414" font-size="11" fill="#6B7280">在說話的地方</text>
+
+  <!-- Card 3 -->
+  <rect x="600" y="254" width="240" height="184" rx="8" fill="#0D0A1A" stroke="#2D1F50" stroke-width="1.5"/>
+  <text x="624" y="284" font-size="10" fill="#7C3AED" font-weight="700" letter-spacing="2">MEMORY + QUEUE</text>
+  <text x="624" y="310" font-size="13" fill="#E5E7EB">Memory：偏好跨</text>
+  <text x="624" y="330" font-size="13" fill="#E5E7EB">session 保留</text>
+  <text x="624" y="354" font-size="13" fill="#E5E7EB">Queue：設定方向</text>
+  <text x="624" y="374" font-size="13" fill="#E5E7EB">然後去做別的事</text>
+  <text x="624" y="414" font-size="11" fill="#6B7280">異步設計工作</text>
+
+  <!-- Card 4 (highlighted) -->
+  <rect x="860" y="254" width="256" height="184" rx="8" fill="#0D0A1A" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="884" y="284" font-size="10" fill="#7C3AED" font-weight="700" letter-spacing="2">MODEL PICKER + 影片</text>
+  <text x="884" y="310" font-size="13" fill="#C4B5FD">model picker = compute</text>
+  <text x="884" y="330" font-size="13" fill="#C4B5FD">budget governance</text>
+  <text x="884" y="354" font-size="13" fill="#E5E7EB">影片 context = motion</text>
+  <text x="884" y="374" font-size="13" fill="#E5E7EB">brief 問題的答案</text>
+  <text x="884" y="394" font-size="13" fill="#E5E7EB">Show，不要 describe</text>
+  <text x="884" y="414" font-size="11" fill="#7C3AED">DesignOps 的 frame</text>
+
+  <!-- Bottom context -->
+  <text x="104" y="490" font-size="13" fill="#374151">還有：從 frame 自動生成 prototype · glass effects · skill 探索 · 從第三方 agent 匯入 skills</text>
+  <text x="104" y="514" font-size="13" fill="#374151">所有 Figma AI 正式離開 beta — Make 對 Starter 以上所有方案開放</text>
+  <text x="104" y="544" font-size="13" fill="#7C3AED">誠實提醒：memory 是 file-scoped · @Figma in comments + model picker 仍在逐步推出中</text>
+
+  <!-- Bottom rule -->
+  <line x1="80" y1="572" x2="1120" y2="572" stroke="#18102A" stroke-width="1"/>
+  <text x="104" y="596" font-size="12" fill="#4B5563">9 個 agent 更新 12/15 上線 · Figma agent in Slack 12/16 上線</text>
+  <text x="104" y="618" font-size="12" fill="#374151">senior ux · figma 工作流 · AI 設計</text>
+  <rect x="940" y="578" width="180" height="30" rx="4" fill="#18102A" stroke="#7C3AED" stroke-width="1"/>
+  <text x="1030" y="598" font-size="11" fill="#A78BFA" text-anchor="middle">@sandy.ux · 12 月 21 日</text>
+</svg>
