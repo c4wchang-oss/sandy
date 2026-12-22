@@ -1,0 +1,60 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#E11D48" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#E11D48" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#E11D48" font-weight="600" letter-spacing="2">HUBBLE AI UX REVIEW · 2026.12.20 · 研究自動化</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">AI 找出 floor。</text>
+  <text x="104" y="208" font-size="44" fill="#FB7185" font-weight="700" letter-spacing="-1">「為什麼」還是你問。</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#1A0A10" stroke-width="1.5"/>
+
+  <!-- Two column cards -->
+  <!-- AI Heuristic Eval card -->
+  <rect x="80" y="254" width="490" height="224" rx="8" fill="#0D0A0E" stroke="#E11D48" stroke-width="1.5"/>
+  <text x="104" y="284" font-size="10" fill="#E11D48" font-weight="700" letter-spacing="2">AI 啟發式評估 · 新的 FLOOR</text>
+  <text x="104" y="316" font-size="15" fill="#FECDD3" font-weight="600">系統性模式偵測</text>
+  <text x="104" y="342" font-size="13" fill="#9CA3AF">導航不清楚・缺少操作回饋</text>
+  <text x="104" y="364" font-size="13" fill="#9CA3AF">前後不一致的 affordance・無障礙設計問題</text>
+  <text x="104" y="390" font-size="13" fill="#FB7185">幾分鐘完成・所有方案・免費</text>
+  <text x="104" y="416" font-size="13" fill="#FB7185">URL → 真實瀏覽器 → 10 個發現 + PDF</text>
+  <rect x="104" y="434" width="442" height="30" rx="4" fill="#0A0205"/>
+  <text x="116" y="453" font-size="11" fill="#E11D48">Brief 品質 = review guide 品質 = 輸出天花板</text>
+
+  <!-- Human Usability Testing card -->
+  <rect x="590" y="254" width="530" height="224" rx="8" fill="#0D0D14" stroke="#2D2040" stroke-width="1.5"/>
+  <text x="614" y="284" font-size="10" fill="#6B7280" font-weight="700" letter-spacing="2">人工 USABILITY TESTING · 不變的 CEILING</text>
+  <text x="614" y="316" font-size="15" fill="#D1D5DB" font-weight="600">動機與情感脈絡</text>
+  <text x="614" y="342" font-size="13" fill="#6B7280">為什麼選了這條路而不是另一條</text>
+  <text x="614" y="364" font-size="13" fill="#6B7280">焦慮・分心・親身的無障礙使用體驗</text>
+  <text x="614" y="390" font-size="13" fill="#6B7280">錯誤訊息讓人感受如何，不只是看起來如何</text>
+  <text x="614" y="416" font-size="13" fill="#4B5563">成本高・不可或缺・無法替代</text>
+  <rect x="614" y="434" width="482" height="30" rx="4" fill="#0A0A0F"/>
+  <text x="626" y="453" font-size="11" fill="#374151">AI 浮現假設。人工確認哪些是真的，以及原因。</text>
+
+  <!-- Bottom reframe -->
+  <text x="104" y="522" font-size="13" fill="#6B7280">這兩個不是替代關係——是同一個研究流程的兩個層次</text>
+  <text x="104" y="548" font-size="13" fill="#FB7185">AI 讓 floor 偵測便宜到每個 sprint 前都值得做</text>
+  <text x="104" y="574" font-size="13" fill="#E11D48">你在跳過的 heuristic eval → 現在 5 分鐘設定完成 · usehubble.io</text>
+
+  <!-- Footer -->
+  <text x="104" y="636" font-size="12" fill="#374151">Senior UX Designer 的觀點 · 2026 年 12 月 22 日</text>
+  <text x="1096" y="636" font-size="12" fill="#374151" text-anchor="end">Beta · 所有 Hubble 方案</text>
+</svg>

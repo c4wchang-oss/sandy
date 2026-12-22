@@ -1,0 +1,93 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent strip top -->
+  <rect width="900" height="6" fill="#E11D48"/>
+
+  <!-- Subtle vertical lines -->
+  <g opacity="0.04" stroke="#E11D48" stroke-width="1" fill="none">
+    <line x1="225" y1="0" x2="225" y2="1200"/>
+    <line x1="450" y1="0" x2="450" y2="1200"/>
+    <line x1="675" y1="0" x2="675" y2="1200"/>
+    <line x1="0" y1="300" x2="900" y2="300"/>
+    <line x1="0" y1="600" x2="900" y2="600"/>
+    <line x1="0" y1="900" x2="900" y2="900"/>
+  </g>
+
+  <!-- Source label -->
+  <text x="60" y="62" font-size="12" fill="#E11D48" font-weight="600" letter-spacing="2">HUBBLE · 2026.12.20 · AI 啟發式評估</text>
+
+  <!-- Left accent bar + headline -->
+  <rect x="60" y="84" width="5" height="110" fill="#E11D48" rx="2"/>
+  <text x="82" y="120" font-size="36" fill="#FFFFFF" font-weight="700">AI 找出 floor。</text>
+  <text x="82" y="166" font-size="36" fill="#FB7185" font-weight="700">「為什麼」還是你問。</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="210" x2="840" y2="210" stroke="#1A0A10" stroke-width="1.5"/>
+
+  <!-- How it works section -->
+  <text x="60" y="248" font-size="13" fill="#E11D48" font-weight="700" letter-spacing="2">怎麼運作</text>
+
+  <!-- Step 1 -->
+  <rect x="60" y="264" width="780" height="58" rx="5" fill="#0D0A0E" stroke="#E11D48" stroke-width="1"/>
+  <text x="80" y="288" font-size="22" fill="#E11D48" font-weight="700">①</text>
+  <text x="116" y="288" font-size="13" fill="#FECDD3" font-weight="600">貼上任何網址</text>
+  <text x="116" y="310" font-size="12" fill="#9CA3AF">Agent 在真實瀏覽器瀏覽網站・記錄走過的每個頁面</text>
+
+  <!-- Step 2 -->
+  <rect x="60" y="330" width="780" height="58" rx="5" fill="#0D0A0E" stroke="#2D1018" stroke-width="1"/>
+  <text x="80" y="354" font-size="22" fill="#E11D48" font-weight="700">②</text>
+  <text x="116" y="354" font-size="13" fill="#FECDD3" font-weight="600">加上 review guide（選填，但很關鍵）</text>
+  <text x="116" y="376" font-size="12" fill="#9CA3AF">具體的 guide = 具體的發現。模糊 = 模糊。Brief 品質 = 天花板。</text>
+
+  <!-- Step 3 -->
+  <rect x="60" y="396" width="780" height="58" rx="5" fill="#0D0A0E" stroke="#2D1018" stroke-width="1"/>
+  <text x="80" y="420" font-size="22" fill="#E11D48" font-weight="700">③</text>
+  <text x="116" y="420" font-size="13" fill="#FECDD3" font-weight="600">收到最多 10 個嚴重程度分級的發現</text>
+  <text x="116" y="442" font-size="12" fill="#9CA3AF">頁面・嚴重程度・說明・截圖・修改建議</text>
+
+  <!-- Step 4 -->
+  <rect x="60" y="462" width="780" height="58" rx="5" fill="#0D0A0E" stroke="#2D1018" stroke-width="1"/>
+  <text x="80" y="486" font-size="22" fill="#E11D48" font-weight="700">④</text>
+  <text x="116" y="486" font-size="13" fill="#FECDD3" font-weight="600">匯出 PDF 供跨團隊分享</text>
+  <text x="116" y="508" font-size="12" fill="#9CA3AF">可直接給 PM、工程師、主管——不用再翻譯便利貼</text>
+
+  <!-- Two tiers section -->
+  <text x="60" y="560" font-size="13" fill="#E11D48" font-weight="700" letter-spacing="2">兩個層次・不是替代關係</text>
+
+  <!-- AI floor card -->
+  <rect x="60" y="576" width="372" height="130" rx="6" fill="#0D0A0E" stroke="#E11D48" stroke-width="1"/>
+  <text x="80" y="602" font-size="11" fill="#E11D48" font-weight="700" letter-spacing="1">AI 啟發式評估</text>
+  <text x="80" y="622" font-size="12" fill="#FECDD3">系統性模式偵測</text>
+  <text x="80" y="642" font-size="11" fill="#9CA3AF">導航問題・缺少回饋</text>
+  <text x="80" y="662" font-size="11" fill="#9CA3AF">Affordance 問題・無障礙設計</text>
+  <text x="80" y="690" font-size="11" fill="#FB7185">幾分鐘・免費・每個 sprint 前</text>
+
+  <!-- Human ceiling card -->
+  <rect x="448" y="576" width="392" height="130" rx="6" fill="#0D0D14" stroke="#2D2040" stroke-width="1"/>
+  <text x="468" y="602" font-size="11" fill="#6B7280" font-weight="700" letter-spacing="1">人工測試</text>
+  <text x="468" y="622" font-size="12" fill="#D1D5DB">動機與情感脈絡</text>
+  <text x="468" y="642" font-size="11" fill="#6B7280">焦慮・分心・親身無障礙體驗</text>
+  <text x="468" y="662" font-size="11" fill="#6B7280">為什麼選了這條路</text>
+  <text x="468" y="690" font-size="11" fill="#4B5563">成本高・不可或缺・無法替代</text>
+
+  <!-- Honest caveats -->
+  <text x="60" y="746" font-size="13" fill="#E11D48" font-weight="700" letter-spacing="2">誠實注意事項</text>
+  <rect x="60" y="762" width="780" height="140" rx="6" fill="#0D0D14" stroke="#2D1018" stroke-width="1"/>
+  <text x="80" y="788" font-size="12" fill="#9CA3AF">→ 最多 10 個發現——不代表全面評估</text>
+  <text x="80" y="812" font-size="12" fill="#9CA3AF">→ Review guide 品質 = 輸出的天花板</text>
+  <text x="80" y="836" font-size="12" fill="#9CA3AF">→ Agent 標記在孤立情況下看起來有問題的模式</text>
+  <text x="80" y="860" font-size="12" fill="#9CA3AF">→ Beta——預期有不完善之處</text>
+  <text x="80" y="884" font-size="12" fill="#FB7185">→ 所有 Hubble 方案包含免費版皆可用</text>
+
+  <!-- Reframe -->
+  <rect x="60" y="932" width="780" height="110" rx="6" fill="#0D0A0E" stroke="#E11D48" stroke-width="1.5"/>
+  <text x="84" y="962" font-size="14" fill="#FECDD3" font-weight="600">你在衝刺之間跳過的那些 heuristic eval？</text>
+  <text x="84" y="988" font-size="14" fill="#FB7185">AI 現在做了。5 分鐘設定完成。</text>
+  <text x="84" y="1016" font-size="13" fill="#E11D48">問「為什麼」的研究，還是需要你。</text>
+
+  <!-- Footer -->
+  <text x="60" y="1140" font-size="12" fill="#374151">Senior UX Designer 的觀點 · 2026 年 12 月 22 日</text>
+  <text x="840" y="1140" font-size="12" fill="#374151" text-anchor="end">usehubble.io</text>
+</svg>

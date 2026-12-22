@@ -1,0 +1,58 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#F59E0B" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#F59E0B" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#F59E0B" font-weight="600" letter-spacing="2">WEBFLOW SOURCE · DEC 21, 2026 · PRIVATE BETA · AGENTIC MARKETING</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">AEO is now a</text>
+  <text x="104" y="208" font-size="44" fill="#FCD34D" font-weight="700" letter-spacing="-1">content design decision.</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#1A1400" stroke-width="1.5"/>
+
+  <!-- SEO vs AEO comparison -->
+  <!-- SEO card -->
+  <rect x="80" y="254" width="470" height="204" rx="8" fill="#0D0D14" stroke="#2D2040" stroke-width="1.5"/>
+  <text x="104" y="284" font-size="10" fill="#6B7280" font-weight="700" letter-spacing="2">SEO · WHAT YOU KNOW</text>
+  <text x="104" y="316" font-size="16" fill="#D1D5DB" font-weight="600">Search Engine Optimization</text>
+  <text x="104" y="344" font-size="13" fill="#6B7280">Rank higher in Google results</text>
+  <text x="104" y="368" font-size="13" fill="#6B7280">Keyword rankings, backlinks, page authority</text>
+  <text x="104" y="392" font-size="13" fill="#4B5563">Your SEO consultant handles this</text>
+  <rect x="104" y="414" width="422" height="30" rx="4" fill="#0A0A0F"/>
+  <text x="116" y="433" font-size="10" fill="#374151">People find you by searching</text>
+
+  <!-- AEO card (highlighted) -->
+  <rect x="570" y="254" width="550" height="204" rx="8" fill="#0D0A00" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="594" y="284" font-size="10" fill="#F59E0B" font-weight="700" letter-spacing="2">AEO · NOW IN THE BUILDER · DEC 21</text>
+  <text x="594" y="316" font-size="16" fill="#FCD34D" font-weight="600">Answer Engine Optimization</text>
+  <text x="594" y="344" font-size="13" fill="#FDE68A">Appear in ChatGPT · Claude · Perplexity · Gemini answers</text>
+  <text x="594" y="368" font-size="13" fill="#FDE68A">AEO agent tracks visibility + surfaces recommendations</text>
+  <text x="594" y="392" font-size="13" fill="#F59E0B">Who owns this? A content architecture question.</text>
+  <rect x="594" y="414" width="502" height="30" rx="4" fill="#0D0A00"/>
+  <text x="606" y="433" font-size="10" fill="#F59E0B">AI answers for your brand = human positioning decision + design structure</text>
+
+  <!-- Bottom context -->
+  <text x="104" y="508" font-size="13" fill="#374151">Site building agent builds from YOUR components + brand + CMS (not generic stock)</text>
+  <text x="104" y="532" font-size="13" fill="#374151">Comment → agent task on canvas · MCP connectors: HubSpot, Webflow, Sanity</text>
+  <text x="104" y="560" font-size="13" fill="#F59E0B">Honest caveat: private beta, GA early 2027. AEO = suggestions, not enforcement.</text>
+
+  <!-- Footer -->
+  <text x="104" y="636" font-size="12" fill="#374151">From a Senior UX Designer's desk · Dec 22, 2026</text>
+  <text x="1096" y="636" font-size="12" fill="#374151" text-anchor="end">webflow.com/source</text>
+</svg>

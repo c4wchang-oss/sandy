@@ -1,0 +1,60 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#E11D48" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#E11D48" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#E11D48" font-weight="600" letter-spacing="2">HUBBLE AI UX REVIEW · DEC 20, 2026 · RESEARCH AUTOMATION</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">AI finds the floor.</text>
+  <text x="104" y="208" font-size="44" fill="#FB7185" font-weight="700" letter-spacing="-1">You ask the why.</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#1A0A10" stroke-width="1.5"/>
+
+  <!-- Two column cards -->
+  <!-- AI Heuristic Eval card -->
+  <rect x="80" y="254" width="490" height="224" rx="8" fill="#0D0A0E" stroke="#E11D48" stroke-width="1.5"/>
+  <text x="104" y="284" font-size="10" fill="#E11D48" font-weight="700" letter-spacing="2">AI HEURISTIC EVAL · NEW FLOOR</text>
+  <text x="104" y="316" font-size="15" fill="#FECDD3" font-weight="600">Systematic pattern detection</text>
+  <text x="104" y="342" font-size="13" fill="#9CA3AF">Navigation ambiguity · missing feedback</text>
+  <text x="104" y="364" font-size="13" fill="#9CA3AF">Inconsistent affordances · a11y patterns</text>
+  <text x="104" y="390" font-size="13" fill="#FB7185">Runs in minutes · all plans · free</text>
+  <text x="104" y="416" font-size="13" fill="#FB7185">URL → real browser → 10 findings + PDF</text>
+  <rect x="104" y="434" width="442" height="30" rx="4" fill="#0A0205"/>
+  <text x="116" y="453" font-size="11" fill="#E11D48">Brief quality = review guide quality = output ceiling</text>
+
+  <!-- Human Usability Testing card -->
+  <rect x="590" y="254" width="530" height="224" rx="8" fill="#0D0D14" stroke="#2D2040" stroke-width="1.5"/>
+  <text x="614" y="284" font-size="10" fill="#6B7280" font-weight="700" letter-spacing="2">HUMAN USABILITY TESTING · UNCHANGED CEILING</text>
+  <text x="614" y="316" font-size="15" fill="#D1D5DB" font-weight="600">Motivational + emotional context</text>
+  <text x="614" y="342" font-size="13" fill="#6B7280">Why someone chose this path vs another</text>
+  <text x="614" y="364" font-size="13" fill="#6B7280">Anxiety · distraction · lived a11y experience</text>
+  <text x="614" y="390" font-size="13" fill="#6B7280">What error messages feel like, not look like</text>
+  <text x="614" y="416" font-size="13" fill="#4B5563">Expensive · necessary · irreplaceable</text>
+  <rect x="614" y="434" width="482" height="30" rx="4" fill="#0A0A0F"/>
+  <text x="626" y="453" font-size="11" fill="#374151">AI surfaces hypotheses. Humans confirm which are real, and why.</text>
+
+  <!-- Bottom reframe -->
+  <text x="104" y="522" font-size="13" fill="#6B7280">These aren't alternatives — they're two tiers of the same research process</text>
+  <text x="104" y="548" font-size="13" fill="#FB7185">AI makes floor detection cheap enough to run before every sprint</text>
+  <text x="104" y="574" font-size="13" fill="#E11D48">Heuristic eval you were skipping → now a 5-minute setup. usehubble.io</text>
+
+  <!-- Footer -->
+  <text x="104" y="636" font-size="12" fill="#374151">From a Senior UX Designer's desk · Dec 22, 2026</text>
+  <text x="1096" y="636" font-size="12" fill="#374151" text-anchor="end">Beta · All Hubble plans</text>
+</svg>

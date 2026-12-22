@@ -1,0 +1,93 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent strip top -->
+  <rect width="900" height="6" fill="#E11D48"/>
+
+  <!-- Subtle vertical lines -->
+  <g opacity="0.04" stroke="#E11D48" stroke-width="1" fill="none">
+    <line x1="225" y1="0" x2="225" y2="1200"/>
+    <line x1="450" y1="0" x2="450" y2="1200"/>
+    <line x1="675" y1="0" x2="675" y2="1200"/>
+    <line x1="0" y1="300" x2="900" y2="300"/>
+    <line x1="0" y1="600" x2="900" y2="600"/>
+    <line x1="0" y1="900" x2="900" y2="900"/>
+  </g>
+
+  <!-- Source label -->
+  <text x="60" y="62" font-size="12" fill="#E11D48" font-weight="600" letter-spacing="2">HUBBLE · DEC 20, 2026 · AI HEURISTIC EVALUATION</text>
+
+  <!-- Left accent bar + headline -->
+  <rect x="60" y="84" width="5" height="110" fill="#E11D48" rx="2"/>
+  <text x="82" y="120" font-size="36" fill="#FFFFFF" font-weight="700">AI finds the floor.</text>
+  <text x="82" y="166" font-size="36" fill="#FB7185" font-weight="700">You ask the why.</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="210" x2="840" y2="210" stroke="#1A0A10" stroke-width="1.5"/>
+
+  <!-- How it works section -->
+  <text x="60" y="248" font-size="13" fill="#E11D48" font-weight="700" letter-spacing="2">HOW IT WORKS</text>
+
+  <!-- Step 1 -->
+  <rect x="60" y="264" width="780" height="58" rx="5" fill="#0D0A0E" stroke="#E11D48" stroke-width="1"/>
+  <text x="80" y="288" font-size="22" fill="#E11D48" font-weight="700">①</text>
+  <text x="116" y="288" font-size="13" fill="#FECDD3" font-weight="600">Paste any URL</text>
+  <text x="116" y="310" font-size="12" fill="#9CA3AF">Agent navigates real browser · logs every page visited</text>
+
+  <!-- Step 2 -->
+  <rect x="60" y="330" width="780" height="58" rx="5" fill="#0D0A0E" stroke="#2D1018" stroke-width="1"/>
+  <text x="80" y="354" font-size="22" fill="#E11D48" font-weight="700">②</text>
+  <text x="116" y="354" font-size="13" fill="#FECDD3" font-weight="600">Add a review guide (optional but critical)</text>
+  <text x="116" y="376" font-size="12" fill="#9CA3AF">Specific guide = specific findings. Vague = vague. Brief quality = ceiling.</text>
+
+  <!-- Step 3 -->
+  <rect x="60" y="396" width="780" height="58" rx="5" fill="#0D0A0E" stroke="#2D1018" stroke-width="1"/>
+  <text x="80" y="420" font-size="22" fill="#E11D48" font-weight="700">③</text>
+  <text x="116" y="420" font-size="13" fill="#FECDD3" font-weight="600">Get up to 10 severity-rated findings</text>
+  <text x="116" y="442" font-size="12" fill="#9CA3AF">Page · severity · explanation · screenshot · fix suggestion</text>
+
+  <!-- Step 4 -->
+  <rect x="60" y="462" width="780" height="58" rx="5" fill="#0D0A0E" stroke="#2D1018" stroke-width="1"/>
+  <text x="80" y="486" font-size="22" fill="#E11D48" font-weight="700">④</text>
+  <text x="116" y="486" font-size="13" fill="#FECDD3" font-weight="600">Export PDF for stakeholders</text>
+  <text x="116" y="508" font-size="12" fill="#9CA3AF">Share with PM, engineering, leadership — no sticky-note translation</text>
+
+  <!-- AI vs Humans section -->
+  <text x="60" y="560" font-size="13" fill="#E11D48" font-weight="700" letter-spacing="2">TWO TIERS · NOT ALTERNATIVES</text>
+
+  <!-- AI floor card -->
+  <rect x="60" y="576" width="372" height="130" rx="6" fill="#0D0A0E" stroke="#E11D48" stroke-width="1"/>
+  <text x="80" y="602" font-size="11" fill="#E11D48" font-weight="700" letter-spacing="1">AI HEURISTIC EVAL</text>
+  <text x="80" y="622" font-size="12" fill="#FECDD3">Systematic patterns</text>
+  <text x="80" y="642" font-size="11" fill="#9CA3AF">Nav ambiguity · feedback gaps</text>
+  <text x="80" y="662" font-size="11" fill="#9CA3AF">Affordance issues · a11y flags</text>
+  <text x="80" y="690" font-size="11" fill="#FB7185">Minutes · Free · Before every sprint</text>
+
+  <!-- Human ceiling card -->
+  <rect x="448" y="576" width="392" height="130" rx="6" fill="#0D0D14" stroke="#2D2040" stroke-width="1"/>
+  <text x="468" y="602" font-size="11" fill="#6B7280" font-weight="700" letter-spacing="1">HUMAN TESTING</text>
+  <text x="468" y="622" font-size="12" fill="#D1D5DB">Motivational context</text>
+  <text x="468" y="642" font-size="11" fill="#6B7280">Anxiety · distraction · lived a11y</text>
+  <text x="468" y="662" font-size="11" fill="#6B7280">Why they chose this path</text>
+  <text x="468" y="690" font-size="11" fill="#4B5563">Expensive · Necessary · Irreplaceable</text>
+
+  <!-- Honest caveats -->
+  <text x="60" y="746" font-size="13" fill="#E11D48" font-weight="700" letter-spacing="2">HONEST CAVEATS</text>
+  <rect x="60" y="762" width="780" height="140" rx="6" fill="#0D0D14" stroke="#2D1018" stroke-width="1"/>
+  <text x="80" y="788" font-size="12" fill="#9CA3AF">→ Max 10 findings — not exhaustive</text>
+  <text x="80" y="812" font-size="12" fill="#9CA3AF">→ Review guide quality = your output ceiling</text>
+  <text x="80" y="836" font-size="12" fill="#9CA3AF">→ Agent flags patterns that look wrong in isolation</text>
+  <text x="80" y="860" font-size="12" fill="#9CA3AF">→ Beta — expect rough edges</text>
+  <text x="80" y="884" font-size="12" fill="#FB7185">→ Available on all Hubble plans, including free</text>
+
+  <!-- Reframe -->
+  <rect x="60" y="932" width="780" height="110" rx="6" fill="#0D0A0E" stroke="#E11D48" stroke-width="1.5"/>
+  <text x="84" y="962" font-size="14" fill="#FECDD3" font-weight="600">The heuristic evaluations you were skipping?</text>
+  <text x="84" y="988" font-size="14" fill="#FB7185">AI does those now. 5-minute setup.</text>
+  <text x="84" y="1016" font-size="13" fill="#E11D48">The research that asks "why" still needs you.</text>
+
+  <!-- Footer -->
+  <text x="60" y="1140" font-size="12" fill="#374151">From a Senior UX Designer's desk · Dec 22, 2026</text>
+  <text x="840" y="1140" font-size="12" fill="#374151" text-anchor="end">usehubble.io</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#F59E0B" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#F59E0B" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#F59E0B" font-weight="600" letter-spacing="2">WEBFLOW SOURCE · 2026.12.21 · 私人 BETA · AGENTIC 行銷平台</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">AEO 現在是</text>
+  <text x="104" y="208" font-size="44" fill="#FCD34D" font-weight="700" letter-spacing="-1">內容設計決策。</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#1A1400" stroke-width="1.5"/>
+
+  <!-- SEO vs AEO comparison -->
+  <!-- SEO card -->
+  <rect x="80" y="254" width="470" height="204" rx="8" fill="#0D0D14" stroke="#2D2040" stroke-width="1.5"/>
+  <text x="104" y="284" font-size="10" fill="#6B7280" font-weight="700" letter-spacing="2">SEO · 你熟悉的</text>
+  <text x="104" y="316" font-size="16" fill="#D1D5DB" font-weight="600">搜尋引擎優化</text>
+  <text x="104" y="344" font-size="13" fill="#6B7280">在 Google 搜尋結果排名更高</text>
+  <text x="104" y="368" font-size="13" fill="#6B7280">關鍵字排名、外部連結、頁面權重</text>
+  <text x="104" y="392" font-size="13" fill="#4B5563">你的 SEO 顧問負責這件事</text>
+  <rect x="104" y="414" width="422" height="30" rx="4" fill="#0A0A0F"/>
+  <text x="116" y="433" font-size="10" fill="#374151">人們透過搜尋找到你</text>
+
+  <!-- AEO card (highlighted) -->
+  <rect x="570" y="254" width="550" height="204" rx="8" fill="#0D0A00" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="594" y="284" font-size="10" fill="#F59E0B" font-weight="700" letter-spacing="2">AEO · 現已內建到 BUILDER · 12.21</text>
+  <text x="594" y="316" font-size="16" fill="#FCD34D" font-weight="600">答案引擎優化</text>
+  <text x="594" y="344" font-size="13" fill="#FDE68A">出現在 ChatGPT · Claude · Perplexity · Gemini 答案裡</text>
+  <text x="594" y="368" font-size="13" fill="#FDE68A">AEO agent 追蹤能見度 + 建議行動方向</text>
+  <text x="594" y="392" font-size="13" fill="#F59E0B">誰負責這件事？內容架構問題。</text>
+  <rect x="594" y="414" width="502" height="30" rx="4" fill="#0D0A00"/>
+  <text x="606" y="433" font-size="10" fill="#F59E0B">AI 答案裡的品牌定位 = 人的決策 + 設計結構</text>
+
+  <!-- Bottom context -->
+  <text x="104" y="508" font-size="13" fill="#374151">建站 agent 從你的元件 + 品牌資產 + CMS 內容建立（不是通用設計）</text>
+  <text x="104" y="532" font-size="13" fill="#374151">畫布留言 → agent 任務 · MCP 連接器：HubSpot、Webflow、Sanity</text>
+  <text x="104" y="560" font-size="13" fill="#F59E0B">誠實提醒：私人 beta，2027 年初 GA。AEO = 建議，不是自動執行。</text>
+
+  <!-- Footer -->
+  <text x="104" y="636" font-size="12" fill="#374151">Senior UX Designer 的觀點 · 2026 年 12 月 22 日</text>
+  <text x="1096" y="636" font-size="12" fill="#374151" text-anchor="end">webflow.com/source</text>
+</svg>

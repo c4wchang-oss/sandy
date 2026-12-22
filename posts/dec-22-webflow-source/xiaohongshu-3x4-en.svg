@@ -1,0 +1,87 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent strip top -->
+  <rect width="900" height="6" fill="#F59E0B"/>
+
+  <!-- Subtle vertical lines -->
+  <g opacity="0.04" stroke="#F59E0B" stroke-width="1" fill="none">
+    <line x1="225" y1="0" x2="225" y2="1200"/>
+    <line x1="450" y1="0" x2="450" y2="1200"/>
+    <line x1="675" y1="0" x2="675" y2="1200"/>
+    <line x1="0" y1="300" x2="900" y2="300"/>
+    <line x1="0" y1="600" x2="900" y2="600"/>
+    <line x1="0" y1="900" x2="900" y2="900"/>
+  </g>
+
+  <!-- Source label -->
+  <text x="60" y="62" font-size="12" fill="#F59E0B" font-weight="600" letter-spacing="2">WEBFLOW SOURCE · DEC 21, 2026 · PRIVATE BETA</text>
+
+  <!-- Left accent bar + headline -->
+  <rect x="60" y="84" width="5" height="110" fill="#F59E0B" rx="2"/>
+  <text x="82" y="120" font-size="34" fill="#FFFFFF" font-weight="700">AEO is now a</text>
+  <text x="82" y="166" font-size="34" fill="#FCD34D" font-weight="700">content design call.</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="210" x2="840" y2="210" stroke="#1A1400" stroke-width="1.5"/>
+
+  <!-- AEO explained -->
+  <text x="60" y="248" font-size="13" fill="#F59E0B" font-weight="700" letter-spacing="2">THE FEATURE NOBODY'S WRITING ABOUT</text>
+  <rect x="60" y="264" width="780" height="90" rx="6" fill="#0D0A00" stroke="#F59E0B" stroke-width="1"/>
+  <text x="84" y="294" font-size="14" fill="#FCD34D" font-weight="600">AEO = Answer Engine Optimization</text>
+  <text x="84" y="318" font-size="13" fill="#FDE68A">How often your brand appears in ChatGPT, Claude,</text>
+  <text x="84" y="340" font-size="13" fill="#FDE68A">Perplexity, and Gemini answers.</text>
+
+  <!-- Feature list -->
+  <text x="60" y="392" font-size="13" fill="#F59E0B" font-weight="700" letter-spacing="2">WHAT BETA SHIPS</text>
+
+  <!-- Item 1 -->
+  <rect x="60" y="408" width="780" height="58" rx="5" fill="#0D0D14" stroke="#2D1A00" stroke-width="1"/>
+  <text x="80" y="432" font-size="20" fill="#F59E0B" font-weight="700">①</text>
+  <text x="116" y="432" font-size="13" fill="#FDE68A" font-weight="600">Brand-constrained site building agent</text>
+  <text x="116" y="454" font-size="12" fill="#9CA3AF">Your components + brand + CMS → agent builds from these, not generic stock</text>
+
+  <!-- Item 2 -->
+  <rect x="60" y="474" width="780" height="58" rx="5" fill="#0D0D14" stroke="#2D1A00" stroke-width="1"/>
+  <text x="80" y="498" font-size="20" fill="#F59E0B" font-weight="700">②</text>
+  <text x="116" y="498" font-size="13" fill="#FDE68A" font-weight="600">AEO tracking + AEO agent</text>
+  <text x="116" y="520" font-size="12" fill="#9CA3AF">Track AI answer visibility · agent suggests what to act on</text>
+
+  <!-- Item 3 -->
+  <rect x="60" y="540" width="780" height="58" rx="5" fill="#0D0D14" stroke="#2D1A00" stroke-width="1"/>
+  <text x="80" y="564" font-size="20" fill="#F59E0B" font-weight="700">③</text>
+  <text x="116" y="564" font-size="13" fill="#FDE68A" font-weight="600">Comment → agent task (canvas layer)</text>
+  <text x="116" y="586" font-size="12" fill="#9CA3AF">Drop a note on canvas → agent drafts → flags for review. Same as Inflight (Oct).</text>
+
+  <!-- Item 4 -->
+  <rect x="60" y="606" width="780" height="58" rx="5" fill="#0D0D14" stroke="#2D1A00" stroke-width="1"/>
+  <text x="80" y="630" font-size="20" fill="#F59E0B" font-weight="700">④</text>
+  <text x="116" y="630" font-size="13" fill="#FDE68A" font-weight="600">Shareable skills, agents, connectors</text>
+  <text x="116" y="652" font-size="12" fill="#9CA3AF">Workspace-wide. MCP connectors: HubSpot · Webflow · Sanity</text>
+
+  <!-- AEO governance note -->
+  <text x="60" y="706" font-size="13" fill="#F59E0B" font-weight="700" letter-spacing="2">THE OPEN QUESTION</text>
+  <rect x="60" y="722" width="780" height="80" rx="5" fill="#0D0A00" stroke="#F59E0B" stroke-width="1"/>
+  <text x="80" y="752" font-size="13" fill="#FDE68A">AEO agent surfaces which prompts drive brand AI visibility.</text>
+  <text x="80" y="774" font-size="13" fill="#9CA3AF">But which prompts your brand should own = brand positioning. Human call.</text>
+
+  <!-- Honest caveats -->
+  <text x="60" y="844" font-size="13" fill="#F59E0B" font-weight="700" letter-spacing="2">HONEST CAVEATS</text>
+  <rect x="60" y="860" width="780" height="130" rx="6" fill="#0D0D14" stroke="#2D1A00" stroke-width="1"/>
+  <text x="80" y="886" font-size="12" fill="#9CA3AF">→ Private beta. GA early 2027. Access expands weekly from January.</text>
+  <text x="80" y="908" font-size="12" fill="#9CA3AF">→ Agent builds from your components — shallow library = shallow output</text>
+  <text x="80" y="930" font-size="12" fill="#9CA3AF">→ AEO recommendations = suggestions, not automated enforcement</text>
+  <text x="80" y="952" font-size="12" fill="#9CA3AF">→ BYOA: React deploys anywhere, Source isn't turnkey for existing stack</text>
+  <text x="80" y="974" font-size="12" fill="#FCD34D">→ Skills governance within workspace still needs team design</text>
+
+  <!-- Reframe -->
+  <rect x="60" y="1020" width="780" height="92" rx="6" fill="#0D0A00" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="84" y="1050" font-size="14" fill="#FDE68A" font-weight="600">Is your content structured so answer engines</text>
+  <text x="84" y="1076" font-size="14" fill="#FCD34D">can reason from it?</text>
+  <text x="84" y="1100" font-size="13" fill="#F59E0B">That's a design question now.</text>
+
+  <!-- Footer -->
+  <text x="60" y="1162" font-size="12" fill="#374151">From a Senior UX Designer's desk · Dec 22, 2026</text>
+  <text x="840" y="1162" font-size="12" fill="#374151" text-anchor="end">webflow.com/source</text>
+</svg>
