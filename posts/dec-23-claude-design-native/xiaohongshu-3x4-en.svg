@@ -1,0 +1,84 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent strip top -->
+  <rect width="900" height="6" fill="#6C47FF"/>
+
+  <!-- Subtle vertical lines -->
+  <g opacity="0.05" stroke="#6C47FF" stroke-width="1" fill="none">
+    <line x1="225" y1="0" x2="225" y2="1200"/>
+    <line x1="450" y1="0" x2="450" y2="1200"/>
+    <line x1="675" y1="0" x2="675" y2="1200"/>
+    <line x1="0" y1="300" x2="900" y2="300"/>
+    <line x1="0" y1="600" x2="900" y2="600"/>
+    <line x1="0" y1="900" x2="900" y2="900"/>
+  </g>
+
+  <!-- Source label -->
+  <text x="60" y="62" font-size="12" fill="#6C47FF" font-weight="600" letter-spacing="2">CLAUDE DESIGN · DEC 14, 2026 · DESIGN AS ARTIFACT</text>
+
+  <!-- Left accent bar + headline -->
+  <rect x="60" y="84" width="5" height="110" fill="#6C47FF" rx="2"/>
+  <text x="82" y="120" font-size="34" fill="#FFFFFF" font-weight="700">Design is now</text>
+  <text x="82" y="166" font-size="34" fill="#A78BFA" font-weight="700">inside the conversation.</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="210" x2="840" y2="210" stroke="#1A1025" stroke-width="1.5"/>
+
+  <!-- How it works section -->
+  <text x="60" y="248" font-size="13" fill="#6C47FF" font-weight="700" letter-spacing="2">THE PIPELINE NOW</text>
+
+  <!-- Step 1 -->
+  <rect x="60" y="264" width="780" height="58" rx="5" fill="#0D0A1A" stroke="#6C47FF" stroke-width="1"/>
+  <text x="80" y="288" font-size="22" fill="#6C47FF" font-weight="700">①</text>
+  <text x="116" y="288" font-size="13" fill="#C4B5FD" font-weight="600">Ask for a design in any Claude conversation</text>
+  <text x="116" y="310" font-size="12" fill="#9CA3AF">In chat · Claude Code /design · Artifacts tab · iOS/Android</text>
+
+  <!-- Step 2 -->
+  <rect x="60" y="330" width="780" height="58" rx="5" fill="#0D0A1A" stroke="#2D1A5E" stroke-width="1"/>
+  <text x="80" y="354" font-size="22" fill="#6C47FF" font-weight="700">②</text>
+  <text x="116" y="354" font-size="13" fill="#C4B5FD" font-weight="600">Run /design-sync to connect your design system</text>
+  <text x="116" y="376" font-size="12" fill="#9CA3AF">Pulls from GitHub or codebase · set once · all future conversations on-brand</text>
+
+  <!-- Step 3 -->
+  <rect x="60" y="396" width="780" height="58" rx="5" fill="#0D0A1A" stroke="#2D1A5E" stroke-width="1"/>
+  <text x="80" y="420" font-size="22" fill="#6C47FF" font-weight="700">③</text>
+  <text x="116" y="420" font-size="13" fill="#C4B5FD" font-weight="600">Canvas opens beside the conversation</text>
+  <text x="116" y="442" font-size="12" fill="#9CA3AF">First version on canvas → refine inline → iterate by chat</text>
+
+  <!-- Step 4 -->
+  <rect x="60" y="462" width="780" height="58" rx="5" fill="#0D0A1A" stroke="#2D1A5E" stroke-width="1"/>
+  <text x="80" y="486" font-size="22" fill="#6C47FF" font-weight="700">④</text>
+  <text x="116" y="486" font-size="13" fill="#C4B5FD" font-weight="600">Hand off directly to Claude Code</text>
+  <text x="116" y="508" font-size="12" fill="#9CA3AF">Same conversation context · no re-briefing · no export dance</text>
+
+  <!-- Senior designer insight section -->
+  <text x="60" y="560" font-size="13" fill="#6C47FF" font-weight="700" letter-spacing="2">SENIOR DESIGNER TAKE</text>
+
+  <!-- Insight card -->
+  <rect x="60" y="576" width="780" height="80" rx="6" fill="#0D0A1A" stroke="#6C47FF" stroke-width="1.5"/>
+  <text x="80" y="604" font-size="13" fill="#C4B5FD" font-weight="600">Your design system docs just became the quality ceiling.</text>
+  <text x="80" y="626" font-size="12" fill="#9CA3AF">Fuzzy tokens · inconsistent names · outdated PDF guidelines</text>
+  <text x="80" y="646" font-size="12" fill="#A78BFA">→ That's what Claude amplifies in every conversation now.</text>
+
+  <!-- Honest caveats -->
+  <text x="60" y="700" font-size="13" fill="#6C47FF" font-weight="700" letter-spacing="2">HONEST CAVEATS</text>
+  <rect x="60" y="716" width="780" height="140" rx="6" fill="#0D0D14" stroke="#2D1A5E" stroke-width="1"/>
+  <text x="80" y="742" font-size="12" fill="#9CA3AF">→ First generation is a starting point, not a finished design</text>
+  <text x="80" y="766" font-size="12" fill="#9CA3AF">→ Brief quality problem hasn't gone away — it moved upstream</text>
+  <text x="80" y="790" font-size="12" fill="#9CA3AF">→ Moved projects from standalone site work differently (one page at a time)</text>
+  <text x="80" y="814" font-size="12" fill="#9CA3AF">→ Chats and comments from the old site don't transfer</text>
+  <text x="80" y="840" font-size="12" fill="#A78BFA">→ Available on all plans including free · claude.com</text>
+
+  <!-- Reframe -->
+  <rect x="60" y="884" width="780" height="140" rx="6" fill="#0D0A1A" stroke="#6C47FF" stroke-width="1.5"/>
+  <text x="84" y="916" font-size="14" fill="#C4B5FD" font-weight="600">Design isn't a mode you switch into.</text>
+  <text x="84" y="944" font-size="14" fill="#A78BFA">It's the conversation itself.</text>
+  <text x="84" y="980" font-size="13" fill="#6C47FF">Set up /design-sync this week.</text>
+  <text x="84" y="1004" font-size="12" fill="#9CA3AF">Your documented system is now the ceiling for every AI conversation your team runs.</text>
+
+  <!-- Footer -->
+  <text x="60" y="1140" font-size="12" fill="#374151">From a Senior UX Designer's desk · Dec 23, 2026</text>
+  <text x="840" y="1140" font-size="12" fill="#374151" text-anchor="end">claude.com · All plans</text>
+</svg>

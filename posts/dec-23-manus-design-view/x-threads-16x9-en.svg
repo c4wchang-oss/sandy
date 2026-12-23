@@ -1,0 +1,61 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.05" stroke="#0EA5E9" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#0EA5E9" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#0EA5E9" font-weight="600" letter-spacing="2">MANUS DESIGN VIEW · DEC 22, 2026 · VISUAL POINTING PATTERN #7</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">Seven AI tools.</text>
+  <text x="104" y="208" font-size="44" fill="#38BDF8" font-weight="700" letter-spacing="-1">Same answer.</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#0A1A25" stroke-width="1.5"/>
+
+  <!-- Pattern tracker card (left) -->
+  <rect x="80" y="254" width="490" height="224" rx="8" fill="#0A1520" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text x="104" y="284" font-size="10" fill="#0EA5E9" font-weight="700" letter-spacing="2">THE PATTERN TRACKER · 7 INSTANCES</text>
+  <text x="104" y="310" font-size="12" fill="#7DD3FC">① MagicPath — ChatGPT canvas (Oct 2026)</text>
+  <text x="104" y="330" font-size="12" fill="#7DD3FC">② Skisso — live CSS diff (Oct 2026)</text>
+  <text x="104" y="350" font-size="12" fill="#7DD3FC">③ Ilse — running dev app (Oct 2026)</text>
+  <text x="104" y="370" font-size="12" fill="#7DD3FC">④ Onlook — local codebase (Nov 2026)</text>
+  <text x="104" y="390" font-size="12" fill="#7DD3FC">⑤ Hexby — mobile UI (Nov 2026)</text>
+  <text x="104" y="410" font-size="12" fill="#7DD3FC">⑥ Tencent Miora — multi-modal (Dec 2026)</text>
+  <text x="104" y="434" font-size="12" fill="#38BDF8" font-weight="600">⑦ Manus Design View — AI image editing ← NEW</text>
+  <rect x="104" y="448" width="442" height="20" rx="4" fill="#061520"/>
+  <text x="116" y="463" font-size="10" fill="#0EA5E9">canvas · live CSS · dev app · mobile · multi-modal · AI image</text>
+
+  <!-- Mark Tool mechanic card (right) -->
+  <rect x="590" y="254" width="530" height="224" rx="8" fill="#0D1A20" stroke="#0E7490" stroke-width="1.5"/>
+  <text x="614" y="284" font-size="10" fill="#0EA5E9" font-weight="700" letter-spacing="2">MARK TOOL MECHANIC</text>
+  <text x="614" y="314" font-size="13" fill="#BAE6FD" font-weight="600">Select region → describe change → only that updates</text>
+  <text x="614" y="340" font-size="12" fill="#7DD3FC">Floor stays. Window stays. Specific element: swapped.</text>
+  <text x="614" y="364" font-size="12" fill="#7DD3FC">Batch: mark multiple regions at once → one decision step</text>
+  <text x="614" y="388" font-size="12" fill="#7DD3FC">Mobile: press-and-hold to mark · voice input to instruct</text>
+  <text x="614" y="412" font-size="12" fill="#38BDF8">Powered by Nano Banana Pro</text>
+  <rect x="614" y="434" width="482" height="30" rx="4" fill="#061520"/>
+  <text x="626" y="453" font-size="11" fill="#0EA5E9">Text prompt = creation. Visual selection = editing. That's architecture.</text>
+
+  <!-- Bottom reframe -->
+  <text x="104" y="522" font-size="13" fill="#6B7280">Any AI editing tool that asks you to describe a region in text has fallen behind.</text>
+  <text x="104" y="548" font-size="13" fill="#38BDF8">Selection eliminates ambiguity at the layer where the change needs to happen.</text>
+  <text x="104" y="574" font-size="13" fill="#0EA5E9">The pattern is table stakes now. · manus.im · all users</text>
+
+  <!-- Footer -->
+  <text x="104" y="636" font-size="12" fill="#374151">From a Senior UX Designer's desk · Dec 23, 2026</text>
+  <text x="1096" y="636" font-size="12" fill="#374151" text-anchor="end">manus.im · All users</text>
+</svg>
