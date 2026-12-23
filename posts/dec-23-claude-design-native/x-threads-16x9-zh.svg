@@ -1,0 +1,59 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.05" stroke="#6C47FF" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#6C47FF" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#6C47FF" font-weight="600" letter-spacing="2">CLAUDE DESIGN · 2026.12.14 · 設計成為原生 ARTIFACT</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">設計現在住在</text>
+  <text x="104" y="208" font-size="44" fill="#A78BFA" font-weight="700" letter-spacing="-1">那場對話裡了。</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#1A1025" stroke-width="1.5"/>
+
+  <!-- Before card -->
+  <rect x="80" y="254" width="470" height="224" rx="8" fill="#0D0D14" stroke="#2D2040" stroke-width="1.5"/>
+  <text x="104" y="284" font-size="10" fill="#6B7280" font-weight="700" letter-spacing="2">之前 · 獨立工具</text>
+  <text x="104" y="316" font-size="15" fill="#D1D5DB" font-weight="600">claude.ai/design → 切換到獨立網站</text>
+  <text x="104" y="342" font-size="13" fill="#6B7280">不同 URL・不同 context・不同 session</text>
+  <text x="104" y="364" font-size="13" fill="#6B7280">Export 再交接 → 在 Claude Code 重頭開始</text>
+  <text x="104" y="390" font-size="13" fill="#4B5563">設計與推理之間不停切換工具</text>
+  <text x="104" y="416" font-size="13" fill="#374151">設計是目的地，不是對話</text>
+  <rect x="104" y="434" width="420" height="30" rx="4" fill="#0A0A0F"/>
+  <text x="116" y="453" font-size="11" fill="#374151">2026 年 12 月 14 日已關閉</text>
+
+  <!-- After card -->
+  <rect x="574" y="254" width="546" height="224" rx="8" fill="#0D0A1A" stroke="#6C47FF" stroke-width="1.5"/>
+  <text x="598" y="284" font-size="10" fill="#6C47FF" font-weight="700" letter-spacing="2">現在 · 原生 ARTIFACT</text>
+  <text x="598" y="316" font-size="15" fill="#C4B5FD" font-weight="600">在任何對話裡請 Claude 做設計</text>
+  <text x="598" y="342" font-size="13" fill="#A78BFA">Claude Code /design・Artifacts 分頁・任何對話</text>
+  <text x="598" y="364" font-size="13" fill="#A78BFA">/design-sync 把你的真實 design system 帶進來</text>
+  <text x="598" y="390" font-size="13" fill="#C4B5FD">Brief → canvas → Claude Code。不需要切換。</text>
+  <text x="598" y="416" font-size="13" fill="#A78BFA">免費方案・所有方案・現在就可用</text>
+  <rect x="598" y="434" width="498" height="30" rx="4" fill="#0A0010"/>
+  <text x="610" y="453" font-size="11" fill="#6C47FF">你的 design system 文件 = 每個 AI 對話的品質天花板</text>
+
+  <!-- Bottom reframe -->
+  <text x="104" y="522" font-size="13" fill="#6B7280">設計不再是你切換進去的模式了。</text>
+  <text x="104" y="548" font-size="13" fill="#A78BFA">這週去設定 /design-sync——你記錄好的 system 才是天花板。</text>
+  <text x="104" y="574" font-size="13" fill="#6C47FF">每個 Claude 對話現在都是設計 context。· claude.com</text>
+
+  <!-- Footer -->
+  <text x="104" y="636" font-size="12" fill="#374151">Senior UX Designer 的觀點 · 2026 年 12 月 23 日</text>
+  <text x="1096" y="636" font-size="12" fill="#374151" text-anchor="end">claude.com · 所有方案</text>
+</svg>

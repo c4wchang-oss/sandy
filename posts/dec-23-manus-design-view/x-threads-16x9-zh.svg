@@ -1,0 +1,61 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0F"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.05" stroke="#0EA5E9" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="78" width="6" height="88" fill="#0EA5E9" rx="3"/>
+
+  <!-- Source label -->
+  <text x="104" y="102" font-size="12" fill="#0EA5E9" font-weight="600" letter-spacing="2">MANUS DESIGN VIEW · 2026.12.22 · 視覺指向 PATTERN 第七個</text>
+
+  <!-- Main headline -->
+  <text x="104" y="156" font-size="44" fill="#FFFFFF" font-weight="700" letter-spacing="-1">七個 AI 工具。</text>
+  <text x="104" y="208" font-size="44" fill="#38BDF8" font-weight="700" letter-spacing="-1">同一個答案。</text>
+
+  <!-- Divider -->
+  <line x1="104" y1="234" x2="1116" y2="234" stroke="#0A1A25" stroke-width="1.5"/>
+
+  <!-- Pattern tracker card (left) -->
+  <rect x="80" y="254" width="490" height="224" rx="8" fill="#0A1520" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text x="104" y="284" font-size="10" fill="#0EA5E9" font-weight="700" letter-spacing="2">PATTERN TRACKER · 七個實例</text>
+  <text x="104" y="310" font-size="12" fill="#7DD3FC">① MagicPath — ChatGPT canvas（2026.10）</text>
+  <text x="104" y="330" font-size="12" fill="#7DD3FC">② Skisso — live CSS diff（2026.10）</text>
+  <text x="104" y="350" font-size="12" fill="#7DD3FC">③ Ilse — 跑起來的 dev app（2026.10）</text>
+  <text x="104" y="370" font-size="12" fill="#7DD3FC">④ Onlook — 本機 codebase（2026.11）</text>
+  <text x="104" y="390" font-size="12" fill="#7DD3FC">⑤ Hexby — mobile UI（2026.11）</text>
+  <text x="104" y="410" font-size="12" fill="#7DD3FC">⑥ Tencent Miora — 多模態創作（2026.12）</text>
+  <text x="104" y="434" font-size="12" fill="#38BDF8" font-weight="600">⑦ Manus Design View — AI 圖片編輯 ← 新</text>
+  <rect x="104" y="448" width="442" height="20" rx="4" fill="#061520"/>
+  <text x="116" y="463" font-size="10" fill="#0EA5E9">canvas · live CSS · dev app · mobile · 多模態 · AI 圖片</text>
+
+  <!-- Mark Tool mechanic card (right) -->
+  <rect x="590" y="254" width="530" height="224" rx="8" fill="#0D1A20" stroke="#0E7490" stroke-width="1.5"/>
+  <text x="614" y="284" font-size="10" fill="#0EA5E9" font-weight="700" letter-spacing="2">MARK TOOL 機制</text>
+  <text x="614" y="314" font-size="13" fill="#BAE6FD" font-weight="600">選取區域 → 描述改法 → 只有那個區域更新</text>
+  <text x="614" y="340" font-size="12" fill="#7DD3FC">地板不動・窗戶不動・你指到的那個元素被換掉</text>
+  <text x="614" y="364" font-size="12" fill="#7DD3FC">Batch：一次標記多個區域 → 一個決策步驟</text>
+  <text x="614" y="388" font-size="12" fill="#7DD3FC">Mobile：長按標記 · 語音輸入指令</text>
+  <text x="614" y="412" font-size="12" fill="#38BDF8">由 Nano Banana Pro 驅動</text>
+  <rect x="614" y="434" width="482" height="30" rx="4" fill="#061520"/>
+  <text x="626" y="453" font-size="11" fill="#0EA5E9">文字 prompt = 創作。視覺選取 = 編輯。這個區別現在是架構。</text>
+
+  <!-- Bottom reframe -->
+  <text x="104" y="522" font-size="13" fill="#6B7280">任何還要求你用文字描述區域的 AI 編輯工具，都已經落後了。</text>
+  <text x="104" y="548" font-size="13" fill="#38BDF8">視覺選取在正確的層面上消除歧義，不需要靠語言的精準度。</text>
+  <text x="104" y="574" font-size="13" fill="#0EA5E9">這個 pattern 現在已是 table stakes。· manus.im · 所有用戶</text>
+
+  <!-- Footer -->
+  <text x="104" y="636" font-size="12" fill="#374151">Senior UX Designer 的觀點 · 2026 年 12 月 23 日</text>
+  <text x="1096" y="636" font-size="12" fill="#374151" text-anchor="end">manus.im · 所有用戶</text>
+</svg>

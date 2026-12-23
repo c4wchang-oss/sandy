@@ -1,0 +1,84 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif">
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0F"/>
+
+  <!-- Accent strip top -->
+  <rect width="900" height="6" fill="#6C47FF"/>
+
+  <!-- Subtle vertical lines -->
+  <g opacity="0.05" stroke="#6C47FF" stroke-width="1" fill="none">
+    <line x1="225" y1="0" x2="225" y2="1200"/>
+    <line x1="450" y1="0" x2="450" y2="1200"/>
+    <line x1="675" y1="0" x2="675" y2="1200"/>
+    <line x1="0" y1="300" x2="900" y2="300"/>
+    <line x1="0" y1="600" x2="900" y2="600"/>
+    <line x1="0" y1="900" x2="900" y2="900"/>
+  </g>
+
+  <!-- Source label -->
+  <text x="60" y="62" font-size="12" fill="#6C47FF" font-weight="600" letter-spacing="2">CLAUDE DESIGN · 2026.12.14 · 設計成為原生 ARTIFACT</text>
+
+  <!-- Left accent bar + headline -->
+  <rect x="60" y="84" width="5" height="110" fill="#6C47FF" rx="2"/>
+  <text x="82" y="120" font-size="34" fill="#FFFFFF" font-weight="700">設計現在住在</text>
+  <text x="82" y="166" font-size="34" fill="#A78BFA" font-weight="700">那場對話裡了。</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="210" x2="840" y2="210" stroke="#1A1025" stroke-width="1.5"/>
+
+  <!-- How it works section -->
+  <text x="60" y="248" font-size="13" fill="#6C47FF" font-weight="700" letter-spacing="2">現在的 PIPELINE</text>
+
+  <!-- Step 1 -->
+  <rect x="60" y="264" width="780" height="58" rx="5" fill="#0D0A1A" stroke="#6C47FF" stroke-width="1"/>
+  <text x="80" y="288" font-size="22" fill="#6C47FF" font-weight="700">①</text>
+  <text x="116" y="288" font-size="13" fill="#C4B5FD" font-weight="600">在任何 Claude 對話裡請它做設計</text>
+  <text x="116" y="310" font-size="12" fill="#9CA3AF">對話裡・Claude Code /design・Artifacts 分頁・iOS/Android</text>
+
+  <!-- Step 2 -->
+  <rect x="60" y="330" width="780" height="58" rx="5" fill="#0D0A1A" stroke="#2D1A5E" stroke-width="1"/>
+  <text x="80" y="354" font-size="22" fill="#6C47FF" font-weight="700">②</text>
+  <text x="116" y="354" font-size="13" fill="#C4B5FD" font-weight="600">跑 /design-sync 連接你的 design system</text>
+  <text x="116" y="376" font-size="12" fill="#9CA3AF">從 GitHub 或 codebase 拉進來・設定一次・之後每個對話都對上品牌</text>
+
+  <!-- Step 3 -->
+  <rect x="60" y="396" width="780" height="58" rx="5" fill="#0D0A1A" stroke="#2D1A5E" stroke-width="1"/>
+  <text x="80" y="420" font-size="22" fill="#6C47FF" font-weight="700">③</text>
+  <text x="116" y="420" font-size="13" fill="#C4B5FD" font-weight="600">Canvas 在對話旁邊打開</text>
+  <text x="116" y="442" font-size="12" fill="#9CA3AF">第一版在 canvas 上 → 直接在上面修 → 繼續在對話裡 iterate</text>
+
+  <!-- Step 4 -->
+  <rect x="60" y="462" width="780" height="58" rx="5" fill="#0D0A1A" stroke="#2D1A5E" stroke-width="1"/>
+  <text x="80" y="486" font-size="22" fill="#6C47FF" font-weight="700">④</text>
+  <text x="116" y="486" font-size="13" fill="#C4B5FD" font-weight="600">直接交接給 Claude Code</text>
+  <text x="116" y="508" font-size="12" fill="#9CA3AF">同一個對話 context・不用重新 brief・不用 export 來 export 去</text>
+
+  <!-- Senior designer insight section -->
+  <text x="60" y="560" font-size="13" fill="#6C47FF" font-weight="700" letter-spacing="2">SENIOR DESIGNER 的洞見</text>
+
+  <!-- Insight card -->
+  <rect x="60" y="576" width="780" height="80" rx="6" fill="#0D0A1A" stroke="#6C47FF" stroke-width="1.5"/>
+  <text x="80" y="604" font-size="13" fill="#C4B5FD" font-weight="600">你的 design system 文件剛成為品質天花板了。</text>
+  <text x="80" y="626" font-size="12" fill="#9CA3AF">Token 命名模糊・元件規範不一致・過時的 PDF 品牌規範</text>
+  <text x="80" y="646" font-size="12" fill="#A78BFA">→ 這些就是 Claude 現在在每個對話裡要放大的東西。</text>
+
+  <!-- Honest caveats -->
+  <text x="60" y="700" font-size="13" fill="#6C47FF" font-weight="700" letter-spacing="2">誠實的 CAVEATS</text>
+  <rect x="60" y="716" width="780" height="140" rx="6" fill="#0D0D14" stroke="#2D1A5E" stroke-width="1"/>
+  <text x="80" y="742" font-size="12" fill="#9CA3AF">→ 第一次生成是起點，不是完成品</text>
+  <text x="80" y="766" font-size="12" fill="#9CA3AF">→ Brief quality 問題沒消失——它往上游移了</text>
+  <text x="80" y="790" font-size="12" fill="#9CA3AF">→ 從獨立站搬過來的專案，開啟方式不同（一次一頁）</text>
+  <text x="80" y="814" font-size="12" fill="#9CA3AF">→ 舊站的對話和留言不會搬過來</text>
+  <text x="80" y="840" font-size="12" fill="#A78BFA">→ 所有方案包含免費方案 · claude.com</text>
+
+  <!-- Reframe -->
+  <rect x="60" y="884" width="780" height="140" rx="6" fill="#0D0A1A" stroke="#6C47FF" stroke-width="1.5"/>
+  <text x="84" y="916" font-size="14" fill="#C4B5FD" font-weight="600">設計不是你切換進去的模式了。</text>
+  <text x="84" y="944" font-size="14" fill="#A78BFA">設計就是那場對話本身。</text>
+  <text x="84" y="980" font-size="13" fill="#6C47FF">這週就去設定 /design-sync。</text>
+  <text x="84" y="1004" font-size="12" fill="#9CA3AF">你記錄好的 system 是你的團隊每個 AI 對話的品質天花板。</text>
+
+  <!-- Footer -->
+  <text x="60" y="1140" font-size="12" fill="#374151">Senior UX Designer 的觀點 · 2026 年 12 月 23 日</text>
+  <text x="840" y="1140" font-size="12" fill="#374151" text-anchor="end">claude.com · 所有方案</text>
+</svg>
