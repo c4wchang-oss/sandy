@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" width="1080" height="1440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#090606"/>
+      <stop offset="100%" style="stop-color:#0F0A0A"/>
+    </linearGradient>
+    <linearGradient id="rose-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F43F5E;stop-opacity:0.1"/>
+      <stop offset="60%" style="stop-color:#F43F5E;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1440" fill="url(#bg)"/>
+  <rect width="1080" height="600" fill="url(#rose-top)"/>
+
+  <!-- Top accent bar -->
+  <rect x="80" y="90" width="100" height="5" rx="2.5" fill="#F43F5E"/>
+
+  <!-- Tool name + meta -->
+  <text x="80" y="160" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="18" font-weight="600" fill="#F43F5E" letter-spacing="1">ORIGAMI STUDIO · META · APACHE 2.0</text>
+
+  <!-- Main headline -->
+  <text x="80" y="250" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="70" font-weight="800" fill="#FFFFFF" letter-spacing="-2">Open source.</text>
+  <text x="80" y="335" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="70" font-weight="800" fill="#FFFFFF" letter-spacing="-2">MCP on</text>
+  <text x="80" y="420" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="70" font-weight="800" fill="#F43F5E" letter-spacing="-2">by default.</text>
+
+  <!-- Subhead -->
+  <text x="80" y="488" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="24" font-weight="400" fill="#888888">10 years of Meta interaction design.</text>
+  <text x="80" y="520" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="24" font-weight="400" fill="#888888">Now inspectable by agents.</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="560" x2="1000" y2="560" stroke="#222222" stroke-width="1.5"/>
+
+  <!-- Section 1: What ships -->
+  <text x="80" y="618" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#F43F5E" letter-spacing="2">WHAT SHIPS</text>
+
+  <!-- Two-column layout -->
+  <rect x="80" y="640" width="435" height="130" rx="10" fill="#161010" stroke="#2A2020" stroke-width="1"/>
+  <text x="108" y="680" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#666666" letter-spacing="1">INCLUDED</text>
+  <text x="108" y="712" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#888888">macOS editor + iOS Viewer</text>
+  <text x="108" y="740" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#888888">C++ engine · 790k lines</text>
+
+  <rect x="535" y="640" width="465" height="130" rx="10" fill="#18090D" stroke="#F43F5E" stroke-width="1" stroke-opacity="0.35"/>
+  <text x="563" y="680" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#F43F5E" letter-spacing="1">MCP SERVER</text>
+  <text x="563" y="712" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="18" font-weight="500" fill="#E0E0E0">On by default</text>
+  <text x="563" y="740" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#E0E0E0">Claude Code = sample client</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="800" x2="1000" y2="800" stroke="#222222" stroke-width="1.5"/>
+
+  <!-- Section 2: What agents can do -->
+  <text x="80" y="858" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#F43F5E" letter-spacing="2">WHAT AGENTS CAN DO</text>
+
+  <text x="80" y="905" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">1. Read</text>
+  <text x="80" y="935" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">The patch graph — the interaction logic.</text>
+
+  <text x="80" y="985" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">2. Navigate</text>
+  <text x="80" y="1015" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">To specific patches and layers by name.</text>
+
+  <text x="80" y="1065" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">3. Edit</text>
+  <text x="80" y="1095" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">Add, delete, rename, relink patches.</text>
+  <text x="80" y="1125" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#555555">Every edit = single undo step. ⌘Z works.</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="1165" x2="1000" y2="1165" stroke="#222222" stroke-width="1.5"/>
+
+  <!-- Honest caveats -->
+  <text x="80" y="1220" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#F43F5E" letter-spacing="2">HONEST CAVEATS</text>
+  <text x="80" y="1265" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">OSS stand-ins: blur / effects / keyframes / AR.</text>
+  <text x="80" y="1298" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">These are style-layer features.</text>
+  <text x="80" y="1330" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#555555">Interaction logic layer: fully intact.</text>
+
+  <!-- Bottom bar -->
+  <rect x="0" y="1385" width="1080" height="55" fill="#111111"/>
+  <text x="80" y="1420" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="17" font-weight="700" fill="#F43F5E">origami.design</text>
+  <text x="225" y="1420" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="17" font-weight="400" fill="#555555">  Apache 2.0  ·  facebookincubator/origami-oss</text>
+</svg>

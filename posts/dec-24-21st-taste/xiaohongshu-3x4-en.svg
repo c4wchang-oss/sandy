@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" width="1080" height="1440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A0A0A"/>
+      <stop offset="100%" style="stop-color:#0F0F0F"/>
+    </linearGradient>
+    <linearGradient id="amber-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B;stop-opacity:0.12"/>
+      <stop offset="60%" style="stop-color:#F59E0B;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1440" fill="url(#bg)"/>
+  <rect width="1080" height="600" fill="url(#amber-top)"/>
+
+  <!-- Top accent bar -->
+  <rect x="80" y="90" width="100" height="5" rx="2.5" fill="#F59E0B"/>
+
+  <!-- Tool name -->
+  <text x="80" y="160" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="600" fill="#F59E0B" letter-spacing="1">21ST · YC W2026</text>
+
+  <!-- Main headline -->
+  <text x="80" y="250" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="72" font-weight="800" fill="#FFFFFF" letter-spacing="-2">Give your</text>
+  <text x="80" y="335" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="72" font-weight="800" fill="#FFFFFF" letter-spacing="-2">coding agent</text>
+  <text x="80" y="420" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="72" font-weight="800" fill="#F59E0B" letter-spacing="-2">taste.</text>
+
+  <!-- Subhead -->
+  <text x="80" y="488" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="26" font-weight="400" fill="#888888">And it has to earn it.</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="530" x2="1000" y2="530" stroke="#222222" stroke-width="1.5"/>
+
+  <!-- Section 1: The key distinction -->
+  <text x="80" y="590" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#F59E0B" letter-spacing="2">THE KEY DISTINCTION</text>
+
+  <!-- Bookmark block -->
+  <rect x="80" y="615" width="400" height="140" rx="12" fill="#161616" stroke="#2A2A2A" stroke-width="1"/>
+  <text x="108" y="655" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#555555" letter-spacing="1.5">BOOKMARK</text>
+  <text x="108" y="692" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#555555">Private.</text>
+  <text x="108" y="720" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#555555">Agent doesn't see it.</text>
+  <text x="108" y="740" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="16" font-weight="400" fill="#444444">No reason required.</text>
+
+  <!-- Taste block -->
+  <rect x="510" y="615" width="490" height="140" rx="12" fill="#1A1500" stroke="#F59E0B" stroke-width="1" stroke-opacity="0.4"/>
+  <text x="538" y="655" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#F59E0B" letter-spacing="1.5">TASTE</text>
+  <text x="538" y="692" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="500" fill="#E0E0E0">Agent-readable.</text>
+  <text x="538" y="720" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="500" fill="#E0E0E0">Only with a reason.</text>
+  <text x="538" y="740" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="16" font-weight="400" fill="#F59E0B">The WHY = the constraint.</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="785" x2="1000" y2="785" stroke="#222222" stroke-width="1.5"/>
+
+  <!-- Section 2: How it works -->
+  <text x="80" y="845" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#F59E0B" letter-spacing="2">HOW AGENTS USE IT</text>
+
+  <text x="80" y="895" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">1. Recall</text>
+  <text x="80" y="925" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">Reads your project's Taste before every design.</text>
+
+  <text x="80" y="975" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">2. Apply</text>
+  <text x="80" y="1005" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">Uses what fits, tells you which notes it used.</text>
+
+  <text x="80" y="1055" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">3. Learn</text>
+  <text x="80" y="1085" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">Saves a note when you give a reusable reason.</text>
+  <text x="80" y="1115" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#555555">Your request today always wins over old Taste notes.</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="1155" x2="1000" y2="1155" stroke="#222222" stroke-width="1.5"/>
+
+  <!-- Honest caveat -->
+  <text x="80" y="1210" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#F59E0B" letter-spacing="2">HONEST CAVEAT</text>
+  <text x="80" y="1255" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">Taste quality = output quality ceiling.</text>
+  <text x="80" y="1285" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">Outdated Taste → silent, scaled degradation.</text>
+  <text x="80" y="1315" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#555555">The model isn't the variable.</text>
+
+  <!-- Bottom bar -->
+  <rect x="0" y="1385" width="1080" height="55" fill="#111111"/>
+  <text x="80" y="1420" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="17" font-weight="700" fill="#F59E0B">21st.dev</text>
+  <text x="175" y="1420" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="17" font-weight="400" fill="#555555">  Inspiration layer for software  ·  YC W2026</text>
+</svg>

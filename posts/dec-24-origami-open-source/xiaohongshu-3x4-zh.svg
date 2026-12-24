@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" width="1080" height="1440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#090606"/>
+      <stop offset="100%" style="stop-color:#0F0A0A"/>
+    </linearGradient>
+    <linearGradient id="rose-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F43F5E;stop-opacity:0.1"/>
+      <stop offset="60%" style="stop-color:#F43F5E;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1440" fill="url(#bg)"/>
+  <rect width="1080" height="600" fill="url(#rose-top)"/>
+
+  <!-- Top accent bar -->
+  <rect x="80" y="90" width="100" height="5" rx="2.5" fill="#F43F5E"/>
+
+  <!-- Tool name -->
+  <text x="80" y="160" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="17" font-weight="600" fill="#F43F5E" letter-spacing="1">ORIGAMI STUDIO · META · APACHE 2.0</text>
+
+  <!-- Main headline -->
+  <text x="80" y="250" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="66" font-weight="800" fill="#FFFFFF" letter-spacing="-1">開源了。</text>
+  <text x="80" y="330" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="66" font-weight="800" fill="#FFFFFF" letter-spacing="-1">MCP 預設</text>
+  <text x="80" y="410" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="66" font-weight="800" fill="#F43F5E" letter-spacing="-1">就開啟了。</text>
+
+  <!-- Subhead -->
+  <text x="80" y="478" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="23" font-weight="400" fill="#888888">Meta 10 年的互動設計積累。</text>
+  <text x="80" y="514" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="23" font-weight="400" fill="#888888">現在對 agent 開放了。</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="555" x2="1000" y2="555" stroke="#222222" stroke-width="1.5"/>
+
+  <!-- Section 1: 包含內容 -->
+  <text x="80" y="612" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#F43F5E" letter-spacing="2">包含內容</text>
+
+  <rect x="80" y="634" width="410" height="130" rx="10" fill="#161010" stroke="#2A2020" stroke-width="1"/>
+  <text x="108" y="676" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#666666" letter-spacing="1">基礎功能</text>
+  <text x="108" y="710" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#888888">macOS editor + iOS Viewer</text>
+  <text x="108" y="738" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#888888">C++ engine · 790k 行</text>
+
+  <rect x="510" y="634" width="490" height="130" rx="10" fill="#18090D" stroke="#F43F5E" stroke-width="1" stroke-opacity="0.35"/>
+  <text x="538" y="676" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#F43F5E" letter-spacing="1">MCP SERVER</text>
+  <text x="538" y="710" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="18" font-weight="500" fill="#E0E0E0">預設開啟</text>
+  <text x="538" y="738" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#E0E0E0">Claude Code = sample client</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="800" x2="1000" y2="800" stroke="#222222" stroke-width="1.5"/>
+
+  <!-- Section 2: Agent 可以做什麼 -->
+  <text x="80" y="858" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#F43F5E" letter-spacing="2">AGENT 可以做什麼</text>
+
+  <text x="80" y="905" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">1. 讀取</text>
+  <text x="80" y="938" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">Patch graph——互動邏輯圖。</text>
+
+  <text x="80" y="988" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">2. 導航</text>
+  <text x="80" y="1021" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">到特定的 patch 和 layer。</text>
+
+  <text x="80" y="1071" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">3. 編輯</text>
+  <text x="80" y="1104" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">新增、刪除、改名、重新連線。</text>
+  <text x="80" y="1134" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#555555">每次編輯 = 一個 undo step，⌘Z 有效。</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="1172" x2="1000" y2="1172" stroke="#222222" stroke-width="1.5"/>
+
+  <!-- Honest caveats -->
+  <text x="80" y="1228" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#F43F5E" letter-spacing="2">老實說的 CAVEAT</text>
+  <text x="80" y="1273" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">OSS stand-in：blur / effects / keyframes / AR。</text>
+  <text x="80" y="1308" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#777777">這些都是樣式層的功能。</text>
+  <text x="80" y="1340" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#555555">互動邏輯層：完整保留。</text>
+
+  <!-- Bottom bar -->
+  <rect x="0" y="1385" width="1080" height="55" fill="#111111"/>
+  <text x="80" y="1420" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="17" font-weight="700" fill="#F43F5E">origami.design</text>
+  <text x="230" y="1420" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="17" font-weight="400" fill="#555555">  Apache 2.0  ·  facebookincubator/origami-oss</text>
+</svg>
