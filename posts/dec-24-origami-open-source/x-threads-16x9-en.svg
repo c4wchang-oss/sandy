@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A0A0A"/>
+      <stop offset="100%" style="stop-color:#100808"/>
+    </linearGradient>
+    <linearGradient id="rose-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F43F5E;stop-opacity:0.12"/>
+      <stop offset="100%" style="stop-color:#F43F5E;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="600" height="675" fill="url(#rose-glow)"/>
+
+  <!-- Top accent bar -->
+  <rect x="80" y="60" width="80" height="4" rx="2" fill="#F43F5E"/>
+
+  <!-- Main headline -->
+  <text x="80" y="150" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="58" font-weight="700" fill="#FFFFFF" letter-spacing="-1">Origami Studio</text>
+  <text x="80" y="220" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="58" font-weight="700" fill="#F43F5E" letter-spacing="-1">is now open source.</text>
+
+  <!-- Subheading -->
+  <text x="80" y="280" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="26" font-weight="400" fill="#888888">And the MCP server ships on by default.</text>
+
+  <!-- Divider line -->
+  <line x1="80" y1="318" x2="1120" y2="318" stroke="#222222" stroke-width="1"/>
+
+  <!-- Three columns: what ships -->
+  <text x="80" y="366" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#F43F5E" letter-spacing="2">WHAT SHIPS</text>
+
+  <text x="80" y="404" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="500" fill="#E0E0E0">macOS editor</text>
+  <text x="80" y="432" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="500" fill="#E0E0E0">C++ engine</text>
+  <text x="80" y="460" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="500" fill="#E0E0E0">iOS Viewer</text>
+
+  <text x="380" y="404" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="600" fill="#F43F5E">MCP server (on by default)</text>
+  <text x="380" y="432" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#888888">Claude Code as sample client</text>
+  <text x="380" y="460" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#888888">Every agent edit = ⌘Z undo step</text>
+
+  <text x="830" y="404" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#666666">Apache 2.0</text>
+  <text x="830" y="432" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#666666">790,000 lines</text>
+  <text x="830" y="460" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#666666">1 commit, no history</text>
+
+  <!-- Divider line -->
+  <line x1="80" y1="498" x2="1120" y2="498" stroke="#222222" stroke-width="1"/>
+
+  <!-- Agent capabilities row -->
+  <text x="80" y="541" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#888888">Agent can: </text>
+  <text x="193" y="541" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="18" font-weight="500" fill="#E0E0E0">read patch graph · navigate layers · edit patches · read live values · restart prototype</text>
+
+  <text x="80" y="572" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#555555">OSS stand-ins: background blur / layer effects / keyframes / AR (style layer, not interaction logic)</text>
+
+  <!-- Bottom: tool info -->
+  <text x="80" y="626" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="16" font-weight="600" fill="#F43F5E">Origami Studio</text>
+  <text x="234" y="626" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="16" font-weight="400" fill="#555555">  origami.design · Meta · Apache 2.0 · facebookincubator/origami-oss</text>
+  <text x="1120" y="626" font-family="'-apple-system', 'Helvetica Neue', sans-serif" font-size="14" font-weight="400" fill="#333333" text-anchor="end">MCP on by Default</text>
+</svg>

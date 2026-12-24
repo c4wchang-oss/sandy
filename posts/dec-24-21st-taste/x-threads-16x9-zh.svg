@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A0A0A"/>
+      <stop offset="100%" style="stop-color:#111111"/>
+    </linearGradient>
+    <linearGradient id="amber-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F59E0B;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#F59E0B;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="600" height="675" fill="url(#amber-glow)"/>
+
+  <!-- Top accent bar -->
+  <rect x="80" y="60" width="80" height="4" rx="2" fill="#F59E0B"/>
+
+  <!-- Main headline -->
+  <text x="80" y="150" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="58" font-weight="700" fill="#FFFFFF" letter-spacing="-1">Bookmark ≠ Taste。</text>
+
+  <!-- Subheading -->
+  <text x="80" y="210" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="26" font-weight="400" fill="#A0A0A0">「為什麼」才是設計約束的單位，不是截圖本身。</text>
+
+  <!-- Divider line -->
+  <line x1="80" y1="255" x2="1120" y2="255" stroke="#222222" stroke-width="1"/>
+
+  <!-- Left column: Bookmark -->
+  <text x="80" y="310" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#F59E0B" letter-spacing="2">BOOKMARK</text>
+  <text x="80" y="348" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#666666">私人的，agent 看不到。</text>
+  <text x="80" y="380" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#666666">不需要寫理由。</text>
+
+  <!-- vs -->
+  <text x="490" y="358" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="44" font-weight="300" fill="#333333">vs</text>
+
+  <!-- Right column: Taste -->
+  <text x="600" y="310" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#F59E0B" letter-spacing="2">TASTE</text>
+  <text x="600" y="348" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#E0E0E0">Agent 可以讀取，但要有理由。</text>
+  <text x="600" y="380" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="20" font-weight="400" fill="#E0E0E0">那個「為什麼」才是約束。</text>
+
+  <!-- Divider line -->
+  <line x1="80" y1="420" x2="1120" y2="420" stroke="#222222" stroke-width="1"/>
+
+  <!-- Examples -->
+  <rect x="80" y="442" width="12" height="12" rx="2" fill="#F59E0B"/>
+  <text x="104" y="454" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#888888" font-style="italic">"Keep this calm spacing — reads well on mobile" → Taste，agent 會用。</text>
+
+  <rect x="80" y="478" width="12" height="12" rx="2" fill="#444444"/>
+  <text x="104" y="490" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#555555" font-style="italic">"You picked B once" → 只是選擇，不是偏好，不存。</text>
+
+  <!-- Three-layer reframe -->
+  <text x="80" y="545" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="17" font-weight="400" fill="#555555">Style guide → 什麼是允許的　　Brand kit → 你有什麼　　</text>
+  <text x="790" y="545" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="17" font-weight="600" fill="#F59E0B">Taste → 你喜歡什麼，以及為什麼</text>
+
+  <!-- Bottom: tool info -->
+  <text x="80" y="610" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="15" font-weight="600" fill="#F59E0B">21st</text>
+  <text x="120" y="610" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="15" font-weight="400" fill="#555555">  21st.dev · YC W2026 · Inspiration layer for software</text>
+  <text x="1120" y="610" font-family="'PingFang TC', 'Noto Sans TC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="end">品味作為 Agent 設計約束基礎原語</text>
+</svg>
