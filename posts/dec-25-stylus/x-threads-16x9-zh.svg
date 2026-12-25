@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A0F1A"/>
+      <stop offset="100%" style="stop-color:#0D1A2E"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0D9488"/>
+      <stop offset="100%" style="stop-color:#06B6D4"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+    <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#1E293B" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1200" height="675" fill="url(#grid)" opacity="0.4"/>
+
+  <!-- Top accent line -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accentLine)"/>
+
+  <!-- Left bracket decoration -->
+  <rect x="72" y="60" width="4" height="555" fill="#0D9488" opacity="0.3"/>
+
+  <!-- Tool name pill -->
+  <rect x="80" y="68" width="120" height="34" rx="17" fill="#0D9488" opacity="0.15"/>
+  <rect x="80" y="68" width="120" height="34" rx="17" fill="none" stroke="#0D9488" stroke-width="1"/>
+  <text x="140" y="91" font-family="'SF Mono', 'JetBrains Mono', monospace" font-size="13" font-weight="600" fill="#0D9488" text-anchor="middle" letter-spacing="1">STYLUS</text>
+
+  <!-- Date -->
+  <text x="224" y="91" font-family="-apple-system, 'Helvetica Neue', sans-serif" font-size="13" fill="#475569" letter-spacing="0.5">2026年12月24日</text>
+
+  <!-- Main headline -->
+  <text x="80" y="175" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif" font-size="58" font-weight="800" fill="#F8FAFC" letter-spacing="-1">兩個工具。</text>
+  <text x="80" y="250" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif" font-size="58" font-weight="800" fill="#F8FAFC" letter-spacing="-1">同一週。</text>
+  <text x="80" y="325" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif" font-size="58" font-weight="800" fill="#0D9488" letter-spacing="-1" filter="url(#glow)">同一個激進賭注。</text>
+
+  <!-- Divider -->
+  <rect x="80" y="358" width="500" height="2" fill="url(#accentLine)" opacity="0.5"/>
+
+  <!-- Insight lines -->
+  <text x="80" y="400" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="22" fill="#94A3B8" font-weight="400">Elyx（12/17）+ Stylus（12/24）的論點：</text>
+  <text x="80" y="435" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="22" fill="#94A3B8" font-weight="400">整套 constraint doc stack 是一個 workaround。</text>
+  <text x="80" y="480" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="26" fill="#E2E8F0" font-weight="600">解法在格式本身。</text>
+
+  <!-- Bottom info row -->
+  <text x="80" y="560" font-family="'SF Mono', 'JetBrains Mono', monospace" font-size="13" fill="#0D9488" letter-spacing="1">XSVG • MCP • 作者追蹤 • BYOA</text>
+
+  <!-- Right side: visual element -->
+  <g transform="translate(760, 120)">
+    <!-- XSVG "file" card -->
+    <rect x="0" y="0" width="360" height="440" rx="16" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.5"/>
+    <rect x="0" y="0" width="360" height="8" rx="4" fill="#0D9488" opacity="0.8"/>
+
+    <!-- File header -->
+    <text x="24" y="50" font-family="'SF Mono', monospace" font-size="12" fill="#64748B" letter-spacing="1">document.xsvg</text>
+
+    <!-- XML-like lines -->
+    <text x="24" y="88" font-family="'SF Mono', monospace" font-size="13" fill="#475569">&lt;xsvg&gt;</text>
+    <text x="48" y="114" font-family="'SF Mono', monospace" font-size="13" fill="#0D9488">  &lt;text layer="標題"&gt;</text>
+    <text x="72" y="136" font-family="'SF Mono', monospace" font-size="12" fill="#94A3B8">    思源黑體, 48px</text>
+    <text x="48" y="158" font-family="'SF Mono', monospace" font-size="13" fill="#0D9488">  &lt;/text&gt;</text>
+    <text x="48" y="184" font-family="'SF Mono', monospace" font-size="13" fill="#06B6D4">  &lt;shape layer="背景"&gt;</text>
+    <text x="72" y="206" font-family="'SF Mono', monospace" font-size="12" fill="#94A3B8">    rx=16, fill=#0D9488</text>
+    <text x="48" y="228" font-family="'SF Mono', monospace" font-size="13" fill="#06B6D4">  &lt;/shape&gt;</text>
+    <text x="24" y="254" font-family="'SF Mono', monospace" font-size="13" fill="#475569">&lt;/xsvg&gt;</text>
+
+    <!-- Divider -->
+    <rect x="24" y="276" width="312" height="1" fill="#1E293B"/>
+
+    <!-- Authorship lines -->
+    <text x="24" y="308" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="11" fill="#64748B">commit graph：</text>
+
+    <!-- Agent commit -->
+    <circle cx="40" cy="336" r="6" fill="#06B6D4" opacity="0.8"/>
+    <text x="56" y="341" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="11" fill="#94A3B8">codex：重繪 logo 路徑</text>
+
+    <!-- Human commit -->
+    <circle cx="40" cy="364" r="6" fill="#0D9488" opacity="0.8"/>
+    <text x="56" y="369" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="11" fill="#E2E8F0">你：調整字距</text>
+
+    <!-- Agent commit -->
+    <circle cx="40" cy="392" r="6" fill="#06B6D4" opacity="0.8"/>
+    <text x="56" y="397" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="11" fill="#94A3B8">codex：品牌色填充</text>
+
+    <!-- Git line connecting commits -->
+    <line x1="40" y1="330" x2="40" y2="398" stroke="#1E293B" stroke-width="2"/>
+
+    <!-- Label box -->
+    <rect x="176" y="320" width="148" height="88" rx="8" fill="#0D9488" opacity="0.08"/>
+    <text x="250" y="355" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="11" fill="#0D9488" text-anchor="middle">Agent 的編輯</text>
+    <text x="250" y="373" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="11" fill="#0D9488" text-anchor="middle">和你的編輯</text>
+    <text x="250" y="391" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="11" fill="#0D9488" text-anchor="middle">是分開的</text>
+  </g>
+
+  <!-- Bottom left -->
+  <text x="80" y="620" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="16" fill="#475569">stylus.dev · 免費 · Mac / Windows / Linux</text>
+
+  <!-- Bottom right -->
+  <text x="1120" y="620" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="14" fill="#334155" text-anchor="end">資深 UX 設計師</text>
+</svg>

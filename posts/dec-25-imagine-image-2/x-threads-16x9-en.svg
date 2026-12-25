@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A0618"/>
+      <stop offset="100%" style="stop-color:#160A22"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#D946EF"/>
+      <stop offset="100%" style="stop-color:#8B5CF6"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <!-- Grid -->
+  <pattern id="grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+    <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#1E1030" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1200" height="675" fill="url(#grid)" opacity="0.4"/>
+
+  <!-- Top accent line -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accentLine)"/>
+
+  <!-- Left bracket -->
+  <rect x="72" y="60" width="4" height="555" fill="#D946EF" opacity="0.25"/>
+
+  <!-- Tool name pill -->
+  <rect x="80" y="68" width="220" height="34" rx="17" fill="#D946EF" opacity="0.12"/>
+  <rect x="80" y="68" width="220" height="34" rx="17" fill="none" stroke="#D946EF" stroke-width="1"/>
+  <text x="190" y="91" font-family="'SF Mono', monospace" font-size="12" font-weight="600" fill="#D946EF" text-anchor="middle" letter-spacing="1">IMAGINE IMAGE 2.0</text>
+
+  <!-- Brand -->
+  <text x="324" y="91" font-family="-apple-system, sans-serif" font-size="13" fill="#475569">xAI · Dec 25, 2026</text>
+
+  <!-- Main headline -->
+  <text x="80" y="175" font-family="-apple-system, 'Helvetica Neue', sans-serif" font-size="54" font-weight="800" fill="#F8FAFC" letter-spacing="-2">The editing paradigm</text>
+  <text x="80" y="245" font-family="-apple-system, 'Helvetica Neue', sans-serif" font-size="54" font-weight="800" fill="#F8FAFC" letter-spacing="-2">for AI images just</text>
+  <text x="80" y="315" font-family="-apple-system, 'Helvetica Neue', sans-serif" font-size="54" font-weight="800" fill="#D946EF" letter-spacing="-2" filter="url(#glow)">permanently changed.</text>
+
+  <!-- Divider -->
+  <rect x="80" y="348" width="440" height="2" fill="url(#accentLine)" opacity="0.5"/>
+
+  <!-- Insight lines -->
+  <text x="80" y="390" font-family="-apple-system, sans-serif" font-size="22" fill="#94A3B8">PS-level layer decomposition.</text>
+  <text x="80" y="422" font-family="-apple-system, sans-serif" font-size="22" fill="#94A3B8">Magic Wand regional editing.</text>
+  <text x="80" y="454" font-family="-apple-system, sans-serif" font-size="22" fill="#94A3B8">Up to 5 reference images.</text>
+  <text x="80" y="500" font-family="-apple-system, sans-serif" font-size="26" fill="#E2E8F0" font-weight="600">Point. Select. Change one layer.</text>
+
+  <!-- Bottom info row -->
+  <text x="80" y="572" font-family="'SF Mono', monospace" font-size="12" fill="#D946EF" letter-spacing="1">LAYER DECOMP • MAGIC WAND • 5 REF IMAGES • SMART RESIZE</text>
+
+  <!-- Right side: layer stack illustration -->
+  <g transform="translate(720, 80)">
+    <!-- Main image placeholder -->
+    <rect x="80" y="20" width="300" height="200" rx="12" fill="#1A0F2E" stroke="#2D1B4E" stroke-width="1.5"/>
+    <text x="230" y="125" font-family="-apple-system, sans-serif" font-size="14" fill="#475569" text-anchor="middle">Generated Image</text>
+    <rect x="80" y="20" width="300" height="8" rx="4" fill="#D946EF" opacity="0.6"/>
+
+    <!-- Arrow down -->
+    <text x="230" y="258" font-family="-apple-system, sans-serif" font-size="20" fill="#D946EF" text-anchor="middle">↓ auto-decompose</text>
+
+    <!-- Layer stack -->
+    <!-- Layer 4 (bottom) -->
+    <rect x="20" y="285" width="260" height="52" rx="8" fill="#1A0F2E" stroke="#2D1B4E" stroke-width="1"/>
+    <rect x="20" y="285" width="4" height="52" rx="2" fill="#475569"/>
+    <text x="38" y="316" font-family="'SF Mono', monospace" font-size="12" fill="#64748B">layer_bg: background</text>
+
+    <!-- Layer 3 -->
+    <rect x="30" y="315" width="260" height="52" rx="8" fill="#1A0F2E" stroke="#2D1B4E" stroke-width="1"/>
+    <rect x="30" y="315" width="4" height="52" rx="2" fill="#8B5CF6"/>
+    <text x="48" y="346" font-family="'SF Mono', monospace" font-size="12" fill="#94A3B8">layer_product: earring</text>
+
+    <!-- Layer 2 -->
+    <rect x="40" y="345" width="260" height="52" rx="8" fill="#1A0F2E" stroke="#2D1B4E" stroke-width="1"/>
+    <rect x="40" y="345" width="4" height="52" rx="2" fill="#D946EF"/>
+    <text x="58" y="376" font-family="'SF Mono', monospace" font-size="12" fill="#E2E8F0">layer_face: subject</text>
+
+    <!-- Layer 1 (top) -->
+    <rect x="50" y="375" width="260" height="52" rx="8" fill="#1A0F2E" stroke="#2D1B4E" stroke-width="1.5"/>
+    <rect x="50" y="375" width="4" height="52" rx="2" fill="#D946EF"/>
+    <text x="68" y="406" font-family="'SF Mono', monospace" font-size="12" fill="#D946EF">layer_text: headline ← edit</text>
+
+    <!-- Magic wand select indicator -->
+    <rect x="50" y="375" width="260" height="52" rx="8" fill="none" stroke="#D946EF" stroke-width="2" stroke-dasharray="6 3"/>
+
+    <!-- Edit label -->
+    <rect x="168" y="445" width="142" height="30" rx="8" fill="#D946EF" opacity="0.15"/>
+    <rect x="168" y="445" width="142" height="30" rx="8" fill="none" stroke="#D946EF" stroke-width="1"/>
+    <text x="239" y="465" font-family="-apple-system, sans-serif" font-size="12" fill="#D946EF" text-anchor="middle" font-weight="600">only this updates</text>
+
+    <!-- LMSYS badge -->
+    <rect x="20" y="510" width="300" height="60" rx="10" fill="#D946EF" opacity="0.08"/>
+    <rect x="20" y="510" width="300" height="60" rx="10" fill="none" stroke="#D946EF" stroke-width="1"/>
+    <text x="170" y="536" font-family="-apple-system, sans-serif" font-size="13" fill="#D946EF" text-anchor="middle" font-weight="600">LMSYS Arena #1</text>
+    <text x="170" y="556" font-family="-apple-system, sans-serif" font-size="12" fill="#64748B" text-anchor="middle">Text-to-Image + Image Editing</text>
+  </g>
+
+  <!-- Bottom left -->
+  <text x="80" y="626" font-family="-apple-system, sans-serif" font-size="16" fill="#475569">Grok on X · grok.com</text>
+
+  <!-- Bottom right -->
+  <text x="1120" y="626" font-family="-apple-system, sans-serif" font-size="14" fill="#334155" text-anchor="end">Senior UX Designer</text>
+</svg>
