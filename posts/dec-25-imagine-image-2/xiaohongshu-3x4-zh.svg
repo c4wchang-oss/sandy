@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" width="1080" height="1440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#06030E"/>
+      <stop offset="50%" style="stop-color:#0A0618"/>
+      <stop offset="100%" style="stop-color:#140922"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#D946EF"/>
+      <stop offset="100%" style="stop-color:#8B5CF6"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1440" fill="url(#bg)"/>
+
+  <!-- Grid -->
+  <pattern id="grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+    <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#1E1030" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1080" height="1440" fill="url(#grid)" opacity="0.3"/>
+
+  <!-- Top bar -->
+  <rect x="0" y="0" width="1080" height="6" fill="url(#accent)"/>
+
+  <!-- Tool pill -->
+  <rect x="72" y="80" width="260" height="40" rx="20" fill="#D946EF" opacity="0.12"/>
+  <rect x="72" y="80" width="260" height="40" rx="20" fill="none" stroke="#D946EF" stroke-width="1.5"/>
+  <text x="202" y="106" font-family="'SF Mono', monospace" font-size="14" font-weight="700" fill="#D946EF" text-anchor="middle" letter-spacing="2">IMAGINE IMAGE 2.0</text>
+
+  <!-- Brand -->
+  <text x="354" y="106" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="14" fill="#475569">xAI</text>
+
+  <!-- Main headline ZH -->
+  <text x="72" y="206" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif" font-size="64" font-weight="800" fill="#F8FAFC">AI 生圖終於有</text>
+  <text x="72" y="285" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="64" font-weight="800" fill="#F8FAFC">PS 等級圖層了。</text>
+  <text x="72" y="376" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="46" font-weight="700" fill="#D946EF" filter="url(#glow)">「改一件東西就</text>
+  <text x="72" y="444" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="46" font-weight="700" fill="#D946EF" filter="url(#glow)">重生成整張」成歷史。</text>
+
+  <!-- Divider -->
+  <rect x="72" y="480" width="600" height="2" fill="url(#accent)" opacity="0.5"/>
+
+  <!-- Feature blocks -->
+  <!-- Block 1 -->
+  <rect x="72" y="510" width="936" height="135" rx="12" fill="#120820" stroke="#2D1B4E" stroke-width="1"/>
+  <rect x="72" y="510" width="4" height="135" rx="2" fill="#D946EF"/>
+  <text x="96" y="554" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="20" font-weight="700" fill="#E2E8F0">自動圖層分解</text>
+  <text x="96" y="584" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">每張圖（生成或上傳）自動分解成獨立 mask 層。</text>
+  <text x="96" y="610" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">精細到單個耳環。選哪層改哪層。</text>
+
+  <!-- Block 2 -->
+  <rect x="72" y="665" width="936" height="135" rx="12" fill="#120820" stroke="#2D1B4E" stroke-width="1"/>
+  <rect x="72" y="665" width="4" height="135" rx="2" fill="#8B5CF6"/>
+  <text x="96" y="709" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="20" font-weight="700" fill="#E2E8F0">Magic Wand 局部精準編輯</text>
+  <text x="96" y="739" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">選取區域 → 描述要改什麼 → 只有那裡更新。</text>
+  <text x="96" y="765" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">視覺選取用於編輯，現在是業界通用架構。</text>
+
+  <!-- Block 3 -->
+  <rect x="72" y="820" width="936" height="135" rx="12" fill="#120820" stroke="#2D1B4E" stroke-width="1"/>
+  <rect x="72" y="820" width="4" height="135" rx="2" fill="#D946EF"/>
+  <text x="96" y="864" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="20" font-weight="700" fill="#E2E8F0">最多 5 張參考圖一致性</text>
+  <text x="96" y="894" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">角色 + 服裝 + 環境 + 光線同時在 context 裡。</text>
+  <text x="96" y="920" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">Campaign 規模的角色一致性現在可行了。</text>
+
+  <!-- Block 4 -->
+  <rect x="72" y="975" width="936" height="135" rx="12" fill="#120820" stroke="#2D1B4E" stroke-width="1"/>
+  <rect x="72" y="975" width="4" height="135" rx="2" fill="#8B5CF6"/>
+  <text x="96" y="1019" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="20" font-weight="700" fill="#E2E8F0">中英混排文字渲染改善</text>
+  <text x="96" y="1049" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">密集文字、小字號、雙語版面。</text>
+  <text x="96" y="1075" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">Model card 明確列為本次重點改進項目。</text>
+
+  <!-- Honest caveat box -->
+  <rect x="72" y="1150" width="936" height="150" rx="16" fill="#D946EF" opacity="0.06"/>
+  <rect x="72" y="1150" width="936" height="150" rx="16" fill="none" stroke="#D946EF" stroke-width="1" stroke-dasharray="8 4"/>
+  <text x="540" y="1203" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="18" font-weight="700" fill="#D946EF" text-anchor="middle">誠實的注意事項：</text>
+  <text x="540" y="1233" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="16" fill="#64748B" text-anchor="middle">圖層是像素 mask。不是 design token。</text>
+  <text x="540" y="1257" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="16" fill="#64748B" text-anchor="middle">和 Canva Brush / Linearity Vector 是不同類別。</text>
+
+  <!-- LMSYS badge -->
+  <rect x="72" y="1330" width="500" height="60" rx="12" fill="#D946EF" opacity="0.1"/>
+  <rect x="72" y="1330" width="500" height="60" rx="12" fill="none" stroke="#D946EF" stroke-width="1.5"/>
+  <text x="322" y="1356" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="16" font-weight="700" fill="#D946EF" text-anchor="middle">LMSYS Arena 雙榜第一</text>
+  <text x="322" y="1376" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#64748B" text-anchor="middle">文生圖 + 圖片編輯</text>
+
+  <!-- Footer -->
+  <text x="540" y="1415" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="16" fill="#475569" text-anchor="middle">Grok on X · grok.com · 資深 UX 設計師</text>
+</svg>

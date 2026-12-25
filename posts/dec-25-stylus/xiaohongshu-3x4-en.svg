@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" width="1080" height="1440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#06111E"/>
+      <stop offset="60%" style="stop-color:#0A1628"/>
+      <stop offset="100%" style="stop-color:#0D1A36"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0D9488"/>
+      <stop offset="100%" style="stop-color:#06B6D4"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1440" fill="url(#bg)"/>
+
+  <!-- Grid -->
+  <pattern id="grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+    <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#1E293B" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1080" height="1440" fill="url(#grid)" opacity="0.3"/>
+
+  <!-- Top bar -->
+  <rect x="0" y="0" width="1080" height="6" fill="url(#accent)"/>
+
+  <!-- Tool pill -->
+  <rect x="72" y="80" width="150" height="40" rx="20" fill="#0D9488" opacity="0.15"/>
+  <rect x="72" y="80" width="150" height="40" rx="20" fill="none" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="147" y="106" font-family="'SF Mono', monospace" font-size="14" font-weight="700" fill="#0D9488" text-anchor="middle" letter-spacing="2">STYLUS</text>
+
+  <!-- Date tag -->
+  <text x="244" y="106" font-family="-apple-system, sans-serif" font-size="14" fill="#475569">Dec 24, 2026</text>
+
+  <!-- Main headline -->
+  <text x="72" y="210" font-family="-apple-system, 'Helvetica Neue', sans-serif" font-size="72" font-weight="800" fill="#F8FAFC" letter-spacing="-2">Cursor for</text>
+  <text x="72" y="300" font-family="-apple-system, 'Helvetica Neue', sans-serif" font-size="72" font-weight="800" fill="#F8FAFC" letter-spacing="-2">graphic design.</text>
+  <text x="72" y="395" font-family="-apple-system, 'Helvetica Neue', sans-serif" font-size="48" font-weight="700" fill="#0D9488" letter-spacing="-1" filter="url(#glow)">But the real story</text>
+  <text x="72" y="460" font-family="-apple-system, 'Helvetica Neue', sans-serif" font-size="48" font-weight="700" fill="#0D9488" letter-spacing="-1" filter="url(#glow)">is the file format.</text>
+
+  <!-- Divider -->
+  <rect x="72" y="496" width="600" height="2" fill="url(#accent)" opacity="0.5"/>
+
+  <!-- Feature blocks -->
+  <!-- Block 1 -->
+  <rect x="72" y="528" width="936" height="130" rx="12" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="72" y="528" width="4" height="130" rx="2" fill="#0D9488"/>
+  <text x="96" y="570" font-family="-apple-system, sans-serif" font-size="20" font-weight="700" fill="#E2E8F0">XSVG Format</text>
+  <text x="96" y="600" font-family="-apple-system, sans-serif" font-size="17" fill="#94A3B8">Text stays text. Shapes stay shapes.</text>
+  <text x="96" y="626" font-family="-apple-system, sans-serif" font-size="17" fill="#94A3B8">No pixel-baking. No translation layer.</text>
+
+  <!-- Block 2 -->
+  <rect x="72" y="678" width="936" height="130" rx="12" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="72" y="678" width="4" height="130" rx="2" fill="#06B6D4"/>
+  <text x="96" y="720" font-family="-apple-system, sans-serif" font-size="20" font-weight="700" fill="#E2E8F0">Authorship-stamped history</text>
+  <text x="96" y="750" font-family="-apple-system, sans-serif" font-size="17" fill="#94A3B8">Every edit records actor: you or the agent.</text>
+  <text x="96" y="776" font-family="-apple-system, sans-serif" font-size="17" fill="#94A3B8">Branched — no direction ever overwrites another.</text>
+
+  <!-- Block 3 -->
+  <rect x="72" y="828" width="936" height="130" rx="12" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="72" y="828" width="4" height="130" rx="2" fill="#0D9488"/>
+  <text x="96" y="870" font-family="-apple-system, sans-serif" font-size="20" font-weight="700" fill="#E2E8F0">MCP + visual pointing</text>
+  <text x="96" y="900" font-family="-apple-system, sans-serif" font-size="17" fill="#94A3B8">Mark a region → agent edits only that region.</text>
+  <text x="96" y="926" font-family="-apple-system, sans-serif" font-size="17" fill="#94A3B8">Document tree exposed. No description gap.</text>
+
+  <!-- Block 4 -->
+  <rect x="72" y="978" width="936" height="130" rx="12" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="72" y="978" width="4" height="130" rx="2" fill="#06B6D4"/>
+  <text x="96" y="1020" font-family="-apple-system, sans-serif" font-size="20" font-weight="700" fill="#E2E8F0">BYOA (Bring Your Own Agent)</text>
+  <text x="96" y="1050" font-family="-apple-system, sans-serif" font-size="17" fill="#94A3B8">Canvas is Stylus. Agent is yours (Codex / Claude).</text>
+  <text x="96" y="1076" font-family="-apple-system, sans-serif" font-size="17" fill="#94A3B8">Free desktop app. XSVG engine is open source.</text>
+
+  <!-- Bottom insight box -->
+  <rect x="72" y="1148" width="936" height="180" rx="16" fill="#0D9488" opacity="0.08"/>
+  <rect x="72" y="1148" width="936" height="180" rx="16" fill="none" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="540" y="1210" font-family="-apple-system, sans-serif" font-size="22" font-weight="700" fill="#0D9488" text-anchor="middle">The same week signal:</text>
+  <text x="540" y="1248" font-family="-apple-system, sans-serif" font-size="18" fill="#94A3B8" text-anchor="middle">Elyx (Dec 17) + Stylus (Dec 24) = two independent</text>
+  <text x="540" y="1276" font-family="-apple-system, sans-serif" font-size="18" fill="#94A3B8" text-anchor="middle">teams betting on fixing the file format upstream.</text>
+
+  <!-- Footer -->
+  <text x="540" y="1390" font-family="-apple-system, sans-serif" font-size="18" fill="#0D9488" text-anchor="middle" font-weight="600">stylus.dev · free · Mac / Windows / Linux</text>
+  <text x="540" y="1420" font-family="-apple-system, sans-serif" font-size="14" fill="#475569" text-anchor="middle">Senior UX Designer</text>
+</svg>

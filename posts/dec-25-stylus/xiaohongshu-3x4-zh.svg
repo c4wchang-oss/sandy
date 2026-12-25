@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" width="1080" height="1440">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#06111E"/>
+      <stop offset="60%" style="stop-color:#0A1628"/>
+      <stop offset="100%" style="stop-color:#0D1A36"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0D9488"/>
+      <stop offset="100%" style="stop-color:#06B6D4"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1440" fill="url(#bg)"/>
+
+  <!-- Grid -->
+  <pattern id="grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+    <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#1E293B" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1080" height="1440" fill="url(#grid)" opacity="0.3"/>
+
+  <!-- Top bar -->
+  <rect x="0" y="0" width="1080" height="6" fill="url(#accent)"/>
+
+  <!-- Tool pill -->
+  <rect x="72" y="80" width="150" height="40" rx="20" fill="#0D9488" opacity="0.15"/>
+  <rect x="72" y="80" width="150" height="40" rx="20" fill="none" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="147" y="106" font-family="'SF Mono', monospace" font-size="14" font-weight="700" fill="#0D9488" text-anchor="middle" letter-spacing="2">STYLUS</text>
+
+  <!-- Date tag -->
+  <text x="244" y="106" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="14" fill="#475569">2026年12月24日</text>
+
+  <!-- Main headline -->
+  <text x="72" y="210" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif" font-size="68" font-weight="800" fill="#F8FAFC">設計師的 Cursor</text>
+  <text x="72" y="295" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="68" font-weight="800" fill="#F8FAFC">來了——</text>
+  <text x="72" y="385" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="46" font-weight="700" fill="#0D9488" filter="url(#glow)">但真正的重點</text>
+  <text x="72" y="455" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="46" font-weight="700" fill="#0D9488" filter="url(#glow)">在格式本身。</text>
+
+  <!-- Divider -->
+  <rect x="72" y="496" width="600" height="2" fill="url(#accent)" opacity="0.5"/>
+
+  <!-- Feature blocks -->
+  <!-- Block 1 -->
+  <rect x="72" y="528" width="936" height="135" rx="12" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="72" y="528" width="4" height="135" rx="2" fill="#0D9488"/>
+  <text x="96" y="572" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="20" font-weight="700" fill="#E2E8F0">XSVG 格式</text>
+  <text x="96" y="602" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">文字保持文字物件。形狀保持形狀。</text>
+  <text x="96" y="630" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">不壓像素。沒有翻譯層。</text>
+
+  <!-- Block 2 -->
+  <rect x="72" y="683" width="936" height="135" rx="12" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="72" y="683" width="4" height="135" rx="2" fill="#06B6D4"/>
+  <text x="96" y="727" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="20" font-weight="700" fill="#E2E8F0">帶作者標記的 Branch History</text>
+  <text x="96" y="757" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">每次編輯記錄是你還是 agent 做的。</text>
+  <text x="96" y="785" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">每個方向都留著，誰也不覆蓋誰。</text>
+
+  <!-- Block 3 -->
+  <rect x="72" y="838" width="936" height="135" rx="12" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="72" y="838" width="4" height="135" rx="2" fill="#0D9488"/>
+  <text x="96" y="882" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="20" font-weight="700" fill="#E2E8F0">MCP + 視覺選取</text>
+  <text x="96" y="912" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">標記區域 → agent 只改那裡。</text>
+  <text x="96" y="940" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">Document tree 完整暴露。沒有描述落差。</text>
+
+  <!-- Block 4 -->
+  <rect x="72" y="993" width="936" height="135" rx="12" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="72" y="993" width="4" height="135" rx="2" fill="#06B6D4"/>
+  <text x="96" y="1037" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="20" font-weight="700" fill="#E2E8F0">BYOA（帶你自己的 Agent）</text>
+  <text x="96" y="1067" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">畫布是 Stylus。Agent 是你的（Codex / Claude）。</text>
+  <text x="96" y="1095" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="17" fill="#94A3B8">免費桌面應用程式。XSVG 引擎開源。</text>
+
+  <!-- Bottom insight box -->
+  <rect x="72" y="1168" width="936" height="180" rx="16" fill="#0D9488" opacity="0.08"/>
+  <rect x="72" y="1168" width="936" height="180" rx="16" fill="none" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="540" y="1226" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="22" font-weight="700" fill="#0D9488" text-anchor="middle">同一週的訊號：</text>
+  <text x="540" y="1262" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="18" fill="#94A3B8" text-anchor="middle">Elyx（12/17）+ Stylus（12/24）= 兩個獨立團隊</text>
+  <text x="540" y="1294" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="18" fill="#94A3B8" text-anchor="middle">都在賭從上游修格式才是正解。</text>
+
+  <!-- Footer -->
+  <text x="540" y="1390" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="18" fill="#0D9488" text-anchor="middle" font-weight="600">stylus.dev · 免費 · Mac / Windows / Linux</text>
+  <text x="540" y="1420" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="14" fill="#475569" text-anchor="middle">資深 UX 設計師</text>
+</svg>
