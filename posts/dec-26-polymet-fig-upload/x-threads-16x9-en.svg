@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A0F1A"/>
+      <stop offset="100%" style="stop-color:#080D1E"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366F1"/>
+      <stop offset="100%" style="stop-color:#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366F1;stop-opacity:0.12"/>
+      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:0.04"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <!-- Grid -->
+  <pattern id="grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+    <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#1E293B" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1200" height="675" fill="url(#grid)" opacity="0.4"/>
+
+  <!-- Top accent line -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accentLine)"/>
+
+  <!-- Left bracket decoration -->
+  <rect x="72" y="60" width="4" height="555" fill="#6366F1" opacity="0.3"/>
+
+  <!-- Tool name pill -->
+  <rect x="80" y="68" width="130" height="34" rx="17" fill="#6366F1" opacity="0.15"/>
+  <rect x="80" y="68" width="130" height="34" rx="17" fill="none" stroke="#6366F1" stroke-width="1"/>
+  <text x="145" y="91" font-family="'SF Mono', 'JetBrains Mono', monospace" font-size="13" font-weight="600" fill="#6366F1" text-anchor="middle" letter-spacing="1">POLYMET</text>
+
+  <!-- Date -->
+  <text x="224" y="91" font-family="-apple-system, 'Helvetica Neue', sans-serif" font-size="13" fill="#475569" letter-spacing="0.5">DEC 25, 2026</text>
+
+  <!-- Main headline -->
+  <text x="80" y="160" font-family="-apple-system, 'Helvetica Neue', sans-serif" font-size="50" font-weight="800" fill="#F8FAFC" letter-spacing="-1">Drop a .fig file.</text>
+  <text x="80" y="218" font-family="-apple-system, 'Helvetica Neue', sans-serif" font-size="50" font-weight="800" fill="#6366F1" letter-spacing="-1">The file is the brief.</text>
+
+  <!-- Subheading -->
+  <text x="80" y="268" font-family="-apple-system, 'Helvetica Neue', sans-serif" font-size="20" fill="#94A3B8" letter-spacing="-0.3">No Figma connection. No MCP server. No constraint doc.</text>
+
+  <!-- Divider -->
+  <rect x="80" y="295" width="640" height="1" fill="#1E293B"/>
+
+  <!-- Flow diagram: .fig → agent → product -->
+  <text x="80" y="328" font-family="-apple-system, sans-serif" font-size="13" fill="#6366F1" font-weight="600" letter-spacing="1">WHAT THE AGENT READS</text>
+
+  <!-- .fig file box -->
+  <rect x="80" y="346" width="140" height="90" rx="10" fill="url(#cardGrad)" stroke="#6366F1" stroke-width="1.5"/>
+  <text x="150" y="373" font-family="'SF Mono', monospace" font-size="11" fill="#6366F1" text-anchor="middle">.fig</text>
+  <text x="150" y="393" font-family="-apple-system, sans-serif" font-size="13" fill="#E2E8F0" text-anchor="middle" font-weight="600">Design File</text>
+  <text x="150" y="410" font-family="-apple-system, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">drag to prompt</text>
+  <text x="150" y="425" font-family="-apple-system, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">↑ no connection</text>
+
+  <!-- Arrow -->
+  <line x1="220" y1="391" x2="258" y2="391" stroke="#6366F1" stroke-width="1.5" stroke-dasharray="5,3" opacity="0.6"/>
+  <polygon points="258,386 268,391 258,396" fill="#6366F1" opacity="0.6"/>
+
+  <!-- Agent reads box -->
+  <rect x="268" y="336" width="210" height="110" rx="10" fill="url(#cardGrad)" stroke="#8B5CF6" stroke-width="1.5"/>
+  <text x="373" y="362" font-family="-apple-system, sans-serif" font-size="12" fill="#8B5CF6" text-anchor="middle" font-weight="600" letter-spacing="0.5">AGENT READS</text>
+  <text x="373" y="383" font-family="-apple-system, sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">Colors + variables</text>
+  <text x="373" y="400" font-family="-apple-system, sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">Typography + fonts</text>
+  <text x="373" y="417" font-family="-apple-system, sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">Layout structure</text>
+  <text x="373" y="434" font-family="-apple-system, sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">Component names</text>
+
+  <!-- Arrow -->
+  <line x1="478" y1="391" x2="516" y2="391" stroke="#6366F1" stroke-width="1.5" stroke-dasharray="5,3" opacity="0.6"/>
+  <polygon points="516,386 526,391 516,396" fill="#6366F1" opacity="0.6"/>
+
+  <!-- Output box -->
+  <rect x="526" y="346" width="160" height="90" rx="10" fill="#6366F1" opacity="0.15" stroke="#6366F1" stroke-width="2"/>
+  <text x="606" y="373" font-family="-apple-system, sans-serif" font-size="12" fill="#6366F1" text-anchor="middle" font-weight="600" letter-spacing="0.5">BUILDS</text>
+  <text x="606" y="396" font-family="-apple-system, sans-serif" font-size="16" fill="#E2E8F0" text-anchor="middle" font-weight="700">React app</text>
+  <text x="606" y="416" font-family="-apple-system, sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">in your DS</text>
+  <text x="606" y="430" font-family="-apple-system, sans-serif" font-size="11" fill="#6366F1" text-anchor="middle">↑ no subscription req.</text>
+
+  <!-- Right panel -->
+  <rect x="800" y="120" width="330" height="440" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <rect x="800" y="120" width="330" height="4" rx="2" fill="url(#accentLine)"/>
+
+  <text x="820" y="162" font-family="-apple-system, sans-serif" font-size="13" fill="#6366F1" font-weight="600" letter-spacing="1">FORMAT DEBATE: SAME WEEK</text>
+
+  <rect x="820" y="174" width="290" height="80" rx="8" fill="#0A0F1A" stroke="#1E293B" stroke-width="1"/>
+  <text x="965" y="197" font-family="'SF Mono', monospace" font-size="11" fill="#8B5CF6" text-anchor="middle" font-weight="600">ELYX (DEC 17)</text>
+  <text x="965" y="215" font-family="-apple-system, sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">.fig = wrong abstraction</text>
+  <text x="965" y="233" font-family="-apple-system, sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">build .elyx instead</text>
+
+  <rect x="820" y="262" width="290" height="80" rx="8" fill="#0A0F1A" stroke="#6366F1" stroke-width="1.5"/>
+  <text x="965" y="285" font-family="'SF Mono', monospace" font-size="11" fill="#6366F1" text-anchor="middle" font-weight="600">POLYMET (DEC 25)</text>
+  <text x="965" y="303" font-family="-apple-system, sans-serif" font-size="13" fill="#E2E8F0" text-anchor="middle">.fig is good enough</text>
+  <text x="965" y="321" font-family="-apple-system, sans-serif" font-size="13" fill="#E2E8F0" text-anchor="middle">read it directly</text>
+
+  <rect x="820" y="358" width="290" height="1" fill="#1E293B"/>
+
+  <text x="820" y="384" font-family="-apple-system, sans-serif" font-size="13" fill="#6366F1" font-weight="600" letter-spacing="1">HONEST CAVEAT</text>
+
+  <text x="820" y="408" font-family="-apple-system, sans-serif" font-size="14" fill="#94A3B8">.fig encodes deployed state,</text>
+  <text x="820" y="428" font-family="-apple-system, sans-serif" font-size="14" fill="#94A3B8">not documented intent.</text>
+  <text x="820" y="455" font-family="-apple-system, sans-serif" font-size="14" fill="#94A3B8">Production drift reads as</text>
+  <text x="820" y="475" font-family="-apple-system, sans-serif" font-size="14" fill="#6366F1" font-weight="600">design intent.</text>
+
+  <rect x="820" y="494" width="290" height="1" fill="#1E293B"/>
+
+  <text x="820" y="520" font-family="-apple-system, sans-serif" font-size="13" fill="#6366F1" font-weight="600" letter-spacing="1">CEILING UNCHANGED</text>
+  <text x="820" y="542" font-family="-apple-system, sans-serif" font-size="14" fill="#94A3B8">Brief quality = file quality</text>
+  <text x="820" y="562" font-family="-apple-system, sans-serif" font-size="14" fill="#E2E8F0" font-weight="600">= discipline you put in.</text>
+
+  <!-- Bottom insight -->
+  <rect x="80" y="488" width="680" height="80" rx="10" fill="#0F172A" stroke="#6366F1" stroke-width="1" opacity="0.8"/>
+  <text x="420" y="521" font-family="-apple-system, sans-serif" font-size="17" fill="#E2E8F0" text-anchor="middle">The design file is now the</text>
+  <text x="420" y="548" font-family="-apple-system, sans-serif" font-size="17" fill="#6366F1" font-weight="700" text-anchor="middle">portable design brief.</text>
+
+  <!-- Footer -->
+  <text x="80" y="602" font-family="-apple-system, 'Helvetica Neue', sans-serif" font-size="14" fill="#334155">Senior UX Perspective</text>
+  <rect x="80" y="615" width="1040" height="1" fill="#1E293B"/>
+  <text x="80" y="638" font-family="-apple-system, sans-serif" font-size="13" fill="#475569">polymet.ai</text>
+  <text x="1120" y="638" font-family="-apple-system, sans-serif" font-size="13" fill="#334155" text-anchor="end">Dec 26, 2026</text>
+</svg>
