@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A0F1A"/>
+      <stop offset="100%" style="stop-color:#080D1E"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366F1"/>
+      <stop offset="100%" style="stop-color:#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366F1;stop-opacity:0.12"/>
+      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <pattern id="grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+    <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#1E293B" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1200" height="675" fill="url(#grid)" opacity="0.4"/>
+
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accentLine)"/>
+  <rect x="72" y="60" width="4" height="555" fill="#6366F1" opacity="0.3"/>
+
+  <!-- Tool pill -->
+  <rect x="80" y="68" width="130" height="34" rx="17" fill="#6366F1" opacity="0.15"/>
+  <rect x="80" y="68" width="130" height="34" rx="17" fill="none" stroke="#6366F1" stroke-width="1"/>
+  <text x="145" y="91" font-family="'SF Mono', monospace" font-size="13" font-weight="600" fill="#6366F1" text-anchor="middle" letter-spacing="1">POLYMET</text>
+
+  <text x="224" y="91" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#475569">2026年12月25日</text>
+
+  <!-- Main headline (Chinese) -->
+  <text x="80" y="160" font-family="-apple-system, 'PingFang TC', 'Heiti TC', sans-serif" font-size="50" font-weight="800" fill="#F8FAFC" letter-spacing="-1">丟一個 .fig 檔案。</text>
+  <text x="80" y="218" font-family="-apple-system, 'PingFang TC', 'Heiti TC', sans-serif" font-size="50" font-weight="800" fill="#6366F1" letter-spacing="-1">檔案就是 Brief。</text>
+
+  <text x="80" y="268" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="20" fill="#94A3B8">不需要 Figma 連線。不需要 MCP server。不需要限制文件。</text>
+
+  <rect x="80" y="295" width="640" height="1" fill="#1E293B"/>
+
+  <text x="80" y="328" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#6366F1" font-weight="600" letter-spacing="1">Agent 讀取了什麼</text>
+
+  <!-- .fig file box -->
+  <rect x="80" y="346" width="140" height="90" rx="10" fill="url(#cardGrad)" stroke="#6366F1" stroke-width="1.5"/>
+  <text x="150" y="373" font-family="'SF Mono', monospace" font-size="11" fill="#6366F1" text-anchor="middle">.fig</text>
+  <text x="150" y="393" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#E2E8F0" text-anchor="middle" font-weight="600">設計檔案</text>
+  <text x="150" y="410" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="11" fill="#64748B" text-anchor="middle">拖進 prompt</text>
+  <text x="150" y="425" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="11" fill="#64748B" text-anchor="middle">↑ 無需連線</text>
+
+  <line x1="220" y1="391" x2="258" y2="391" stroke="#6366F1" stroke-width="1.5" stroke-dasharray="5,3" opacity="0.6"/>
+  <polygon points="258,386 268,391 258,396" fill="#6366F1" opacity="0.6"/>
+
+  <!-- Agent reads box -->
+  <rect x="268" y="336" width="210" height="110" rx="10" fill="url(#cardGrad)" stroke="#8B5CF6" stroke-width="1.5"/>
+  <text x="373" y="362" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="12" fill="#8B5CF6" text-anchor="middle" font-weight="600">AGENT 讀取</text>
+  <text x="373" y="383" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">顏色 + 變數</text>
+  <text x="373" y="400" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">字體排版</text>
+  <text x="373" y="417" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">版面結構</text>
+  <text x="373" y="434" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">元件名稱</text>
+
+  <line x1="478" y1="391" x2="516" y2="391" stroke="#6366F1" stroke-width="1.5" stroke-dasharray="5,3" opacity="0.6"/>
+  <polygon points="516,386 526,391 516,396" fill="#6366F1" opacity="0.6"/>
+
+  <!-- Output box -->
+  <rect x="526" y="346" width="160" height="90" rx="10" fill="#6366F1" opacity="0.15" stroke="#6366F1" stroke-width="2"/>
+  <text x="606" y="373" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="12" fill="#6366F1" text-anchor="middle" font-weight="600">建立</text>
+  <text x="606" y="396" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="16" fill="#E2E8F0" text-anchor="middle" font-weight="700">React app</text>
+  <text x="606" y="416" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">依你的設計系統</text>
+  <text x="606" y="430" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="11" fill="#6366F1" text-anchor="middle">↑ 無需訂閱</text>
+
+  <!-- Right panel -->
+  <rect x="800" y="120" width="330" height="440" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <rect x="800" y="120" width="330" height="4" rx="2" fill="url(#accentLine)"/>
+
+  <text x="820" y="162" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#6366F1" font-weight="600">同週格式之爭</text>
+
+  <rect x="820" y="174" width="290" height="80" rx="8" fill="#0A0F1A" stroke="#1E293B" stroke-width="1"/>
+  <text x="965" y="197" font-family="'SF Mono', monospace" font-size="11" fill="#8B5CF6" text-anchor="middle" font-weight="600">ELYX（12/17）</text>
+  <text x="965" y="215" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">.fig = 錯誤的抽象</text>
+  <text x="965" y="233" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#94A3B8" text-anchor="middle">改用 .elyx</text>
+
+  <rect x="820" y="262" width="290" height="80" rx="8" fill="#0A0F1A" stroke="#6366F1" stroke-width="1.5"/>
+  <text x="965" y="285" font-family="'SF Mono', monospace" font-size="11" fill="#6366F1" text-anchor="middle" font-weight="600">POLYMET（12/25）</text>
+  <text x="965" y="303" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#E2E8F0" text-anchor="middle">.fig 已經夠好了</text>
+  <text x="965" y="321" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#E2E8F0" text-anchor="middle">直接讀取</text>
+
+  <rect x="820" y="358" width="290" height="1" fill="#1E293B"/>
+
+  <text x="820" y="384" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#6366F1" font-weight="600">誠實說明</text>
+  <text x="820" y="408" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="14" fill="#94A3B8">.fig 編碼的是部署狀態，</text>
+  <text x="820" y="428" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="14" fill="#94A3B8">不是記錄的設計意圖。</text>
+  <text x="820" y="455" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="14" fill="#94A3B8">生產漂移</text>
+  <text x="820" y="475" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="14" fill="#6366F1" font-weight="600">被讀成設計意圖。</text>
+
+  <rect x="820" y="494" width="290" height="1" fill="#1E293B"/>
+
+  <text x="820" y="520" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#6366F1" font-weight="600">天花板沒有移動</text>
+  <text x="820" y="542" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="14" fill="#94A3B8">Brief 品質 = 檔案品質</text>
+  <text x="820" y="562" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="14" fill="#E2E8F0" font-weight="600">= 你投入的紀律。</text>
+
+  <!-- Bottom insight -->
+  <rect x="80" y="488" width="680" height="80" rx="10" fill="#0F172A" stroke="#6366F1" stroke-width="1" opacity="0.8"/>
+  <text x="420" y="521" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="18" fill="#E2E8F0" text-anchor="middle">設計檔案現在是</text>
+  <text x="420" y="548" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="18" fill="#6366F1" font-weight="700" text-anchor="middle">可攜式的設計 Brief。</text>
+
+  <!-- Footer -->
+  <text x="80" y="602" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="14" fill="#334155">資深 UX 設計師觀點</text>
+  <rect x="80" y="615" width="1040" height="1" fill="#1E293B"/>
+  <text x="80" y="638" font-family="-apple-system, sans-serif" font-size="13" fill="#475569">polymet.ai</text>
+  <text x="1120" y="638" font-family="-apple-system, 'PingFang TC', sans-serif" font-size="13" fill="#334155" text-anchor="end">2026年12月26日</text>
+</svg>
