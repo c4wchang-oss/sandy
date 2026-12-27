@@ -1,0 +1,84 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .cjk { font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", system-ui, sans-serif; }
+      .label { font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: #E11D48; }
+      .quote { font-size: 34px; font-weight: 700; fill: #FFFFFF; letter-spacing: -0.5px; }
+      .quote-accent { font-size: 34px; font-weight: 700; fill: #E11D48; }
+      .num-big { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 72px; font-weight: 900; fill: #E11D48; letter-spacing: -3px; }
+      .num-pct { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 36px; font-weight: 900; fill: #E11D48; }
+      .num-desc { font-size: 13px; fill: #71717A; }
+      .num-desc-em { font-size: 13px; font-weight: 600; fill: #A1A1AA; }
+      .footer { font-size: 13px; fill: #52525B; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0A"/>
+
+  <!-- Subtle horizontal rule -->
+  <line x1="0" y1="337" x2="1200" y2="337" stroke="#141414" stroke-width="1"/>
+
+  <!-- Left accent stripe (rose) -->
+  <rect x="72" y="80" width="3" height="490" fill="#E11D48" opacity="0.8"/>
+
+  <!-- Label -->
+  <text x="96" y="104" class="cjk label">FIGMA 亞太調查 · 2026 年 12 月</text>
+
+  <!-- Large quote -->
+  <text x="96" y="192" class="cjk quote">「快、快、快——</text>
+  <text x="96" y="238" class="cjk quote">然後<tspan class="quote-accent">慢下來。」</tspan></text>
+
+  <!-- Attribution -->
+  <text x="96" y="278" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 13px; fill: #52525B;">— Renee Lo，Figma APAC 副總裁，引述客戶說法</text>
+
+  <!-- Divider -->
+  <line x1="96" y1="308" x2="600" y2="308" stroke="#222222" stroke-width="1"/>
+
+  <!-- Three stat blocks -->
+  <!-- Stat 1 -->
+  <text x="96" y="388" class="num-big">27</text>
+  <text x="202" y="368" class="num-pct">%</text>
+  <text x="96" y="412" class="cjk num-desc-em">說 AI 讓上線時間</text>
+  <text x="96" y="430" class="cjk num-desc">反而更長了</text>
+
+  <!-- Stat 2 -->
+  <text x="96" y="508" class="num-big">47</text>
+  <text x="202" y="488" class="num-pct">%</text>
+  <text x="96" y="532" class="cjk num-desc-em">說 AI 忽略了現有</text>
+  <text x="96" y="550" class="cjk num-desc">設計脈絡</text>
+
+  <!-- Stat 3 (right column) -->
+  <text x="380" y="388" class="num-big">62</text>
+  <text x="486" y="368" class="num-pct">%</text>
+  <text x="380" y="412" class="cjk num-desc-em">需要額外 6–10 輪</text>
+  <text x="380" y="430" class="cjk num-desc">修改才能完成</text>
+
+  <!-- Vertical divider between stats 1&2 and stat3 -->
+  <line x1="344" y1="348" x2="344" y2="570" stroke="#1E1E1E" stroke-width="1"/>
+
+  <!-- Right side: insight box -->
+  <rect x="680" y="130" width="420" height="400" rx="8" fill="#0F0F0F"/>
+  <rect x="680" y="130" width="3" height="400" rx="2" fill="#E11D48" opacity="0.5"/>
+
+  <text x="700" y="175" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; fill: #E11D48;">真正的問題</text>
+
+  <text x="700" y="220" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 22px; font-weight: 700; fill: #FFFFFF;">不是 AI 能力。</text>
+  <text x="700" y="254" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 22px; font-weight: 700; fill: #E11D48;">是脈絡品質。</text>
+
+  <text x="700" y="306" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 14px; fill: #71717A;">Agent 自信地生成，卻完全</text>
+  <text x="700" y="328" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 14px; fill: #71717A;">不知道你的 Design System</text>
+  <text x="700" y="350" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 14px; fill: #71717A;">是什麼樣子。</text>
+
+  <text x="700" y="400" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 14px; fill: #A1A1AA;">解法不是更多 AI Credits。</text>
+  <text x="700" y="424" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 14px; fill: #FFFFFF; font-weight: 600;">是讓你的 Design System</text>
+  <text x="700" y="448" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 14px; fill: #FFFFFF; font-weight: 600;">變得可被 AI 閱讀。</text>
+
+  <text x="700" y="496" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 12px; fill: #3F3F46;">DESIGN.md · Specs · 元件文檔</text>
+
+  <!-- Footer line -->
+  <line x1="72" y1="596" x2="1128" y2="596" stroke="#1C1C1C" stroke-width="1"/>
+
+  <text x="96" y="622" class="cjk footer">來源：Figma 亞太調查 2026，ChosunBiz 2026 年 12 月 27 日</text>
+  <text x="96" y="643" class="cjk footer">資深 UX 視角 · 樣本：韓國開發者</text>
+</svg>

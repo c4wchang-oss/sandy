@@ -1,0 +1,89 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .label { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 2px; fill: #10B981; }
+      .h1 { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 48px; font-weight: 800; fill: #FFFFFF; letter-spacing: -1px; }
+      .h1-accent { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 48px; font-weight: 800; fill: #10B981; }
+      .sub { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 400; fill: #A1A1AA; }
+      .section-h { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; fill: #10B981; }
+      .body { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 400; fill: #D4D4D8; }
+      .body-em { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #FFFFFF; }
+      .item-done { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; fill: #71717A; }
+      .item-new { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #10B981; }
+      .tag { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; fill: #10B981; font-weight: 600; }
+      .footer { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; fill: #3F3F46; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0A"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="900" height="6" fill="#10B981"/>
+
+  <!-- Left accent stripe -->
+  <rect x="64" y="80" width="3" height="1050" fill="#10B981" opacity="0.5"/>
+
+  <!-- Label -->
+  <text x="88" y="112" class="label">OPEN SOURCE · DEC 2026</text>
+
+  <!-- Main headline -->
+  <text x="88" y="192" class="h1">Every AI output</text>
+  <text x="88" y="250" class="h1">is now</text>
+  <text x="88" y="308" class="h1-accent">editable.</text>
+
+  <!-- Sub -->
+  <text x="88" y="356" class="sub">OpenPencil v0.19.0 closes the arc.</text>
+
+  <!-- Divider -->
+  <line x1="88" y1="384" x2="812" y2="384" stroke="#1F1F1F" stroke-width="1"/>
+
+  <!-- Section 1: The arc -->
+  <text x="88" y="416" class="section-h">THE EDITABLE-OUTPUT ARC</text>
+
+  <text x="88" y="450" class="item-done">✓  Images / layers            Sep</text>
+  <text x="88" y="474" class="item-done">✓  Vectors / SVG             Oct</text>
+  <text x="88" y="498" class="item-done">✓  Brand design structure   Oct</text>
+  <text x="88" y="522" class="item-done">✓  Physical / dielines        Oct</text>
+
+  <!-- New item pill -->
+  <rect x="80" y="537" width="460" height="36" rx="4" fill="#10B981" opacity="0.1"/>
+  <rect x="80" y="537" width="460" height="36" rx="4" fill="none" stroke="#10B981" stroke-width="1" opacity="0.4"/>
+  <text x="96" y="560" class="item-new">★  Animation / Lottie      OpenPencil v0.19, Dec</text>
+
+  <!-- Divider -->
+  <line x1="88" y1="596" x2="812" y2="596" stroke="#1F1F1F" stroke-width="1"/>
+
+  <!-- Section 2: DESIGN.md sync -->
+  <text x="88" y="628" class="section-h">THE BIGGER DEAL: LIVE DESIGN.MD</text>
+
+  <text x="88" y="666" class="body">Most DESIGN.md tools work like forensics:</text>
+  <text x="88" y="690" class="body">scan deployed state → write doc → drift.</text>
+
+  <text x="88" y="732" class="body-em">OpenPencil flips it.</text>
+  <text x="88" y="756" class="body">DESIGN.md derives from your document's</text>
+  <text x="88" y="780" class="body">variables and text styles — live.</text>
+  <text x="88" y="804" class="body">Update a token → the spec updates.</text>
+
+  <!-- Divider -->
+  <line x1="88" y1="832" x2="812" y2="832" stroke="#1F1F1F" stroke-width="1"/>
+
+  <!-- Section 3: Plan mode -->
+  <text x="88" y="864" class="section-h">PLAN BEFORE BUILD</text>
+
+  <text x="88" y="900" class="body">Agent plans in a spec on the canvas.</text>
+  <text x="88" y="924" class="body">You review. You adjust. Then it builds.</text>
+  <text x="88" y="960" class="body-em">Propose → Confirm → Execute.</text>
+  <text x="88" y="984" class="body">Same trust architecture 3 tools landed on</text>
+  <text x="88" y="1008" class="body">in the past 2 months. Not coincidence.</text>
+
+  <!-- Tags -->
+  <text x="88" y="1056" class="tag">#AIDesign  #OpenSource  #DesignSystem  #DESIGN.md</text>
+  <text x="88" y="1076" class="tag">#UXDesign  #OpenPencil  #SeniorDesigner</text>
+
+  <!-- Footer line -->
+  <line x1="64" y1="1110" x2="836" y2="1110" stroke="#1C1C1C" stroke-width="1"/>
+
+  <text x="88" y="1136" class="footer">OpenPencil v0.19.0 · MIT · openpencil.dev</text>
+  <text x="88" y="1156" class="footer">Senior UX perspective · Dec 27, 2026</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .cjk { font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", system-ui, sans-serif; }
+      .label { font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: #10B981; }
+      .h1 { font-size: 50px; font-weight: 800; fill: #FFFFFF; letter-spacing: -1px; }
+      .h1-accent { font-size: 50px; font-weight: 800; fill: #10B981; letter-spacing: -1px; }
+      .sub { font-size: 18px; font-weight: 400; fill: #A1A1AA; }
+      .item-done { font-size: 15px; font-weight: 500; fill: #71717A; }
+      .item-new { font-size: 15px; font-weight: 700; fill: #10B981; }
+      .footer { font-size: 13px; font-weight: 400; fill: #52525B; }
+      .pill-bg { fill: #10B981; opacity: 0.12; }
+      .pill-border { fill: none; stroke: #10B981; stroke-width: 1; opacity: 0.4; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0A"/>
+
+  <!-- Subtle grid -->
+  <line x1="0" y1="337" x2="1200" y2="337" stroke="#1A1A1A" stroke-width="1"/>
+
+  <!-- Left accent stripe -->
+  <rect x="72" y="80" width="3" height="490" fill="#10B981" opacity="0.8"/>
+
+  <!-- Label -->
+  <text x="96" y="104" class="cjk label">開源工具 · 2026 年 12 月</text>
+
+  <!-- Main headline -->
+  <text x="96" y="195" class="cjk h1">每種 AI 輸出</text>
+  <text x="96" y="258" class="cjk h1">現在都<tspan class="h1-accent">可以編輯</tspan></text>
+
+  <!-- Sub -->
+  <text x="96" y="308" class="cjk sub">這週補上了最後一塊拼圖——動態終於加入了名單。</text>
+
+  <!-- Divider -->
+  <line x1="96" y1="334" x2="560" y2="334" stroke="#262626" stroke-width="1"/>
+
+  <!-- Checklist items -->
+  <text x="96" y="368" class="cjk item-done">✓  圖片 / 圖層   （九月）</text>
+  <text x="96" y="398" class="cjk item-done">✓  向量圖 / SVG   （十月）</text>
+  <text x="96" y="428" class="cjk item-done">✓  品牌設計結構  （十月）</text>
+  <text x="96" y="458" class="cjk item-done">✓  實體設計       （十月）</text>
+
+  <!-- New item highlight -->
+  <rect x="88" y="472" width="400" height="38" rx="4" class="pill-bg"/>
+  <rect x="88" y="472" width="400" height="38" rx="4" class="pill-border"/>
+  <text x="104" y="496" class="cjk item-new">★  動態 / Lottie   （OpenPencil，十二月）</text>
+
+  <!-- Right side: DESIGN.md callout -->
+  <rect x="680" y="130" width="420" height="380" rx="8" fill="#111111"/>
+  <rect x="680" y="130" width="3" height="380" rx="2" fill="#10B981" opacity="0.6"/>
+
+  <text x="700" y="168" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 10px; font-weight: 700; fill: #10B981; letter-spacing: 1.5px;">DESIGN.md</text>
+
+  <text x="700" y="210" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 26px; font-weight: 700; fill: #FFFFFF; letter-spacing: -0.5px;">和設計檔案</text>
+  <text x="700" y="248" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 26px; font-weight: 700; fill: #FFFFFF; letter-spacing: -0.5px;">即時同步</text>
+
+  <text x="700" y="300" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 14px; fill: #71717A;">不是靜態匯出。</text>
+  <text x="700" y="322" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 14px; fill: #71717A;">不是生成一次就放著的文件。</text>
+
+  <text x="700" y="362" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 14px; fill: #A1A1AA;">更新 token →</text>
+  <text x="700" y="384" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 14px; fill: #10B981; font-weight: 600;">spec 自動更新。</text>
+
+  <text x="700" y="424" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 13px; fill: #3F3F46;">不再漂移。不需要額外流程。</text>
+  <text x="700" y="444" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 13px; fill: #3F3F46;">同步是結構性的。</text>
+
+  <!-- Footer line -->
+  <line x1="72" y1="596" x2="1128" y2="596" stroke="#1C1C1C" stroke-width="1"/>
+
+  <!-- Footer -->
+  <text x="96" y="622" class="cjk footer">OpenPencil v0.19.0 · MIT 授權 · openpencil.dev · GitHub 10K+ stars</text>
+  <text x="96" y="643" class="cjk footer">資深 UX 視角 · 2026 年 12 月 27 日</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .cjk { font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", system-ui, sans-serif; }
+      .label { font-size: 10px; font-weight: 700; letter-spacing: 2px; fill: #E11D48; }
+      .h1 { font-size: 40px; font-weight: 800; fill: #FFFFFF; letter-spacing: -0.5px; }
+      .h1-accent { font-size: 40px; font-weight: 800; fill: #E11D48; }
+      .quote { font-size: 28px; font-weight: 700; fill: #FFFFFF; }
+      .quote-accent { font-size: 28px; font-weight: 700; fill: #E11D48; }
+      .num-big { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 64px; font-weight: 900; fill: #E11D48; letter-spacing: -2px; }
+      .num-pct { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 32px; font-weight: 900; fill: #E11D48; }
+      .num-desc { font-size: 13px; fill: #71717A; }
+      .num-desc-em { font-size: 13px; font-weight: 600; fill: #A1A1AA; }
+      .body { font-size: 15px; fill: #D4D4D8; }
+      .body-em { font-size: 15px; font-weight: 600; fill: #FFFFFF; }
+      .section-h { font-size: 10px; font-weight: 700; letter-spacing: 1.5px; fill: #E11D48; }
+      .tag { font-size: 12px; fill: #E11D48; font-weight: 600; }
+      .footer { font-size: 12px; fill: #3F3F46; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0A"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="900" height="6" fill="#E11D48"/>
+
+  <!-- Left accent stripe -->
+  <rect x="64" y="80" width="3" height="1050" fill="#E11D48" opacity="0.5"/>
+
+  <!-- Label -->
+  <text x="88" y="112" class="cjk label">FIGMA 亞太調查 · 2026 年 12 月</text>
+
+  <!-- Main headline -->
+  <text x="88" y="192" class="cjk h1">Figma 自己的調查</text>
+  <text x="88" y="244" class="cjk h1">說 AI 讓</text>
+  <text x="88" y="296" class="cjk h1-accent">27% 變慢了。</text>
+
+  <!-- Quote -->
+  <text x="88" y="354" class="cjk quote">「快、快、快——</text>
+  <text x="88" y="394" class="cjk quote">然後<tspan class="quote-accent">慢下來。」</tspan></text>
+  <text x="88" y="424" style="font-family: 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; font-size: 12px; fill: #52525B;">— Figma APAC 副總裁，引述客戶說法</text>
+
+  <!-- Divider -->
+  <line x1="88" y1="454" x2="812" y2="454" stroke="#1F1F1F" stroke-width="1"/>
+
+  <!-- Section: 3 numbers -->
+  <text x="88" y="488" class="cjk section-h">三個重要數字</text>
+
+  <!-- Stat 1 -->
+  <text x="88" y="556" class="num-big">27</text>
+  <text x="184" y="536" class="num-pct">%</text>
+  <text x="88" y="578" class="cjk num-desc-em">說上線時間反而更長了</text>
+  <text x="88" y="596" class="cjk num-desc">（不是縮短，是增加了）</text>
+
+  <!-- Stat 2 -->
+  <text x="88" y="654" class="num-big">47</text>
+  <text x="184" y="634" class="num-pct">%</text>
+  <text x="88" y="676" class="cjk num-desc-em">說 AI 忽略了現有設計脈絡</text>
+  <text x="88" y="694" class="cjk num-desc">你的 Design System 對它來說是透明的</text>
+
+  <!-- Stat 3 -->
+  <text x="88" y="752" class="num-big">62</text>
+  <text x="184" y="732" class="num-pct">%</text>
+  <text x="88" y="774" class="cjk num-desc-em">需要額外 6–10 輪修改</text>
+  <text x="88" y="792" class="cjk num-desc">才能完成產品</text>
+
+  <!-- Divider -->
+  <line x1="88" y1="822" x2="812" y2="822" stroke="#1F1F1F" stroke-width="1"/>
+
+  <!-- Insight section -->
+  <text x="88" y="856" class="cjk section-h">真正的瓶頸</text>
+
+  <text x="88" y="892" class="cjk body">生成步驟很快。</text>
+  <text x="88" y="916" class="cjk body">驗收和修正步驟</text>
+  <text x="88" y="940" class="cjk body">不快。</text>
+
+  <text x="88" y="980" class="cjk body-em">缺口的大小 = 你的 Design System</text>
+  <text x="88" y="1004" class="cjk body-em">對 agent 的不可讀性。</text>
+
+  <text x="88" y="1044" class="cjk body">DESIGN.md、Specs、元件文檔。</text>
+  <text x="88" y="1068" class="cjk body">這才是讓修改輪數下降的</text>
+  <text x="88" y="1092" class="cjk body">真正的投資。</text>
+
+  <!-- Footer line -->
+  <line x1="64" y1="1130" x2="836" y2="1130" stroke="#1C1C1C" stroke-width="1"/>
+
+  <text x="88" y="1156" class="cjk footer">來源：Figma 亞太調查 2026 · ChosunBiz，2026 年 12 月 27 日</text>
+  <text x="88" y="1176" class="cjk footer">資深 UX 視角</text>
+</svg>
