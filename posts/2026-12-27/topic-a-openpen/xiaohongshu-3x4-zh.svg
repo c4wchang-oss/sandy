@@ -1,0 +1,90 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .cjk { font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", system-ui, sans-serif; }
+      .label { font-size: 10px; font-weight: 700; letter-spacing: 2px; fill: #10B981; }
+      .h1 { font-size: 44px; font-weight: 800; fill: #FFFFFF; letter-spacing: -0.5px; }
+      .h1-accent { font-size: 44px; font-weight: 800; fill: #10B981; }
+      .sub { font-size: 17px; font-weight: 400; fill: #A1A1AA; }
+      .section-h { font-size: 10px; font-weight: 700; letter-spacing: 1.5px; fill: #10B981; }
+      .body { font-size: 15px; font-weight: 400; fill: #D4D4D8; }
+      .body-em { font-size: 15px; font-weight: 600; fill: #FFFFFF; }
+      .item-done { font-size: 14px; fill: #71717A; }
+      .item-new { font-size: 14px; font-weight: 700; fill: #10B981; }
+      .tag { font-size: 12px; fill: #10B981; font-weight: 600; }
+      .footer { font-size: 12px; fill: #3F3F46; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0A"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="900" height="6" fill="#10B981"/>
+
+  <!-- Left accent stripe -->
+  <rect x="64" y="80" width="3" height="1050" fill="#10B981" opacity="0.5"/>
+
+  <!-- Label -->
+  <text x="88" y="112" class="cjk label">開源工具 · 2026 年 12 月</text>
+
+  <!-- Main headline -->
+  <text x="88" y="192" class="cjk h1">每種 AI 輸出</text>
+  <text x="88" y="246" class="cjk h1">現在都</text>
+  <text x="88" y="300" class="cjk h1-accent">可以編輯。</text>
+
+  <!-- Sub -->
+  <text x="88" y="348" class="cjk sub">OpenPencil v0.19.0 填補了最後一個缺口。</text>
+
+  <!-- Divider -->
+  <line x1="88" y1="378" x2="812" y2="378" stroke="#1F1F1F" stroke-width="1"/>
+
+  <!-- Section 1: The arc -->
+  <text x="88" y="412" class="cjk section-h">可編輯輸出的脈絡</text>
+
+  <text x="88" y="448" class="cjk item-done">✓  圖片 / 圖層            九月</text>
+  <text x="88" y="474" class="cjk item-done">✓  向量圖 / SVG          十月</text>
+  <text x="88" y="500" class="cjk item-done">✓  品牌設計結構         十月</text>
+  <text x="88" y="526" class="cjk item-done">✓  實體設計 / 刀版       十月</text>
+
+  <!-- New item pill -->
+  <rect x="80" y="541" width="460" height="36" rx="4" fill="#10B981" opacity="0.1"/>
+  <rect x="80" y="541" width="460" height="36" rx="4" fill="none" stroke="#10B981" stroke-width="1" opacity="0.4"/>
+  <text x="96" y="564" class="cjk item-new">★  動態 / Lottie      OpenPencil v0.19，十二月</text>
+
+  <!-- Divider -->
+  <line x1="88" y1="600" x2="812" y2="600" stroke="#1F1F1F" stroke-width="1"/>
+
+  <!-- Section 2: DESIGN.md sync -->
+  <text x="88" y="634" class="cjk section-h">更重要的：即時同步的 DESIGN.MD</text>
+
+  <text x="88" y="672" class="cjk body">大多數 DESIGN.md 工具是法醫鑑定的邏輯：</text>
+  <text x="88" y="698" class="cjk body">掃描部署狀態 → 寫文件 → 漂移。</text>
+
+  <text x="88" y="742" class="cjk body-em">OpenPencil 翻轉了這個關係。</text>
+  <text x="88" y="768" class="cjk body">DESIGN.md 從設計文件的 variables</text>
+  <text x="88" y="794" class="cjk body">和 text styles 衍生而來——即時的。</text>
+  <text x="88" y="820" class="cjk body">更新 token → spec 自動更新。</text>
+
+  <!-- Divider -->
+  <line x1="88" y1="848" x2="812" y2="848" stroke="#1F1F1F" stroke-width="1"/>
+
+  <!-- Section 3: Plan mode -->
+  <text x="88" y="882" class="cjk section-h">先規劃，再建構</text>
+
+  <text x="88" y="918" class="cjk body">Agent 在 canvas 的 spec 裡先規劃。</text>
+  <text x="88" y="944" class="cjk body">你審閱，調整，確認後它才執行。</text>
+  <text x="88" y="980" class="cjk body-em">提案 → 確認 → 執行。</text>
+  <text x="88" y="1006" class="cjk body">這是過去兩個月有三個工具都採用的</text>
+  <text x="88" y="1032" class="cjk body">互動模型。不是巧合。</text>
+
+  <!-- Tags -->
+  <text x="88" y="1076" class="cjk tag">#AI設計  #開源工具  #設計系統  #DESIGN.md</text>
+  <text x="88" y="1098" class="cjk tag">#UX設計  #OpenPencil  #資深設計師</text>
+
+  <!-- Footer line -->
+  <line x1="64" y1="1130" x2="836" y2="1130" stroke="#1C1C1C" stroke-width="1"/>
+
+  <text x="88" y="1156" class="cjk footer">OpenPencil v0.19.0 · MIT 授權 · openpencil.dev</text>
+  <text x="88" y="1176" class="cjk footer">資深 UX 視角 · 2026 年 12 月 27 日</text>
+</svg>

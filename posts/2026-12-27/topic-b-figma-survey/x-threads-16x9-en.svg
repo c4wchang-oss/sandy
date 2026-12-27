@@ -1,0 +1,84 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .label { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: #E11D48; }
+      .quote { font-family: Georgia, "Times New Roman", serif; font-size: 36px; font-style: italic; fill: #FFFFFF; letter-spacing: -0.5px; }
+      .quote-accent { font-family: Georgia, "Times New Roman", serif; font-size: 36px; font-style: italic; fill: #E11D48; }
+      .num-big { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 72px; font-weight: 900; fill: #E11D48; letter-spacing: -3px; }
+      .num-pct { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 36px; font-weight: 900; fill: #E11D48; }
+      .num-desc { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #71717A; }
+      .num-desc-em { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #A1A1AA; }
+      .footer { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #52525B; }
+      .source-label { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; fill: #3F3F46; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0A"/>
+
+  <!-- Subtle horizontal rule -->
+  <line x1="0" y1="337" x2="1200" y2="337" stroke="#141414" stroke-width="1"/>
+
+  <!-- Left accent stripe (rose) -->
+  <rect x="72" y="80" width="3" height="490" fill="#E11D48" opacity="0.8"/>
+
+  <!-- Label -->
+  <text x="96" y="104" class="label">FIGMA APAC SURVEY · DEC 2026</text>
+
+  <!-- Large quote -->
+  <text x="96" y="195" class="quote">"Fast, fast, fast —</text>
+  <text x="96" y="245" class="quote">and then <tspan class="quote-accent">slow."</tspan></text>
+
+  <!-- Attribution -->
+  <text x="96" y="285" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; fill: #52525B;">— Renee Lo, Figma VP APAC, quoting a customer</text>
+
+  <!-- Divider -->
+  <line x1="96" y1="314" x2="600" y2="314" stroke="#222222" stroke-width="1"/>
+
+  <!-- Three stat blocks -->
+  <!-- Stat 1 -->
+  <text x="96" y="390" class="num-big">27</text>
+  <text x="202" y="370" class="num-pct">%</text>
+  <text x="96" y="414" class="num-desc-em">said AI made launch time</text>
+  <text x="96" y="432" class="num-desc">longer, not shorter</text>
+
+  <!-- Stat 2 -->
+  <text x="96" y="510" class="num-big">47</text>
+  <text x="202" y="490" class="num-pct">%</text>
+  <text x="96" y="534" class="num-desc-em">said AI ignored existing</text>
+  <text x="96" y="552" class="num-desc">design context</text>
+
+  <!-- Stat 3 (right column) -->
+  <text x="380" y="390" class="num-big">62</text>
+  <text x="486" y="370" class="num-pct">%</text>
+  <text x="380" y="414" class="num-desc-em">needed 6–10 extra</text>
+  <text x="380" y="432" class="num-desc">revision rounds</text>
+
+  <!-- Vertical divider between stats 1&2 and stat3 -->
+  <line x1="344" y1="348" x2="344" y2="570" stroke="#1E1E1E" stroke-width="1"/>
+
+  <!-- Right side: insight box -->
+  <rect x="680" y="130" width="420" height="400" rx="8" fill="#0F0F0F"/>
+  <rect x="680" y="130" width="3" height="400" rx="2" fill="#E11D48" opacity="0.5"/>
+
+  <text x="700" y="175" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; fill: #E11D48;">THE REAL PROBLEM</text>
+
+  <text x="700" y="220" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #FFFFFF; letter-spacing: -0.3px;">Not AI capability.</text>
+  <text x="700" y="254" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #E11D48;">Context quality.</text>
+
+  <text x="700" y="306" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; fill: #71717A;">Agents generate confidently</text>
+  <text x="700" y="328" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; fill: #71717A;">into the vacuum where your</text>
+  <text x="700" y="350" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; fill: #71717A;">design system should be.</text>
+
+  <text x="700" y="400" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; fill: #A1A1AA;">The fix is not more AI credits.</text>
+  <text x="700" y="424" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; fill: #FFFFFF; font-weight: 600;">It's making your design</text>
+  <text x="700" y="448" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; fill: #FFFFFF; font-weight: 600;">system readable.</text>
+
+  <text x="700" y="496" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; fill: #3F3F46;">DESIGN.md · Specs · Component docs</text>
+
+  <!-- Footer line -->
+  <line x1="72" y1="596" x2="1128" y2="596" stroke="#1C1C1C" stroke-width="1"/>
+
+  <text x="96" y="622" class="footer">Source: Figma APAC Survey 2026, ChosunBiz Dec 27, 2026</text>
+  <text x="96" y="643" class="footer">Senior UX perspective · N = Korean developer sample</text>
+</svg>

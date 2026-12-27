@@ -1,0 +1,89 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .label { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 2px; fill: #E11D48; }
+      .h1 { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 42px; font-weight: 800; fill: #FFFFFF; letter-spacing: -1px; }
+      .h1-accent { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 42px; font-weight: 800; fill: #E11D48; }
+      .quote { font-family: Georgia, "Times New Roman", serif; font-size: 28px; font-style: italic; fill: #FFFFFF; }
+      .quote-accent { font-family: Georgia, "Times New Roman", serif; font-size: 28px; font-style: italic; fill: #E11D48; }
+      .num-big { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 64px; font-weight: 900; fill: #E11D48; letter-spacing: -2px; }
+      .num-pct { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 32px; font-weight: 900; fill: #E11D48; }
+      .num-desc { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #71717A; }
+      .num-desc-em { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #A1A1AA; }
+      .body { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; fill: #D4D4D8; }
+      .body-em { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #FFFFFF; }
+      .section-h { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; fill: #E11D48; }
+      .tag { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; fill: #E11D48; font-weight: 600; }
+      .footer { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; fill: #3F3F46; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="1200" fill="#0A0A0A"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="900" height="6" fill="#E11D48"/>
+
+  <!-- Left accent stripe -->
+  <rect x="64" y="80" width="3" height="1050" fill="#E11D48" opacity="0.5"/>
+
+  <!-- Label -->
+  <text x="88" y="112" class="label">FIGMA APAC SURVEY · DEC 2026</text>
+
+  <!-- Main headline -->
+  <text x="88" y="192" class="h1">Figma's own data</text>
+  <text x="88" y="244" class="h1">says AI made</text>
+  <text x="88" y="296" class="h1-accent">27% slower.</text>
+
+  <!-- Quote -->
+  <text x="88" y="354" class="quote">"Fast, fast, fast —</text>
+  <text x="88" y="394" class="quote">and then <tspan class="quote-accent">slow."</tspan></text>
+  <text x="88" y="424" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; fill: #52525B;">— Figma VP APAC, quoting a customer</text>
+
+  <!-- Divider -->
+  <line x1="88" y1="454" x2="812" y2="454" stroke="#1F1F1F" stroke-width="1"/>
+
+  <!-- Section: 3 numbers -->
+  <text x="88" y="488" class="section-h">THE THREE NUMBERS</text>
+
+  <!-- Stat 1 -->
+  <text x="88" y="556" class="num-big">27</text>
+  <text x="184" y="536" class="num-pct">%</text>
+  <text x="88" y="578" class="num-desc-em">said launch time increased</text>
+  <text x="88" y="596" class="num-desc">(not decreased, increased)</text>
+
+  <!-- Stat 2 -->
+  <text x="88" y="654" class="num-big">47</text>
+  <text x="184" y="634" class="num-pct">%</text>
+  <text x="88" y="676" class="num-desc-em">said AI ignored existing design context</text>
+  <text x="88" y="694" class="num-desc">your design system is invisible to it</text>
+
+  <!-- Stat 3 -->
+  <text x="88" y="752" class="num-big">62</text>
+  <text x="184" y="732" class="num-pct">%</text>
+  <text x="88" y="774" class="num-desc-em">needed 6–10 extra revision rounds</text>
+  <text x="88" y="792" class="num-desc">to get to a finished product</text>
+
+  <!-- Divider -->
+  <line x1="88" y1="822" x2="812" y2="822" stroke="#1F1F1F" stroke-width="1"/>
+
+  <!-- Insight section -->
+  <text x="88" y="856" class="section-h">THE REAL BOTTLENECK</text>
+
+  <text x="88" y="892" class="body">The generation step is fast.</text>
+  <text x="88" y="916" class="body">The verification and correction</text>
+  <text x="88" y="940" class="body">steps are not.</text>
+
+  <text x="88" y="980" class="body-em">The gap = your design system's</text>
+  <text x="88" y="1004" class="body-em">illegibility to agents.</text>
+
+  <text x="88" y="1044" class="body">DESIGN.md. Specs. Component docs.</text>
+  <text x="88" y="1068" class="body">That's the investment that moves</text>
+  <text x="88" y="1092" class="body">the revision count number.</text>
+
+  <!-- Footer line -->
+  <line x1="64" y1="1130" x2="836" y2="1130" stroke="#1C1C1C" stroke-width="1"/>
+
+  <text x="88" y="1156" class="footer">Source: Figma APAC Survey 2026 · ChosunBiz, Dec 27, 2026</text>
+  <text x="88" y="1176" class="footer">Senior UX perspective</text>
+</svg>

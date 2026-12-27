@@ -1,0 +1,74 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .label { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: #10B981; }
+      .h1 { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 56px; font-weight: 800; fill: #FFFFFF; letter-spacing: -1.5px; }
+      .h1-accent { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 56px; font-weight: 800; fill: #10B981; letter-spacing: -1.5px; }
+      .sub { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 400; fill: #A1A1AA; }
+      .item-done { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 500; fill: #71717A; }
+      .item-new { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #10B981; }
+      .footer { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 400; fill: #52525B; }
+      .pill-bg { fill: #10B981; opacity: 0.12; }
+      .pill-border { fill: none; stroke: #10B981; stroke-width: 1; opacity: 0.4; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0A0A0A"/>
+
+  <!-- Subtle grid -->
+  <line x1="0" y1="337" x2="1200" y2="337" stroke="#1A1A1A" stroke-width="1"/>
+
+  <!-- Left accent stripe -->
+  <rect x="72" y="80" width="3" height="490" fill="#10B981" opacity="0.8"/>
+
+  <!-- Label -->
+  <text x="96" y="104" class="label">OPEN SOURCE · DEC 2026</text>
+
+  <!-- Main headline -->
+  <text x="96" y="200" class="h1">Every AI output</text>
+  <text x="96" y="265" class="h1">is now <tspan class="h1-accent">editable</tspan></text>
+
+  <!-- Sub -->
+  <text x="96" y="318" class="sub">The arc closed this week — animation finally joins the list.</text>
+
+  <!-- Divider -->
+  <line x1="96" y1="344" x2="560" y2="344" stroke="#262626" stroke-width="1"/>
+
+  <!-- Checklist items -->
+  <!-- Done items -->
+  <text x="96" y="376" class="item-done">✓  Images / layers   (Sep)</text>
+  <text x="96" y="406" class="item-done">✓  Vectors / SVG      (Oct)</text>
+  <text x="96" y="436" class="item-done">✓  Brand structure   (Oct)</text>
+  <text x="96" y="466" class="item-done">✓  Physical design  (Oct)</text>
+
+  <!-- New item highlight -->
+  <rect x="88" y="480" width="380" height="38" rx="4" class="pill-bg"/>
+  <rect x="88" y="480" width="380" height="38" rx="4" class="pill-border"/>
+  <text x="104" y="504" class="item-new">★  Animation / Lottie   (OpenPencil, Dec)</text>
+
+  <!-- Right side: DESIGN.md callout -->
+  <rect x="680" y="130" width="420" height="380" rx="8" fill="#111111"/>
+  <rect x="680" y="130" width="3" height="380" rx="2" fill="#10B981" opacity="0.6"/>
+
+  <text x="700" y="168" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #10B981; letter-spacing: 1.5px;">DESIGN.md</text>
+
+  <text x="700" y="210" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 28px; font-weight: 700; fill: #FFFFFF; letter-spacing: -0.5px;">Syncs live</text>
+  <text x="700" y="248" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 28px; font-weight: 700; fill: #FFFFFF; letter-spacing: -0.5px;">with your file</text>
+
+  <text x="700" y="300" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15px; fill: #71717A; line-height: 1.6;">Not a static export.</text>
+  <text x="700" y="322" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15px; fill: #71717A;">Not something you generate once.</text>
+
+  <text x="700" y="362" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15px; fill: #A1A1AA;">Update a token →</text>
+  <text x="700" y="384" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15px; fill: #10B981; font-weight: 600;">the spec updates.</text>
+
+  <text x="700" y="424" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; fill: #3F3F46;">No drift. No separate process.</text>
+  <text x="700" y="444" style="font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; fill: #3F3F46;">Structural sync.</text>
+
+  <!-- Footer line -->
+  <line x1="72" y1="596" x2="1128" y2="596" stroke="#1C1C1C" stroke-width="1"/>
+
+  <!-- Footer -->
+  <text x="96" y="622" class="footer">OpenPencil v0.19.0 · MIT · openpencil.dev · 10K+ GitHub stars</text>
+  <text x="96" y="643" class="footer">Senior UX perspective · Dec 27, 2026</text>
+</svg>
